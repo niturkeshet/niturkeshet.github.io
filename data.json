@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:59+00:00",
+ "updated": "2026-11-28T20:15+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,21 +157,22 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -273,7 +274,7 @@
  ],
  "items": [
   {
-   "title": "חדשות 04 - קרעי: \"ההיסטוריה תשפוט את מי שבשעת מבחן יפנה עורף למדינת ישראל - ויעדיף לחבור למבקשי רעתה\"",
+   "title": "חדשות 04 - קרעי: \"ההיסטוריה תשפוט את מי שבשעת מבחן יפנה עורף למדינת ישראל",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWnUwWnNpU0xVc3Y2amJYY1hyd1RMRFBHaW1VZVN1SzFTN3JxbjhMaTlhQ2R6WlF3T3dURTVpUlFpdFBGbFpLaVRR?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
