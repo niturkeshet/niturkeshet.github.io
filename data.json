@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:58+00:00",
+ "updated": "2026-11-28T18:13+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -192,7 +191,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -204,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "איזנקוט מזמין את נתניהו למו\"מ \"עוד הלילה\"",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ONlBCb3VxR1RQMTlxendHQnE0WEU1dWgzZF9WT0l5VVIyVmJwQmUyVmNkaVk4LUNPWTlVR3N1SHZHM0xTaWRZRA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-28",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ערוץ 7"
+  },
   {
    "title": "שינויים נרחבים צפויים בממשלת אייזנקוט: ליברמן, לפיד וגולן בין המחליפים הבולטים -",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VUjdTNEdsckFVS1RTTXJ6Qm9rdzBRamFCU2ZKQXh3TzRQcXlIeHl3Y0N5S01YSVRJeFI2U0RsdkIxdkV4OGRCbjBfZkN5UEFG?oc=5",
