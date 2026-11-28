@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:44+00:00",
+ "updated": "2026-11-28T18:59+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -192,7 +192,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -204,7 +204,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -274,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "הפערים עדיין ענקיים, אבל נתניהו הצליח לכפות את הדיון",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwbzdvX0Q5a2x4cWxFaGREVTBXdHc3QjdSdm1GRS1wTVhZQW01QjBrbUkyNjFscFBTeWNCRXdoNGVESzVDWXFzSVpEakpHVDJ2NExTcXc0RlZKUQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-28",
+   "keywords": [],
+   "pv": true,
+   "publisher": "YNET"
+  },
   {
    "title": "איזנקוט מזמין את נתניהו למו\"מ \"עוד הלילה\"",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ONlBCb3VxR1RQMTlxendHQnE0WEU1dWgzZF9WT0l5VVIyVmJwQmUyVmNkaVk4LUNPWTlVR3N1SHZHM0xTaWRZRA?oc=5",
