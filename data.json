@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:12+00:00",
+ "updated": "2026-11-29T16:27+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,16 +157,14 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -192,7 +190,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -228,7 +226,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -274,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "גם מחוץ למשכן: שבעה ח\"כים יוצאים התכנסו לדון בקידום סדר היום של הימין",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRVk9aX28zeXhVS2tsYklFZXpmNXVPTHBFbjFGN3d1NU94SFExR21UUkZyWGhRTlNyRXNHY2tNMHR4bWs2a2M5QmFnRQ?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "בחדרי חרדים"
+  },
   {
    "title": "השמאל הבטיח אחרת: השקרים שמאחורי המאבק להפלת נתניהו",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vek1ReHJQN21xc25RMVlmNjVqVWlLZDh2eFRnTk9QZ3ZDQnhtY0x2WUYtQ19PYjIyTTZXNWM3YUFpczNqSlNENmJ4NUktUQ?oc=5",
