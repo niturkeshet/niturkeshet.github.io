@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:42+00:00",
+ "updated": "2026-11-29T15:57+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -192,7 +191,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -246,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "השמאל הבטיח אחרת: השקרים שמאחורי המאבק להפלת נתניהו",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vek1ReHJQN21xc25RMVlmNjVqVWlLZDh2eFRnTk9QZ3ZDQnhtY0x2WUYtQ19PYjIyTTZXNWM3YUFpczNqSlNENmJ4NUktUQ?oc=5",
+   "source": "חיפוש גוגל · יפעת בן חי שגב",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "Netanyahu and Eisenkot Try to Break Deadlock",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVhUUkM3QXJfdTc0R0tmVWw5cGRPUVQtMGxPTU9rb2V4QXlqMUNpbDBITTYyMFBvMDIyYVg4VVhpa18xcjZHaUJrbnNUWmdVX256ME9ab2NZdGVMZXhESDFycHB1cEljRXoyaTh4UEotdkUyNmZ0NVFjZGdmWUdyQzlpR080akZqM3c?oc=5",
