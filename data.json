@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:39+00:00",
+ "updated": "2026-11-29T12:55+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 3
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "ברקע המגעים להקמת ממשלה: בליץ החקיקה בכנסת נמשך | הוועדות שיתכנסו",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVHd6X2U1MnpSQ285UGdJR0VyYW4wSmZJbS1RTHZhZ2Fia2JzUjVuamxCcmxtZWRQYmRpd20zRTNJZk9SSzQ0MDBHUzZjM1hRbGtyeW5tZk1oX3preU5VekRQaUI?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
   {
    "title": "יותר מ-8 מיליארד שקל ברבעון האחרון: לאן הולכים רווחי השיא של הבנקים",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41bjR2N2p1dU0zTERRU3VocTR4QkVzQVFFbkF2NDVqY2xUbXVMaG1jZTVJS3Zjemh6S012MF9YQ0c?oc=5",
