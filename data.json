@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:20+00:00",
+ "updated": "2026-11-29T04:35+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -192,7 +192,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -216,7 +216,7 @@
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -274,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "50 שנה של בירה, נקניקיות וזיכרונות: הבר התל אביבי ששרד כמעט הכול",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TEVCb1luaE5QenZac3llNG1nVFhYelViQWdEdEdCa0tlOUo4Z0t5WndidXRMVElsQVRVd3JKVk1WTjlVdEpvQ3lCWmViOEZwd2pIRE44dnZ3czlya05veWo3SHE?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
   {
    "title": "\"די לשטיקים ולטריקים\": המערכת הפוליטית מגיבה להצהרת נתניהו",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVElCWDV4bjdOVS1iSjVWQ2M1cVktSmp6a3RTSWpqOFo0NFcwcnNkb1hPXzAyM3ZIaXJuRjdzLWRNcUtzZHZZYlg3UlJYaHRoUVN0M1A3TW4xQUE?oc=5",
