@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:12+00:00",
+ "updated": "2026-11-29T17:27+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -263,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "שרון גל חזר לערוץ 14: \"כמה טוב לשוב הביתה\"",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OZkNXM2Jkb19XeWI3cmZ4emRady00eUZ4WUF4NVgweDB1SHNCVG5LSVhzZ2dnM0tPbGk3d243TXhqejczbFlHYlBMdTVKODhhRkxka2hqLUM?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "מחליפה ערוץ, ומשלשת את הרייטינג: מה הוביל לקפיצה של אילה חסון",
    "url": "https://www.globes.co.il/news/article.aspx?did=1001565401",
