@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:28+00:00",
+ "updated": "2026-11-29T18:43+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -245,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "בדרך לביטול חוק השידורים: קרעי מאיים להוציא את אנשי המקצוע מהדיונים",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80Z3hlWWU2Z3VTbE9CaFJLQjcyaFpXc0xVV2I1dC0tMFo5WjZ6N3VFSWRncHl5ZDByazluODBFRnNkdVhzaDZMVHRueWo2X0hpaG50OVBFX3VlYlBCbUpidUxn?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "News1 מחלקה ראשונה"
+  },
   {
    "title": "שרון גל חזר לערוץ 14: \"כמה טוב לשוב הביתה\"",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OZkNXM2Jkb19XeWI3cmZ4emRady00eUZ4WUF4NVgweDB1SHNCVG5LSVhzZ2dnM0tPbGk3d243TXhqejczbFlHYlBMdTVKODhhRkxka2hqLUM?oc=5",
