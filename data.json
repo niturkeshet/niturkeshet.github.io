@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:11+00:00",
+ "updated": "2026-11-29T14:26+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -191,7 +191,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -202,8 +202,9 @@
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": true,
-   "kept": 8
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -214,8 +215,9 @@
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -273,6 +275,18 @@
   }
  ],
  "items": [
+  {
+   "title": "ינון מגל עולה למתקפה על איזנקוט: \"חוצפן, שילך עם הערבים\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTXdoUC1oWkRTdGphamd4amRsaU9GcURjY19PWWt5M3hwWHZqUnRQLTFIQll6cjVXSVg2Ym1mT3lpakZPTXg1UWktdF9fajNGaVRyTXBSa0REME5D?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "ינון מגל"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "דיון סוער בוועדה לביטול חוק השידורים: קרעי קרא להחרים את הדיונים",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fQjBraHB4dWQxRG1WclE1ckVuaGYya3B0ZVhVRlA4elVDd0Jmd2hGN0tVOXNCa25lbldOcnJDUFhOWEpadDJ1Q3Jraw?oc=5",
