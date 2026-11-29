@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:39+00:00",
+ "updated": "2026-11-29T11:54+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -169,14 +169,16 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
    "kind": "site",
-   "ok": true,
-   "kept": 5
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "ישראל היום · אילי זילברברג",
@@ -188,7 +190,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -218,7 +220,7 @@
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -270,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "יותר מ-8 מיליארד שקל ברבעון האחרון: לאן הולכים רווחי השיא של הבנקים",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41bjR2N2p1dU0zTERRU3VocTR4QkVzQVFFbkF2NDVqY2xUbXVMaG1jZTVJS3Zjemh6S012MF9YQ0c?oc=5",
+   "source": "חיפוש גוגל · דודי ורטהיים",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "זו הדרך"
+  },
   {
    "title": "המטרה נתניהו, וכל האמצעים כשרים | ד\"ר איתן לסרי",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SZzQwT3JyZC16amkxM2lnR2xkdkFsSXludW5nREFZUXZaaWNDaWJnYmloZWVrRWRZY1pMZkhTRE8zZHluSFBkU0sxQXFhR01xWUhvNFlVX1hOU2h6dDlFY19FTXc?oc=5",
