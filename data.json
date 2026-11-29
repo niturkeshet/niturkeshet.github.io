@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:58+00:00",
+ "updated": "2026-11-29T17:12+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -152,20 +152,20 @@
    "source": "גלובס · נבו טרבלסי",
    "kind": "site",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 8
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -191,7 +191,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -203,13 +203,13 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -263,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +273,37 @@
   }
  ],
  "items": [
+  {
+   "title": "מחליפה ערוץ, ומשלשת את הרייטינג: מה הוביל לקפיצה של אילה חסון",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001565401",
+   "source": "גלובס · נבו טרבלסי",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "רייטינג"
+   ],
+   "pv": true
+  },
+  {
+   "title": "קשת ורשת לא עמדו ביעדים: יחויבו להשקיע 70 מיליון שקל",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnLW94Q1JRdG9rUVQwc1FBd0lkN2E3cC13T09MOHU2RklVQVYtT3h4V3pIYTA5WG41VWZkSUNINXJEQ3ZXT08tWmRxamt6M3VKYzVlX1UwTUNkNE0?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
+  {
+   "title": "Netanyahu-Eisenkot talks appear to collapse as Likud ministers lash out at their rivals",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmdtUzN6OTZWRzdJQXdIQl9jVkpOeV91WXZGRVo3MXVwZVdBQWNBVGJJa01Wa1hYQ3ZJa1BGbHJHMTBBeG1NZTh1YnlzVWFmdnhiT1Zfb010dlpuUzY3cV9HUFNxT2NqVVE2OC03RnlwVWxILWlnd2pxb0t6RHY1dW42b2E0UlllVkhEc0Q4TWFwbkhpVDhWa3dwZWF6VWk3R2VBenlCUkpueDNnWU1zMGJqTEI1ZVhjTHU1dThNeHJkRDBlMExBUFNXT3BuQQ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "The Times of Israel"
+  },
   {
    "title": "גם מחוץ למשכן: שבעה ח\"כים יוצאים התכנסו לדון בקידום סדר היום של הימין",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRVk9aX28zeXhVS2tsYklFZXpmNXVPTHBFbjFGN3d1NU94SFExR21UUkZyWGhRTlNyRXNHY2tNMHR4bWs2a2M5QmFnRQ?oc=5",
