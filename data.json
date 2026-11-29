@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:41+00:00",
+ "updated": "2026-11-29T14:56+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,14 +157,16 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 8
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -190,7 +192,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -208,7 +210,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -237,15 +239,14 @@
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +274,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Netanyahu-Eisenkot unity talks said to collapse, no further meetings planned",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0FnRG5LekpwbXRLQ0dld0hjdTlEU3VJQnZMVlN0NUpKbnFQZktyRWJmYmpWSDlqQkFlMTFPT2dXTV9qaVRLUFJRaFNGT3pybERxNEhsZnNUU3NxM0xleVhSRGFKZFBCLUkwLW11YzZpTnN4R1NEQktXZmtHZkloZ0ZIZ2RyOEg1dW0tVC1wdVVNa1dBMEVyaDNldjI3QW0zbjVaeWp2OEdUUdIBrwFBVV95cUxNUGRsd1hONXNpMXdfb3Vmd21RWU5MMklCSWNfUlFoZ1NXOUhtMktvRm4ySmxfNEhoLVJDMjdQeTlUU01BdTB1MXdGNFk1eXlNa0ItNVpIYWRTNjVqaklYX2hKZ29JaXNqNzVjN3M3RGxkMXhtVk5Jd0NQUXhzUnJKeE5LTW15cFFLSTBUTHJuTmlVMV9pQVc1eGx3dmh5SHI4QWUxc1AyYk5Kay1SaVBR?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "The Times of Israel"
+  },
+  {
+   "title": "Netanyahu-Eisenkot unity govt talks appear to collapse as Likud party attacks rivals",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnJaT2dPTUJHSjJMZDFMWEdXb2g4bmhlMlNRb24yWEFmOHhQQW11WnMzSHB4ZkZ4NmNOVzk1WVhzdGdsMC02ZkVobW1CMUlFN2lFNVJOWXQtaW4yOW5pVEJIdXZsOWVXVzJ0OHN4ZzZLYktpbFJ3ZUxYSWpnUVV5U1Qyb2lHTEtZaUVkNjNIeDlNZTRNcUdDSm81YUYzM0drUDdEekZzYVJub0EwQWc5NTg0ZklsYjliUDBhNzZRaTRjSGtoaFZzZ1Z2QUgtck4ybm5rV0JMU3J0VlNp?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ANI News"
+  },
+  {
+   "title": "Herzog Renews Offer To Mediate Talks To End Netanyahu Trial, PM’s Lawyers Accept",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWm1WVFhoVzB5YjhOT0hUaXo5bElWNEEtOUN3YUhDVV9VNHNSbWpjS0xYLTIwY0RRY3NJd0wyQTJadlZDMDlzcXNqcUNJVTZycklZYnRrc2gzdmo5RVJvdnhmRmpNb0xMSUlCaDBwTHB5RXBmb0R6OXBZQVVzMFJJUkhrWGpFcUN5RTJSaXE3Y1hZZ3JrRjNpS1UzSUtNbmVodTFaSHNnN2s2R2hoQzFR?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "VINnews"
+  },
   {
    "title": "ינון מגל עולה למתקפה על איזנקוט: \"חוצפן, שילך עם הערבים\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTXdoUC1oWkRTdGphamd4amRsaU9GcURjY19PWWt5M3hwWHZqUnRQLTFIQll6cjVXSVg2Ym1mT3lpakZPTXg1UWktdF9fajNGaVRyTXBSa0REME5D?oc=5",
