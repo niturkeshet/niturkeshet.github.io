@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:55+00:00",
+ "updated": "2026-11-29T13:10+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -191,7 +192,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -203,7 +204,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -245,7 +246,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -263,7 +264,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "הוועדה לביטול חוק השידורים החלה להכין את ההצעה לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LZmM0Z1BmX1dqNmZrejlVQVNVeXd2MFJRemdvdVlvQ09yaTlWdW5hNkVIbDlpUFhXcW9xTDl5ejFMOU5RMTJaQ0p4bVVua2JudnBWZlFtWnk?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "חדשות מבזק לייב"
+  },
   {
    "title": "ברקע המגעים להקמת ממשלה: בליץ החקיקה בכנסת נמשך | הוועדות שיתכנסו",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVHd6X2U1MnpSQ285UGdJR0VyYW4wSmZJbS1RTHZhZ2Fia2JzUjVuamxCcmxtZWRQYmRpd20zRTNJZk9SSzQ0MDBHUzZjM1hRbGtyeW5tZk1oX3preU5VekRQaUI?oc=5",
