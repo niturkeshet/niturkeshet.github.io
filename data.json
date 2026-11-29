@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:30+00:00",
+ "updated": "2026-11-29T21:45+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -208,9 +208,8 @@
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -263,9 +262,8 @@
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
