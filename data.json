@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:40+00:00",
+ "updated": "2026-11-29T13:55+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -245,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 2
+   "kept": 5
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +273,48 @@
   }
  ],
  "items": [
+  {
+   "title": "דיון סוער בוועדה לביטול חוק השידורים: קרעי קרא להחרים את הדיונים",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fQjBraHB4dWQxRG1WclE1ckVuaGYya3B0ZVhVRlA4elVDd0Jmd2hGN0tVOXNCa25lbldOcnJDUFhOWEpadDJ1Q3Jraw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "JDN"
+  },
+  {
+   "title": "הקלות לערוצים 14 ו-13: ערוצי הטלוויזיה ישלמו דמי רישיון לפי הכנסות",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsQjVzd0xYdFlmVUt1UVFBN0VZUUhwREk5VE1xVGxWdGxDWmNYSDlGYVVPRFMyNkJkNDRIUDR6X3A4alBDMnNPMmV0LTZFdnkzQWtXWHlmUGYxd28tYnc?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "YNET"
+  },
+  {
+   "title": "חדשות 04 - עימות בוועדת התקשורת | השר קרעי לבן ארי: \"את קוזאק נגזל, דרסתם את הכנסת\" | צפו",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwRUFEOXNyVmoxcWpxMWtnT2pKY1RrS3BDeklGcV85NGlNLXplZlBobXZtZ3hKWGx5bmhITGM0a3U2S0RkMFlFTHZ3?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות 04"
+  },
+  {
+   "title": "\"אתם רוצים אחדות כשאתם חלשים\": מהלכי גוש השינוי לביטול חוקי הממשלה היוצאת",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wLTNzSGpfZlZrQUR4aEFtMXhfUG1tMlE3cUxDcGlkMmRMTGtPVnFkYU9LcXFXRXBfT19WYlpSRVdsZ3huSGpWcFZZbWtwcy0wZGh4c0w3d01qV0VmVWlZeTZ6NVJFR01WdmJFNQ?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "גוש השמאל מתקדם בביטול חוק השידורים: \"אין מה להיות פה יותר\"",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13TGlSSmoxQkNjUFdpOXlsNHJjWVBUZjBmY0NENU91VkRSNGthX3A2d1VPd2JlemJWemYyZFp6UjdSNVYybTBsMGNzRERtZw?oc=5",
