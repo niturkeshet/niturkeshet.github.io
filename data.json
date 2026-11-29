@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:47+00:00",
+ "updated": "2026-11-29T00:02+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -183,14 +183,16 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -207,8 +209,9 @@
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -231,8 +234,9 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -244,7 +248,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -255,8 +259,9 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ביזפורטל",
@@ -272,6 +277,16 @@
   }
  ],
  "items": [
+  {
+   "title": "\"די לשטיקים ולטריקים\": המערכת הפוליטית מגיבה להצהרת נתניהו",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVElCWDV4bjdOVS1iSjVWQ2M1cVktSmp6a3RTSWpqOFo0NFcwcnNkb1hPXzAyM3ZIaXJuRjdzLWRNcUtzZHZZYlg3UlJYaHRoUVN0M1A3TW4xQUE?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-11-28",
+   "keywords": [],
+   "pv": true,
+   "publisher": "וואלה"
+  },
   {
    "title": "חדשות 04 - קרעי: \"ההיסטוריה תשפוט את מי שבשעת מבחן יפנה עורף למדינת ישראל",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWnUwWnNpU0xVc3Y2amJYY1hyd1RMRFBHaW1VZVN1SzFTN3JxbjhMaTlhQ2R6WlF3T3dURTVpUlFpdFBGbFpLaVRR?oc=5",
@@ -331,108 +346,6 @@
    "keywords": [],
    "pv": true,
    "publisher": "מעריב"
-  },
-  {
-   "title": "חדשות 04 - לראשונה בצה\"ל: חיילים חרדים הוכשרו כמאבחני בריאות הנפש",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SUFoxQ29tcklOUGJ5SW5Bak5yak9GS25vYlotWUlSNHlxZTdXNE1qTUJUdmZWRlJlSnFBU2Z3MkxTVDVNRTZyYlZ3?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "Gadi Eisenkot bloc moves to cancel Benjamin Netanyahu coalition laws before they take effect",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmeHVsWm12SnpTUlFBTVQtSGVRanRpLXRCQjk2QW43NmJ6b2Y3dUFOSXNLSjJsa0ZaVi01VVRtVnBKMnJtSGxkc3hsMmpLY1RDbE9odnVUY3RsaWtfTHpnQTJzWmVuN29tOTVxMHlCZXpSRlZUZmpTTFdZcw?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "The Jerusalem Post"
-  },
-  {
-   "title": "Who replaces whom? The emerging lineup of Gadi Eisenkot’s potential government",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Y1liVm5aYlhLTEY5VlE0WWdzM1dFR2FBejI5U25za0hEdE1NUGN0NTZDSE84SzkydWdlcnFBMG11Y2pUQjBKdjU2UVNqMFJIYVVNQ3p3?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "Ynetnews"
-  },
-  {
-   "title": "גולן במקום בן גביר, פורר יחליף את לוין, רייטן את קרעי: חילופי השרים הצפויים",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EOFEtZFRHNXROVjdZekd4VzVGc1V1VWRDa0h2Tk1WR21CQl80U3V6WXlhcE9kb3hNT2tBRGhEeWdJWFlCSE1DTkdYanBHbkdGZU1FYVR0Tms4QQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "YNET"
-  },
-  {
-   "title": "עומר אדם הגיע, יעל שלביה נעלמה: זו הסיבה לפי מקורביה",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JSXgzZDZfWlpoczZlVDdabXYwbTN5VlVsV0VNTG83SWFjZTBnYXdWOUg2SmRCcmM4alVrbTFHWXRhYngxM2JEclRFWkFxMFdyLThPa3UwR3l5WmxrUjF3?oc=5",
-   "source": "חיפוש גוגל · אבי ניר",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "רעידת האדמה במשפט נתניהו, המהומות בכנסת והאיום האיראני: קולות השבוע",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qRHBDZ29LTzhQLXlnUGZJQ0NMQVoyelltVksyRnRETDZxUzN1YTBVSFh2WWVvNnNldVYxVzlyYTF5amRkNzJzUmdERTUtUQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "אמס"
-  },
-  {
-   "title": "איזנקוט יכול להשביע ממשלה בתוך שבוע, אבל ייתכן שלבנט יש תוכניות אחרות",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTVCVnV0WVE2dW1vTDhxTTlVai0yLUJ6X29JQmlKTldJV2ZWR3c3N1dsTVdnb0pZQzRsZzJ2ZV9RdFRSNHZuR3FqaVREMHN1VmVyN05QZXlaUmVJd0hDOW9qbzdkdkV1NTBLLVkyTm5UN3ZlTXBlWWxrbDV0NmVuYW9sX3ZzN041TmhaWURBcEd3NGk2WjhQR0g2WTRacExSWGRMYnUwZTNrc1k?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "הארץ"
-  },
-  {
-   "title": "יונית לוי נעדרה: המסיבה היוקרתית של קשת 12",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LeEJLcTRlTUhlZmNUVjdrdzNybG9uZndXUUxuUGhweDJYS05UajJ4UjRtZnZGMXVNcEthQmUycWFYa0U4SFZaeFBfeUpzQ0FXcHN2Qy1KWFdKSGlf?oc=5",
-   "source": "חיפוש גוגל · אבי ניר",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [
-    "קשת 12"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "נותרו 9 ימים: בנט ביטל פגישה, גולן חזר למו\"מ וההכרעה מתקרבת",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlekh5VUVWeGFZWVVKTGsxTkIwZF9Ldy1ZcTBLZ2N2bmVodXUxeFVFcDNzS1J3TTVGTFNoWDJ0ZFYyNlJIZlM1WnE0NzVuZG8?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "C14"
-  },
-  {
-   "title": "ראשת הממשלה וממליך המלכים: מי באמת ניצחו בבחירות?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU5Vd0t2UGVuSFdHVjFzN1FQTDA1LVRsSTlyRGNQV2lBRmVKa1ZjNUlyVHRsQUpScGE1VzdlMGc1M2ladXZteWV3RHF0NmhiYS1URHpyUW9rRjBjTERzSmxfRVIyY3dnNVRLMUpYcmN1M055a21xcUt6Z1ZaN3pKOUZ6dDR0eEFJRlpRVHgzZGh4STN5MGJfVGpRdXZMNWNRN1VsVFp5S0lXbEZyMTh3?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-27",
-   "keywords": [],
-   "pv": true,
-   "publisher": "TheMarker"
   },
   {
    "title": "מליאת הכנסת אישרה בקריאה ראשונה את ביטול חוק השידורים של קרעי",
@@ -3049,54 +2962,6 @@
     "ערוץ 14"
    ],
    "pv": true
-  },
-  {
-   "title": "\"הביצוע היה מגושם וכושל\": כך ניסה ניר ברקת להדיח את נתניהו",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFdtcnY4bWcwbG42c1NzcWw5ZDZyZHdOUW9INXBPSTYyQUJlOVA5VENVeW9jVlpGWTVobXJ6M1JSQ1RmVXhoOGtfT0JXSjdvai15S0FtX2tpYk9aak84bnA3VkxXNlpwU3BoeDNuSDdpRkM5aEU1Q1VPZlhMMEowamR0enJ5di1JNU1NT3VfSTBYM3k2WVc3QWdZNFFXNUlDTl9lMTczdWR0RHp0Y0dEVzRIdEV0UQ?oc=5",
-   "source": "ישראל היום · אילי זילברברג",
-   "type": "site",
-   "date": "2026-09-29",
-   "keywords": [
-    "ניר ברקת"
-   ],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
-   "title": "רונן ברגמן מאיים בתביעת דיבה נגד ינון מגל",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QWEtFOWFCdzVGNlBycU5mLU80LUYyb2pYXzJNdnpjMDFSUmxUTURQRVZtZFdMSWFGRVZWNFA3RTVUR2VZeXZZR2lGS3o3RWk1QnpvNENBT0F0YmkwdkdmTmx2UHA5OFHSAW9BVV95cUxOUnUxY1BMbUxZRFRXa2ExQ19KTDVOZ2NBN2NTSldMOHFXSmFvUkRYQ2xiZm1rVV9GN0E0Z1lXYUVIUjJobnN3WENMZkliZHNDcnB2UEk0OUtkRC0xZkNVMFpwUGxLMkgzRllxdEU0cDA?oc=5",
-   "source": "ישראל היום · אלינור שירקני קופמן",
-   "type": "site",
-   "date": "2026-09-29",
-   "keywords": [
-    "ינון מגל"
-   ],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
-   "title": "רביב דרוקר זוכה לתמיכה ממגיש ערוץ 12: \"הקריאה לחקור אותו מוגזמת\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sWTdEV3JDRVItYlA3dUMzWkxVTWJudmswbHI4TE01VV9NWkJTT2tGeS16Q3ZOODlYcnFncHdKS3E5b1NfaVl1cVRPT3FUcFVxaDNUZ2lIS0x4Y0lq?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-09-29",
-   "keywords": [
-    "ערוץ 12"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "רונן ברגמן באולטימטום לינון מגל: מחק, התנצל ושלם פיצוי",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nWmhvNm5HTUpRNlpsMk40RHNBRkNuTFNzbkdvbmV3TGRDdXRucVBoX2xCOVY4NzctQ3JBTmpnUzQ2NnBuQkpreEFCOTJ0bmFLM0hheXRfV0Mwd0NtRXdFMllMWDlsUdIBbkFVX3lxTE9VbUs5LUU4c1gySjJIWHZHRXhWRC0zOWV3bTBBV19fT0ZHMXM4eFN3ZUJLQ3phRUlwMzNfaEVNV3BFZi1wdUV1MFJsdmFhaTdnOEw0NGI0YTlRR2N0MVdRUkNfMnNfSjZ4bkJGUVFR?oc=5",
-   "source": "ישראל היום · אלינור שירקני קופמן",
-   "type": "site",
-   "date": "2026-09-29",
-   "keywords": [
-    "ינון מגל"
-   ],
-   "pv": true,
-   "publisher": "היום"
   }
  ]
 }
