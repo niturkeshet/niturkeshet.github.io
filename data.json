@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:24+00:00",
+ "updated": "2026-11-29T11:39+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -188,7 +188,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -236,7 +236,7 @@
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -270,6 +270,16 @@
   }
  ],
  "items": [
+  {
+   "title": "המטרה נתניהו, וכל האמצעים כשרים | ד\"ר איתן לסרי",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SZzQwT3JyZC16amkxM2lnR2xkdkFsSXludW5nREFZUXZaaWNDaWJnYmloZWVrRWRZY1pMZkhTRE8zZHluSFBkU0sxQXFhR01xWUhvNFlVX1hOU2h6dDlFY19FTXc?oc=5",
+   "source": "חיפוש גוגל · יפעת בן חי שגב",
+   "type": "google",
+   "date": "2026-11-29",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
   {
    "title": "כל העדויות במשפטי נתניהו; \"החקירה שעברתי צריכה להטריד כל אזרח במדינה\"",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iOHJLRmZldFctSi00WTJXUEd6WlFJZVYwRnl5NnNxTjR2amwyam10WnVmM3g0LU16aGFGQm1Kb3JuUnRaU2FOckhhQW5Qd0w1QkFoSVdGOWprbVB4M0xjZG9PNHJLSmM?oc=5",
