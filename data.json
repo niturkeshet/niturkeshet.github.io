@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:37+00:00",
+ "updated": "2026-11-30T08:52+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -273,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "בדרך החוצה: קרעי שוב מפנק את ערוץ 14 בהטבה של מיליונים",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sV2dGdjJvTUU2Unh4QVlra0ZleGdUQ3JoZ1c0aE4yZHUxLTd4T3M3ZS1yb0MwYkxydExnTm9hem1oTnZtcFYwQ0hBM2xQZjZXdS1NQ2lnWTRQdHZuVFpreC1ncWN0VXEt?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "כלכליסט"
+  },
   {
    "title": "ינון מגל: \"כרגע אין אירוע עם החרדים. הרב הירש מאוד מתנגד\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFJjdmVrUWgwX0pXc1ZQbHhCTUpBY1lBbHFfWHhCUmtzcFF3XzB4amxSMlFmeDlSOVB6eV9uWUI4WDVvakdnZ2VsMnBKdW9fbmtBczY5UmNWd0Rf?oc=5",
