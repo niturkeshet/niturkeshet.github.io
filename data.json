@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:41+00:00",
+ "updated": "2026-11-30T14:56+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -195,9 +196,8 @@
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -244,8 +244,9 @@
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": true,
-   "kept": 6
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -263,7 +264,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -274,7 +275,7 @@
  ],
  "items": [
   {
-   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות - תקשורת ומדיה",
+   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblVNN05WZy1Hakd5dXo2Z2RfS295WEpLLW5PRXRfUER1VkNqZTA2OWtTUTNsa25UWURQX3EySTlRNl9MN2xYbnhRTUFXcGpjbTBuV28xbUpNYnQxVDV6OTRMcFppcEozbmpJazltV3ZERGUwWkI2Wmp1N1F1NWVBbEhOVEYtRFdHZ2NXTXRNaGtPMVhmeTMwZHg2YUVMS0s0VHI2Z1M2WjhxYnM?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
@@ -284,17 +285,6 @@
    ],
    "pv": true,
    "publisher": "TheMarker"
-  },
-  {
-   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
-   "url": "https://www.themarker.com/news/themedia/2026-11-30/ty-article/.premium/000001a2-2c2e-d4e3-a3a6-ff2fd8930000",
-   "source": "דה-מרקר · יסמין גואטה",
-   "type": "site",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true
   },
   {
    "title": "פינוק של הרגע האחרון: ההטבה של קרעי לערוץ 14 ששווה מיליונים",
@@ -476,6 +466,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "C14"
+  },
+  {
+   "title": "רייטינג: הזמר במסכה בפסגה, אילה חסון עוקפת את חדשות 13",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54S1lIWURWSXc2M0VMX1lWd2VBWUVfQ0EwMFVhMXFlLVAybmR4Sy1aZDdhaUp4OG04R3R2bnFkWms2OFVLNDd6RGFDNkl3MEp1MWJsaTAtX3cwYU9yelZaYTd3?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "רייטינג"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
   },
   {
    "title": "חדשות 04 - קרעי קורא לחרדים: \"אל תמכרו את המדינה היהודית בנזיד עדשים\"",
