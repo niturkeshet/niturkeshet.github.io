@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:46+00:00",
+ "updated": "2026-11-30T00:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -184,8 +183,9 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -196,8 +196,9 @@
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -226,8 +227,9 @@
   {
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -244,8 +246,9 @@
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": true,
-   "kept": 6
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -263,7 +266,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -562,76 +565,6 @@
    "source": "חיפוש גוגל · אבי ניר",
    "type": "google",
    "date": "2026-11-29",
-   "keywords": [],
-   "pv": true,
-   "publisher": "מעריב"
-  },
-  {
-   "title": "\"די לשטיקים ולטריקים\": המערכת הפוליטית מגיבה להצהרת נתניהו",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVElCWDV4bjdOVS1iSjVWQ2M1cVktSmp6a3RTSWpqOFo0NFcwcnNkb1hPXzAyM3ZIaXJuRjdzLWRNcUtzZHZZYlg3UlJYaHRoUVN0M1A3TW4xQUE?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "וואלה"
-  },
-  {
-   "title": "חדשות 04 - קרעי: \"ההיסטוריה תשפוט את מי שבשעת מבחן יפנה עורף למדינת ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWnUwWnNpU0xVc3Y2amJYY1hyd1RMRFBHaW1VZVN1SzFTN3JxbjhMaTlhQ2R6WlF3T3dURTVpUlFpdFBGbFpLaVRR?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "הפערים עדיין ענקיים, אבל נתניהו הצליח לכפות את הדיון",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwbzdvX0Q5a2x4cWxFaGREVTBXdHc3QjdSdm1GRS1wTVhZQW01QjBrbUkyNjFscFBTeWNCRXdoNGVESzVDWXFzSVpEakpHVDJ2NExTcXc0RlZKUQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "YNET"
-  },
-  {
-   "title": "איזנקוט מזמין את נתניהו למו\"מ \"עוד הלילה\"",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ONlBCb3VxR1RQMTlxendHQnE0WEU1dWgzZF9WT0l5VVIyVmJwQmUyVmNkaVk4LUNPWTlVR3N1SHZHM0xTaWRZRA?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "ערוץ 7"
-  },
-  {
-   "title": "שינויים נרחבים צפויים בממשלת אייזנקוט: ליברמן, לפיד וגולן בין המחליפים הבולטים -",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VUjdTNEdsckFVS1RTTXJ6Qm9rdzBRamFCU2ZKQXh3TzRQcXlIeHl3Y0N5S01YSVRJeFI2U0RsdkIxdkV4OGRCbjBfZkN5UEFG?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "شبكة يافا الإخبارية"
-  },
-  {
-   "title": "Major Changes Expected in Eisenkot’s Government: Lieberman, Lapid and Golan Among Key Replacements",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RcnNQX25HOU5MdHlDTUE0clo3d3M5Q1VRUEtFV2FRU2ZsbFRja2NjeG9MLTdCbUlJRHpaY212c2NLMGNpLW5uaEFvTG0xbnFl?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-11-28",
-   "keywords": [],
-   "pv": true,
-   "publisher": "شبكة يافا الإخبارية"
-  },
-  {
-   "title": "מדינה בפוסט טראומה: השבוע הבנו אף יותר עד כמה חמור המצב כאן | לילך סיגן",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bmN5WVZXeVdPUFY5ajhUU25ISi1UUFNHbm0wRGNiaWJSN1Z2RUdMSWk0Y2xpRl9ac2JvakZqUzh2eWZfdnh4QTBKbDYwbkZ3MXVZdnBUOFhvYWg5UGZveU5aeTM?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-28",
    "keywords": [],
    "pv": true,
    "publisher": "מעריב"
@@ -3227,43 +3160,6 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
-  },
-  {
-   "title": "חנוך דאום וקשת 12 משפילים את \"הפטריוטים\" וערוץ 14 | רייטינג",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhekZoaDV0NkdTRlIwTGpUTWgtUUtKNEVwU0pLaFZ3OEZpMmlVYWc4cUF3VHduSUtBcGN3NzVsYUxmLXgwSW1Ddy1HQWVLMGVnSk13cnJia0UyQ25jaWI3WlBB?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-09-30",
-   "keywords": [
-    "קשת 12",
-    "רייטינג",
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "יעקב ברדוגו חושף את הצעת החוק הדרמטית שבכוונתו לקדם: \"אסור לחקור\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YOWJCTi1MN3lfQTFJTWZXUWE1ZE9zV0Z1Y3NWa1NnSEMwMUFvRFFSeTN3VWhoRUJ2OUdXLUU3U1VoY3k1UmRUckc0OWNBeHYtU0lNWE1rMFg4N29M?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-09-30",
-   "keywords": [
-    "יעקב ברדוגו"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "סוף להקלות: ערוץ 14 משנה סטטוס ויצטרך לשדר גם בערבית",
-   "url": "https://www.themarker.com/news/themedia/2026-09-30/ty-article/.premium/000001a0-ec6a-d272-adf6-fdee98ff0000",
-   "source": "דה-מרקר · יסמין גואטה",
-   "type": "site",
-   "date": "2026-09-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true
   }
  ]
 }
