@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:19+00:00",
+ "updated": "2026-11-30T04:34+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -263,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "מרכז יכין נפרד מחברי הכנסת היוצאים: כך נערכים ליוזמות הבאות",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YbUJ1VmxuNEc0ajBjeDFjYU9paTFQZHl6dkJEaGI0UDZFNXphUzIwOHowX1kzOEY2UXIxWFRySWh0NTJxRU5OQkFIUUlKNTQ?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "Eisenkot could announce coalition breakthrough within 48 hours, aims to swear in government next Monday",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jODNQb3FIaExPTWJJUjgxbkpBRkZsQzhwMTAxa1d1bm53b25rU0l2eWI1bGtaaEJiVDdNeERHZUk0b004czFOaXJJdXVWQ19aWXY4RWF6NA?oc=5",
