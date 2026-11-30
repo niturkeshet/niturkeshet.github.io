@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:52+00:00",
+ "updated": "2026-11-30T09:07+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -203,7 +202,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -263,7 +262,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +272,19 @@
   }
  ],
  "items": [
+  {
+   "title": "מתנת פרידה לערוץ 14: קרעי משנה את דמי הרישיון - ערוץ 12 ישלם יותר",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndEZoYllLdTdVQjdJdXpSSFY0bnBXZVBLX1BIemRZLWRla1ZwV0tJNlhpVk9WanpkVC1JbXcxZ1JtQnFGcGllcExFNmR6c08tVFdxS3BoNVNPdlFjNER4TDR4cG1JbmZUZ0ROdg?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 12",
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "בדרך החוצה: קרעי שוב מפנק את ערוץ 14 בהטבה של מיליונים",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sV2dGdjJvTUU2Unh4QVlra0ZleGdUQ3JoZ1c0aE4yZHUxLTd4T3M3ZS1yb0MwYkxydExnTm9hem1oTnZtcFYwQ0hBM2xQZjZXdS1NQ2lnWTRQdHZuVFpreC1ncWN0VXEt?oc=5",
