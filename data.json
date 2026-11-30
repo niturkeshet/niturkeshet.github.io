@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:40+00:00",
+ "updated": "2026-11-30T12:55+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -215,7 +215,7 @@
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -273,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "רגע לפני שעוזב: המתנה של קרעי לערוץ 14",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kVm50cTlhTm9wR1RkN0FtOTQ1ZEZkd3ZmaThLaVBwYW8zdUFXamhXbU1YODVFVUdQeGVScWpQQ2swM0JBNmNmYjNlNA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "בחדרי חרדים"
+  },
   {
    "title": "הוועדה לביטול חוק השידורים המשיכה בהכנה לקריאות שנייה ושלישית",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qdVM0WHBKU2lUSEEtTFNlVEwtSWVXRjdSdXowazUyZDdCb1duRzNRaGxoeEtiTFM0eUdPbll1X0ZRcjNORU0wMFljWQ?oc=5",
