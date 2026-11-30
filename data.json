@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:07+00:00",
+ "updated": "2026-11-30T08:22+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -190,16 +190,14 @@
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -275,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "ינון מגל: \"כרגע אין אירוע עם החרדים. הרב הירש מאוד מתנגד\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFJjdmVrUWgwX0pXc1ZQbHhCTUpBY1lBbHFfWHhCUmtzcFF3XzB4amxSMlFmeDlSOVB6eV9uWUI4WDVvakdnZ2VsMnBKdW9fbmtBczY5UmNWd0Rf?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-30",
+   "keywords": [
+    "ינון מגל"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "ערוצי הטלוויזיה ישלמו 1.5% מההכנסות במקום 11.4 מיליון שקל בשנה",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMlFUU2JUTTNVVDNDNUI1NlFxWFY2YmxnS0MzeEdKNWw4U2hSNlg5OWNGUUE0UldWOUEza2JGbG91UnF5Sjh5RHl4RUxiM2dMd2dzV3R5bkF4aDczS05yQ2I1XzFFUUFQbGNvODJkV3JOTHhWNktlNGd3OU5pXzQ?oc=5",
