@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:07+00:00",
+ "updated": "2026-11-30T09:22+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -202,7 +202,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -262,7 +262,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,7 +273,19 @@
  ],
  "items": [
   {
-   "title": "מתנת פרידה לערוץ 14: קרעי משנה את דמי הרישיון - ערוץ 12 ישלם יותר",
+   "title": "שלמה קרעי מציל את הערוצים הקטנים: כך ישתנה התשלום לרשות השנייה",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MWFFCVVluSGgzQVpxdXBBcE9MQVZMMDhOUzNBa2stYjZRNVVTb0l2TUdHLW9IcHZ3VnN0UVBRSW1kMWp6WjBQQ0tWUUFmcDc0ai1GTkhqMlNSMnJE?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
+  {
+   "title": "מתנת פרידה לערוץ 14: קרעי משנה את דמי הרישיון",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndEZoYllLdTdVQjdJdXpSSFY0bnBXZVBLX1BIemRZLWRla1ZwV0tJNlhpVk9WanpkVC1JbXcxZ1JtQnFGcGllcExFNmR6c08tVFdxS3BoNVNPdlFjNER4TDR4cG1JbmZUZ0ROdg?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
