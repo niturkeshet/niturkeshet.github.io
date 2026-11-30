@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:26+00:00",
+ "updated": "2026-11-30T14:41+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -196,8 +195,9 @@
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -220,9 +220,8 @@
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -257,15 +256,14 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -276,7 +274,7 @@
  ],
  "items": [
   {
-   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות - תקשורת ומדיה - TheMarker",
+   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות - תקשורת ומדיה",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblVNN05WZy1Hakd5dXo2Z2RfS295WEpLLW5PRXRfUER1VkNqZTA2OWtTUTNsa25UWURQX3EySTlRNl9MN2xYbnhRTUFXcGpjbTBuV28xbUpNYnQxVDV6OTRMcFppcEozbmpJazltV3ZERGUwWkI2Wmp1N1F1NWVBbEhOVEYtRFdHZ2NXTXRNaGtPMVhmeTMwZHg2YUVMS0s0VHI2Z1M2WjhxYnM?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
@@ -781,6 +779,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "מעריב"
+  },
+  {
+   "title": "יונית לוי נעדרה: המסיבה היוקרתית של קשת 12",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LeEJLcTRlTUhlZmNUVjdrdzNybG9uZndXUUxuUGhweDJYS05UajJ4UjRtZnZGMXVNcEthQmUycWFYa0U4SFZaeFBfeUpzQ0FXcHN2Qy1KWFdKSGlf?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-27",
+   "keywords": [
+    "קשת 12"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
   },
   {
    "title": "רייטינג: אילה חסון מושכת צופים לערוץ 14 - כאן 11 מתרסקים",
