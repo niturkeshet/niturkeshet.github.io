@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:09+00:00",
+ "updated": "2026-11-30T11:24+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -171,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -215,7 +215,7 @@
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -244,8 +244,9 @@
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": true,
-   "kept": 5
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +274,28 @@
   }
  ],
  "items": [
+  {
+   "title": "מתנת פרידה: קרעי מעניק לערוץ 14 הטבה נוספת בשווי מיליונים",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2xkYjZZSEtIcE0tMGpSN3hoZ0tCZUptd25zRmhtcWZyT0ZFYkRBcjRFTmZMdk44QWhUMGNYX3VpOVlCaWs1QVcyTE9HbDhfZVNjMm9xN3ctQ3JwQUhxV0x0dmcwYVNLZlJCQ0dCZ280WGhHZ3ZUNFd2NWp1U2FsX2RPS01XMTA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "mako"
+  },
+  {
+   "title": "\"חברות ושיתוף פעולה\": מפלגת ווקס שואפת לשנות את היחס לישראל",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxbTRPWmZBa0NuSFVQcm01S09DTnRmcFIyZE82NWNuVDV4UzdWUUlXTVFZYlhBMHR4dktTV2M2TC1FcU0tQWtiVzhpNlRfNGJseTRoY0gtQXdhdG1RLTJrMjY0RjdNU1BOdV9kUVh3b2hOb0M4VklreQ?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "שלמה קרעי מציל את הערוצים הקטנים: כך ישתנה התשלום לרשות השנייה",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MWFFCVVluSGgzQVpxdXBBcE9MQVZMMDhOUzNBa2stYjZRNVVTb0l2TUdHLW9IcHZ3VnN0UVBRSW1kMWp6WjBQQ0tWUUFmcDc0ai1GTkhqMlNSMnJE?oc=5",
