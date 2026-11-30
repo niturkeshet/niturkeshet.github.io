@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:54+00:00",
+ "updated": "2026-11-30T12:09+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -245,7 +244,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +272,28 @@
   }
  ],
  "items": [
+  {
+   "title": "הוועדה לביטול חוק השידורים המשיכה בהכנה לקריאות שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qdVM0WHBKU2lUSEEtTFNlVEwtSWVXRjdSdXowazUyZDdCb1duRzNRaGxoeEtiTFM0eUdPbll1X0ZRcjNORU0wMFljWQ?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "JDN"
+  },
+  {
+   "title": "חדשות 04 - מנדלבליט בעדותו במשפט נתניהו: ננקטו נגדי פעולות בלתי חוקיות במשטרה ובפרקליטות",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyM2tkV2ttRFZ6R0lpSmpTRGZ4Z1hVVHgzOFVyN3M2X2tfcDllR2RyTGhxY293R0cyQXN3ODJDY0dkNDdZckJ6bEFn?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות 04"
+  },
   {
    "title": "חדשות 04 - אלמוג כהן בעקבות הסערה בוועדה של מנסור עבאס: \"חבורה מופקרת שמכרה את ילדינו לאויב\"",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84WmZYTW9RTXJLX2x6SC1XSXRXSW12NHY4dFRVRDRwcGd2enB6ZDFkUTJhcTRSMzBIUG5vaW9LaFo4YjA3QUREbW5B?oc=5",
