@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:56+00:00",
+ "updated": "2026-11-30T14:10+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,16 +157,14 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 9
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -204,7 +202,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -274,6 +272,29 @@
   }
  ],
  "items": [
+  {
+   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
+   "url": "https://www.themarker.com/news/themedia/2026-11-30/ty-article/.premium/000001a2-2c2e-d4e3-a3a6-ff2fd8930000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true
+  },
+  {
+   "title": "פינוק של הרגע האחרון: ההטבה של קרעי לערוץ 14 ששווה מיליונים",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNWdRNnZlRlF4V0FyQ29KTUtYcENwMlVRZmo3N1BNSGRMeS00VldFY1B0M2xnTGo3QTlOSWVMYk9KTGRRNE5kbkJzYUMyNGtPSkF6cXFvdzF5TmRickVNOFFKVHQ0ZlNBeUFEeUtaejdXd9IBekFVX3lxTFBEalo3SnRXeV9JUDN3MFhkUXZXNGM0WWVSUkVORFpIeFEtZDJEU3g2bXRhcWcwRGw5Q1NRREtuY2xxaHN1VkNTcjRwYkhNcUlhSzRFdmdLT2hxcXljM2Q3SkFYMkU2Zl9pM2oyZDhDSGpTTHdvQzJNNHBn?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "כיפה"
+  },
   {
    "title": "\"לא מתייעצים, סוגרים איתו\": מה סיפרו לינון מגל על נשיא העליון?",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DRmM0X2N4OFFCR1BvRUtWRVpuZjRVaG5pVEJyU0dZX0RWNGRJaEpYR29QWDE1QS1uTHFBUi1nWDZxTFFJaVMzbXNia2gwNndhWVhWS1ZIbWMwdWNf?oc=5",
