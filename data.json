@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:39+00:00",
+ "updated": "2026-11-30T11:54+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -238,15 +238,14 @@
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "חדשות 04 - אלמוג כהן בעקבות הסערה בוועדה של מנסור עבאס: \"חבורה מופקרת שמכרה את ילדינו לאויב\"",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84WmZYTW9RTXJLX2x6SC1XSXRXSW12NHY4dFRVRDRwcGd2enB6ZDFkUTJhcTRSMzBIUG5vaW9LaFo4YjA3QUREbW5B?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-11-30",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות 04"
+  },
   {
    "title": "נציגי משרד התקשורת נעדרו מדיון ביטול חוק השידורים בכנסת",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02MHNoZGNwcFBNX09CTTdBUHZ0OG8yRmJid05rc09obGNoWUxaMEhPYkNjLVlmaHQ1cDA5SGVtd2wxQ3BLam1QYmY2WkZtMzlvRFZXSW1sUTI?oc=5",
