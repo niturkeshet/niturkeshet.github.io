@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:46+00:00",
+ "updated": "2026-11-30T22:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -184,8 +184,9 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -256,8 +257,9 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ביזפורטל",
