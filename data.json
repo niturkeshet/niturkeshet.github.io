@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:02+00:00",
+ "updated": "2026-12-01T21:17+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -232,9 +232,8 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "קרעי נואם כמעט חמש שעות ברציפות בניסיון לעכב את החקיקה",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MZmV5TGI5RG0xcXdnbktpeElWY2hweG5QUy1lMVRwem04ZjNTWGZJYllad3ZqT1VROVAzNmlVSjdObGNlRDAyQQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ערוץ 7"
+  },
   {
    "title": "רפפורט במו\"מ מתקדם על המשחק המרכזי בליגת האלופות לערוץ 13",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5",
