@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:10+00:00",
+ "updated": "2026-12-01T12:26+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -232,8 +232,9 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -245,7 +246,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 4
+   "kept": 3
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -263,7 +264,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -307,7 +308,7 @@
    "publisher": "הארץ"
   },
   {
-   "title": "התיקים שבנט יקבל מאיזנקוט - והמשרדים שצפויים להיסגר | הרשימה המלאה",
+   "title": "התיקים שבנט יקבל מאיזנקוט",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlRWc4UzVLTzNVMGVVeWZwU1BsUHoxOXlWZFVSTWxFQlgySlZzNlNiSm1NaXBNSlZ5WFpLX181OVB6TXQ1aFRuWndueUtKWF9xbnJKYWxDYmYwbjh0Wm5OclRESXhlTW90elhQdQ?oc=5",
    "source": "חיפוש גוגל · מירב בן ארי",
    "type": "google",
