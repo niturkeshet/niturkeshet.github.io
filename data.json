@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:17+00:00",
+ "updated": "2026-12-01T21:32+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "On the way to a record? Karhi speaking for nearly five hours",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTW5sT0YzZzdya1NIVGZacFU5dzk2V1BZeFo0eHZVbjV4VjlSVXFHVzlEWkRjZ1NkdTUyRExSNDBLcUxYQnktclpFRkRERklfVEk3bUJCaVIxQQ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Israel National News"
+  },
   {
    "title": "קרעי נואם כמעט חמש שעות ברציפות בניסיון לעכב את החקיקה",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MZmV5TGI5RG0xcXdnbktpeElWY2hweG5QUy1lMVRwem04ZjNTWGZJYllad3ZqT1VROVAzNmlVSjdObGNlRDAyQQ?oc=5",
