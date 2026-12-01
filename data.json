@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:08+00:00",
+ "updated": "2026-12-01T09:23+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,14 +163,16 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 9
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -201,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -271,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "שר התקשורת חתם על תקנות להסדרת דמי הרישיון של ערוצי הטלוויזיה: הפחתת חסמים לערוצים קטנים והתאמת התשלום להכנסות הערוץ",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DY25VeHZsNEQ0LW9ZN0VLdENVeExRUjl1NTJlOW5wc1pWNW16YXl1UmRNNFU3TFZZSUF4OURXdHR5aUNJbHdjY09aOUM?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "אתר השירותים והמידע הממשלתי"
+  },
   {
    "title": "השר לענייני ערוץ 14",
    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5acms1QlVfbUhGUmloV1FUOUE0dlB1aVpHaEhKM00zcVZEbzJtTS1fMjdTVnhRUng2aGlkekZVbw?oc=5",
