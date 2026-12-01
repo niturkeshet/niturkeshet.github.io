@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:57+00:00",
+ "updated": "2026-12-01T14:12+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,16 +163,14 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 10
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -203,7 +201,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -273,6 +271,27 @@
   }
  ],
  "items": [
+  {
+   "title": "בלווטניק בדרך להביא את ליגת האלופות לרשת 13",
+   "url": "https://www.themarker.com/news/themedia/2026-12-01/ty-article/.premium/000001a2-3168-d4e3-a3a6-f36b18e80000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "רשת 13"
+   ],
+   "pv": true
+  },
+  {
+   "title": "בג\"ץ ביטל את החרם הממשלתי על קבוצת הארץ בגין הפליה ופגיעה בחופש הביטוי",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91UnpZVWo4OUJkdDZaMG1iYThTZHF6SVQxb1JEVU8xRmc2eUgyR1BQbDFOZnhmN2dZc3RtaUlMbG5nbkRlZkZGVUdXNXc4MV9SUTBxNUNwc0ZMdUozdkw1M2ln?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "News1 מחלקה ראשונה"
+  },
   {
    "title": "ההבטחות של איזנקוט לבנט ולליברמן: כך מתגבשת הממשלה | וואלה חדשות",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zVkY5VXVqZWFxQ090eDFmUDg0dmN1dVpuaEpveGVRc3lBWWVZbGlCYnZBZk1zQ0dvVXJWUGQxWHJHWVR3MUNxdHZJTHNjWjB5bVN6X19Lb1EzNG8?oc=5",
