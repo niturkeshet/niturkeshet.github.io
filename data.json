@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:47+00:00",
+ "updated": "2026-12-01T21:02+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -232,8 +232,9 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -273,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "רפפורט במו\"מ מתקדם על המשחק המרכזי בליגת האלופות לערוץ 13",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "רפפורט"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל"
+  },
   {
    "title": "הוועדה המיוחדת דחתה כ-1,200 הסתייגויות לביטול רפורמת השידורים",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CcHlCNy10ejc2ZVhGVm9XSzRhV3dyT1RpcnFoQ1pyaXRPM1RIWFZRWkVMSVFfVDVjZExoMnBGUUVGR0drMXowUXlmLW42QTZzZVI1V1FXcE8?oc=5",
