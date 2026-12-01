@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:58+00:00",
+ "updated": "2026-12-01T16:13+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -263,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Supreme Court unanimously overturns government's decision to boycott Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OMXI5TVNybnNGMTRlM0Q2NTVHQ0Nqbi1FX1haMmU2SGl2R1RtWjBCSnNtZDhhYjFiSjV5c3hGdS1rUDVlRTZsNlZHVGxjNmVwSEI3Q0c3VHRIUQ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Israel National News"
+  },
   {
    "title": "בנט יקבל שלושה תיקים | איזנקוט מתקרב להקמת ממשלת מיעוט",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RWjFjWG5GTEc2WjdLSDh0emd3LWRUSXhxSjlxVERybjZVXzdKdkNwSVpraElBbUdVcW8yS0NNZFhMMGpBS3RrWQ?oc=5",
