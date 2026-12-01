@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:27+00:00",
+ "updated": "2026-12-01T13:41+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -204,13 +203,13 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -246,14 +245,13 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 9
   },
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ice · תקשורת",
@@ -275,6 +273,46 @@
   }
  ],
  "items": [
+  {
+   "title": "בג\"ץ ביטל את החלטת הממשלה להפסיק את ההתקשרויות עם עיתון \"הארץ\"",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QS2l1VVo3ek1ZRnhJWVFwSnhsSHhEOFRLR0xrRWJVeFZrWWNoQUlIWGJVc2EzUDdWOFY0VXVuaUxORFNGNHhseXBkU2JpeVJuMS1ubkFNMWllUjZVaWFzRHZxSQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מקור ראשון"
+  },
+  {
+   "title": "High Court Overturns Government Cut-Off of Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHNRWXg5bTZxaVR5Ym5SeF9pQWswWE91Ul9vYVNGMkZfaVRJdzJXZ1NIMGxMSUlia2pPNnpjUlRMMDhxX0dVbXNtMGF5QzB1b3FqczQ3RDJZeGNfTVNuaE1BMnJQWnI4S2hWSDRyZnZ4d3JleTFfLVRLR1JHUmRvR3VReVlCSTdl?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JFeed"
+  },
+  {
+   "title": "מסתמן: זו שרת התיירות החדשה",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SMm5vYWJURHpxOWtTR3VmZXJKZC1UejQzaHBodE5JNjd6eGllQ2hoUGxBZ1BRY2pkZC1hVUVTcEpzbDFRRXBkeTZfSTRtVzZTWkQ0?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "PassportNews"
+  },
+  {
+   "title": "מסתמנת ממשלת איזנקוט: רשימת השרים והתיקים שנשמרו לחרדים",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqRkRldUswZktDak8xdDd5N0VtZzBESGg4a2tIenZjdDVxRTZlaFV3SHNIZkk1cHlCVkhvMTB4T0NTWGhVdTluYW15NA?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "בחדרי חרדים"
+  },
   {
    "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TdG1ySUxlY3U5RkVnTjJOcjRRM0c1N2V5MmJfaEpWak1NS28xWkwwZVJXTDJTczNLR0gtN1hvSkxUaERGczM4eVBMZGtIa2xVTjR1cjdtUkYyUQ?oc=5",
