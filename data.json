@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:29+00:00",
+ "updated": "2026-12-01T17:45+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -202,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -262,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -272,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "חדשות 04 - קרעי לגוש השמאל: ״פעם סרבנים תמיד סרבנים. לא לעולם חוסן!״ | צפו",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRR1YzSXVQV2RRYlU0MXlOY3B6M2FNS2p6bDlETzFFY0xPcExHakxXa3RKUG1lSzU1WXdFbGFSV2ItSnBKa3hBRDJB?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות 04"
+  },
   {
    "title": "קרעי הודיע על פיליבסטר בכנסת; נתניהו נפגש עם יעקב אשר",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DTklTY3E0clltTVN3NkEwcERYWXJvWDE1ZVlmX0pZcHFocUxXVVUzV2xmSWtLZnQ0MmtTUzkwbE0tYk5NeEZwTlc5Z0swN2UzTHNEVDduUHc3M0lPcWRRd1Vn?oc=5",
