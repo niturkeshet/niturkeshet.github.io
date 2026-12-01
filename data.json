@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:25+00:00",
+ "updated": "2026-12-01T11:40+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,15 +163,15 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 9
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -226,7 +226,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -272,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "\"נולד לנו בן\": יקי אדמקר הפך לאבא בפעם השישית",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtTjdlM1ljWE1iYU41X0VjWUtpRDdwYmg1SnZwRmhOdE0wMVV0Um5rMUVYMHU3ZGR3WGo2UVVtdjhvWTRnSjFhM0tJNHFGWEUwNzZzMVM3UXphRGpaMnU4QWFB?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "TMI"
+  },
   {
    "title": "ערוץ 14 תחת מתקפה מעורך \"אולפן שישי\" בקשת 12: \"קשקוש\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tVXR6WnNKNnlIV3dPa3ptLXY1dzZacy1YRmI1NGk1Y2N2Y3ZnaUtESXI3SExWMUZPdVZNdmNIckZBa1o0ZkpLSmRXT0J6T3lHTmllUjJJaFFHamxI?oc=5",
