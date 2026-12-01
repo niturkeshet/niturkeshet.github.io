@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:12+00:00",
+ "updated": "2026-12-01T14:27+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,14 +163,16 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 10
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -261,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 7
   },
   {
    "source": "כלכליסט · עומר כביר",
