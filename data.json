@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:41+00:00",
+ "updated": "2026-12-01T13:57+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -245,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "ההבטחות של איזנקוט לבנט ולליברמן: כך מתגבשת הממשלה | וואלה חדשות",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zVkY5VXVqZWFxQ090eDFmUDg0dmN1dVpuaEpveGVRc3lBWWVZbGlCYnZBZk1zQ0dvVXJWUGQxWHJHWVR3MUNxdHZJTHNjWjB5bVN6X19Lb1EzNG8?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "וואלה"
+  },
   {
    "title": "בג\"ץ ביטל את החלטת הממשלה להפסיק את ההתקשרויות עם עיתון \"הארץ\"",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QS2l1VVo3ek1ZRnhJWVFwSnhsSHhEOFRLR0xrRWJVeFZrWWNoQUlIWGJVc2EzUDdWOFY0VXVuaUxORFNGNHhseXBkU2JpeVJuMS1ubkFNMWllUjZVaWFzRHZxSQ?oc=5",
