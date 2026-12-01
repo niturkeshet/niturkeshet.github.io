@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:30+00:00",
+ "updated": "2026-12-01T18:46+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -202,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -249,8 +250,9 @@
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ice · תקשורת",
@@ -262,7 +264,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -272,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "חדשות 04 - דרמה בכנסת: השר קרעי פתח בפיליבסטר שצפוי להימשך עד הבוקר כדי למנוע את קידום החקיקה | צפו",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00OExFXzhpUURKaVY0bkN0ZjRCS2RYaDFJVm1GLXNSZ29TNEhSODhybHo4cGlFeVBZaGtGYS1MOXkxRDFmZ1g5dzZB?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות 04"
+  },
   {
    "title": "חדשות 04 - קרעי לגוש השמאל: ״פעם סרבנים תמיד סרבנים. לא לעולם חוסן!״ | צפו",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRR1YzSXVQV2RRYlU0MXlOY3B6M2FNS2p6bDlETzFFY0xPcExHakxXa3RKUG1lSzU1WXdFbGFSV2ItSnBKa3hBRDJB?oc=5",
