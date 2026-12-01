@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:13+00:00",
+ "updated": "2026-12-01T16:29+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -263,7 +263,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -273,6 +273,26 @@
   }
  ],
  "items": [
+  {
+   "title": "הפתעה בכנסת: גוש נתניהו שולף מהלך סודי נגד התכנון של גוש השינוי",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mOEFZQ05yTlhjcmpqd09RUUc4V2hNVjdSRVhCVGtaLU9Wd1B1M0RRTmMwaUxpSXRBQXg1c0FMZGxTdUEwbUtnOTktZjg5TTZ5Wk9EUS13TEVkcmFMRVNZV0FQaHlhbF85RVFfTU1RN3Ewd9IBekFVX3lxTE9XXzNaQ2Z1Rml6dm52VE1xeTVfbUNyVGNBaU1jdDM3N3lFY1g5cmk4MW9EYmpXQ0xxTWZJNFU5WVFWOXhoQTZLRlEwTm03VkZEWWlqSWxoTWlNNm9yVUFxNFc4SnJxMno1YWJNNGYyeGRYeUFvUDYzRzhn?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כיפה"
+  },
+  {
+   "title": "השר קרעי פתח בפיליבסטר במליאה לעיכוב החקיקה של השמאל",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15by1XUm4tS1QwZ3NKM2RxUXQ5YngxdWZpV29fazdhQ3dPVmJjQ1dPQnJ4SFlpbUxzOUZJWU0xU0FjcFB4MXBoSVJLLTdiUQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "Supreme Court unanimously overturns government's decision to boycott Haaretz",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OMXI5TVNybnNGMTRlM0Q2NTVHQ0Nqbi1FX1haMmU2SGl2R1RtWjBCSnNtZDhhYjFiSjV5c3hGdS1rUDVlRTZsNlZHVGxjNmVwSEI3Q0c3VHRIUQ?oc=5",
