@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:38+00:00",
+ "updated": "2026-12-01T07:53+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -178,8 +177,9 @@
   {
    "source": "הארץ · עידו דוד כהן",
    "kind": "site",
-   "ok": true,
-   "kept": 5
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "ישראל היום · אילי זילברברג",
@@ -273,6 +273,21 @@
   }
  ],
  "items": [
+  {
+   "title": "רייטינג: אופירה אסייג וקשת 12 מביסים את ינון מגל וערוץ 14",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbFRKZmpOMG9uZnNnd0plTzVLSkxfWEZ5ZVJUbFRaME96ek41NHdrTTZWcmxvOTQ0RktTMy1tWm1ja3Jtd2E1ZEt2Rld6U25ZXzA2WEk2dlpnMHZZWDlPRHJB?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "קשת 12",
+    "רייטינג",
+    "ינון מגל",
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "חוק השידורים יבוטל למפרע; בן ארי לקרעי: \"אני לא גננת\"",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLLW1FeGRCRVR6TU1PR1U5aHFiak9uQW1LdkZNM3lza0JLS2xPeXVvd1NFanRadGV2dXBLRjlVNVpRSEdFM3dXOUhwTkNWVzFCQWdYQjVPYVo5NnpXZkROMWN3?oc=5",
