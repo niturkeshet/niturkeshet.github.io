@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:01+00:00",
+ "updated": "2026-12-01T20:16+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 10
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -184,9 +183,8 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -257,15 +255,14 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -275,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "הוועדה המיוחדת דחתה כ-1,200 הסתייגויות לביטול רפורמת השידורים",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CcHlCNy10ejc2ZVhGVm9XSzRhV3dyT1RpcnFoQ1pyaXRPM1RIWFZRWkVMSVFfVDVjZExoMnBGUUVGR0drMXowUXlmLW42QTZzZVI1V1FXcE8?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות מבזק לייב"
+  },
   {
    "title": "סערה בכנסת: קרעי בפיליבסטר ממושך נגד כינוס הוועדות במקביל למליאה",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcGlkUmpXSHIwTEFyMGd4dEdmb21PdU9kQ2JSSFdaaUJjQWNFWGl0THBCckdYWmFER2JYOFRxbm5GeG5wNm0zQjdjcw?oc=5",
