@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:46+00:00",
+ "updated": "2026-12-01T19:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -171,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -250,9 +250,8 @@
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ice · תקשורת",
@@ -264,16 +263,27 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "title": "סערה בכנסת: קרעי בפיליבסטר ממושך נגד כינוס הוועדות במקביל למליאה",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcGlkUmpXSHIwTEFyMGd4dEdmb21PdU9kQ2JSSFdaaUJjQWNFWGl0THBCckdYWmFER2JYOFRxbm5GeG5wNm0zQjdjcw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JDN"
+  },
   {
    "title": "חדשות 04 - דרמה בכנסת: השר קרעי פתח בפיליבסטר שצפוי להימשך עד הבוקר כדי למנוע את קידום החקיקה | צפו",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00OExFXzhpUURKaVY0bkN0ZjRCS2RYaDFJVm1GLXNSZ29TNEhSODhybHo4cGlFeVBZaGtGYS1MOXkxRDFmZ1g5dzZB?oc=5",
