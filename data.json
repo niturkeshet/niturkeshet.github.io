@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:58+00:00",
+ "updated": "2026-12-01T15:13+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -262,7 +262,7 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 7
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -272,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "בג\"ץ ביטל פה אחד את החלטת הממשלה להחרים את עיתון \"הארץ\"",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkhtN1JPYmY3V3lnR1dPS2ZlOElnVWJNVkZFZ2RaUE5LSUVjREVFcW9RM2JVUlFSUEhOcl9nZW95dlNzMHRubUk3NTRXNi0xVkY3b19xSERJNnctV1RFUzJwRmRPVU0xa1J2Z0laLXotRGQwNlFwOWE3X3FnSXlDN29zdy1ITmc?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [],
+   "pv": true,
+   "publisher": "mako"
+  },
   {
    "title": "פה אחד: בג\"ץ פוסל את חרם המודעות הממשלתיות ב\"הארץ\"",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0SlAtZUVvNTZOc2JXOWJXTVI4aldzR0RTNW1aQzNFS1R1Q0RXWm9sSjAybXhoNkxmMXZqZ21zRzFicUNrSG5fc3hBakNRZjg1M0ZiaW9fbUQ2Ny14VWc?oc=5",
@@ -303,7 +313,7 @@
    "publisher": "C14"
   },
   {
-   "title": "בנט שר אוצר - ויקבל את רשות החברות; טרנר לתחבורה, בן ארי - בתיירות - פוליטי",
+   "title": "בנט שר אוצר - ויקבל את רשות החברות; טרנר לתחבורה, בן ארי - בתיירות",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmtjd1hWSGNzUkZiMWNhak9RZGRDMzZjOXA1c2NWU2xxLVFWdlZkUm5ldUozV29oSXBtcU9ISW5lT3JCYjVIaVhGLXRXWHhBSWlySXQ2UUh0aGI4QjU4aE9mdTA4WF9kaHpYcTN5WjU4OHZuMTZ0aXVsMGM1WldtV180bm5xamV1NVJDSG1UanFPa0JZWVlycVhtOGhNMHBLVG8wWTdoQXczMWs?oc=5",
    "source": "חיפוש גוגל · מירב בן ארי",
    "type": "google",
