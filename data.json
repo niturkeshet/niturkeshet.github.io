@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:09+00:00",
+ "updated": "2026-12-01T10:24+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -214,7 +214,7 @@
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -272,6 +272,18 @@
   }
  ],
  "items": [
+  {
+   "title": "ניר ברקת נגד נתניהו: \"משוחרר ממחויבות אליו\"",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNVjV3Q19TcmpaX2JXM2YySWRpT2RFbHpmSUI3elJhRWxEMnNmSTFtTmgxQXZiNi1PM3ZmZmZqUDh6bkhYUllGVHBUSGg?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-01",
+   "keywords": [
+    "ניר ברקת"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
+  },
   {
    "title": "שר התקשורת חתם על תקנות להסדרת דמי הרישיון של ערוצי הטלוויזיה: הפחתת חסמים לערוצים קטנים והתאמת התשלום להכנסות הערוץ",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DY25VeHZsNEQ0LW9ZN0VLdENVeExRUjl1NTJlOW5wc1pWNW16YXl1UmRNNFU3TFZZSUF4OURXdHR5aUNJbHdjY09aOUM?oc=5",
