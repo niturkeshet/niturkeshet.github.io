@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:26+00:00",
+ "updated": "2026-12-02T09:41+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -239,8 +238,9 @@
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -274,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "בעקבות הפיליבסטר של קרעי בוטלה ישיבת הוועדה לביטול חוק השידורים",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NVlCTHc5SV9RVHFTT1hMQkJVVGpKZEFIaEZfbnU2OU5jOFd0V1RyRXdRaUpjYnZEQmxJZFZhME1vMk1JVGRhWDN4dw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "זמן ישראל"
+  },
   {
    "title": "העליון ביטל החלטת הממשלה להחרים את \"הארץ\"",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9icER6VEhuMm9LQ2UzSkM4bXVpT25pMWxIMGF3azVGckozc2p3dTlEd1o1dXIxSUdEZ2sxX3ZTR3dNaWo3RUF1Tw?oc=5",
