@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:40+00:00",
+ "updated": "2026-12-02T08:55+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -227,7 +227,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -239,7 +239,7 @@
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "12 Hours of Filibustering: Israeli Communications Minister Delivers the Longest Speech in Knesset History",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hWUNSY2xOa2hfaFU3UUVkYWM1LTFMUUpCRlAyN2pxbW5jd09nNUkwTk0xN1JKZGtGc0ZmOUc0cFVWT0ZoNzNWUmZlRHFsY1JU?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "شبكة يافا الإخبارية"
+  },
   {
    "title": "יותר מ-10 שעות על הדוכן: שלמה קרעי שבר שיא היסטורי בכנסת",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fVk9BNEF6Y0NCbmgzaFY4QUhXVlUwUlRsTVNQTnRNOElPN20wSlN2ZFA1T0ZmUnBJcV9XZndZWmlnZ0ZXSVVmX0tHRjRGcjFSYkYw?oc=5",
