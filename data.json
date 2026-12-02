@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-02T18:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,15 +163,15 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 10
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -189,14 +189,16 @@
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -214,13 +216,14 @@
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -244,7 +247,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 12
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -256,22 +259,58 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHU4dnFzYnN6dXJaajRGZ2VnT0FVay1ZQmNacVNTOUgwTU9QZnZxUWpua0VkSmJRMnNkQnY4T3RVSURycWFUQU1RZUJfUWdWLVVUWlpYUzNMRG56V1lTYTQwbXotRkR3OWRNUUgtOUVEZWFmRU9jVno4SERTY1Q4RkVwaGltSkRDTG1MNHVqWUd1aWtBaEZLRmFOb3p5dnVGZFNGZm5jbTBZTlU?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "TheMarker"
+  },
+  {
+   "title": "\"יונייטד וירידת ליגה? זה בכלל לא מתחבר\"",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSjJzZ0VOSFNzclF1MnhyYm9yckRtblpfYmw5QVNueU9RZ1lsUHZLdWpIWmVLYnFyTnl5a2xqODRNaTRvLVBDVHZ2cm9jSXo1QzZFTmxNR0NzakQwb1FMLXJ6aEl1dDcyWjRuWnlCT3dwdVY5VEV6b25CT3NDRzA?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "103FM"
+  },
+  {
+   "title": "מכה לקרעי: ביטול חוק התקשורת אושר לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bDNsa3UxNGxRZkVxZk1XR1BmQ3QtWUpURXBRMHFMLXU4dktMWjlWcG9veFRUODkyUVg5dEVteC1TWEk3YWRZMGhrd19TeU5NclpweUdLOHJ1dmc?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק התקשורת"
+   ],
+   "pv": true,
+   "publisher": "וואלה"
+  },
   {
    "title": "גם הפיליבסטר הארוך בתולדות הכנסת לא עזר לקרעי: ביטול חוק השידורים בדרך לאישור סופי",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNndUZ3VaRWprNmRoTU9qYndMVlhTalFwNXk4bEQ4dEt1MThseW5XOHE5UXA5bFdBVUI3RXBOdGNXUGx3bnpKMXhUQ1FaNHg5SjBWdHpqc1htaWhscno5cUJLVERPTVp3?oc=5",
