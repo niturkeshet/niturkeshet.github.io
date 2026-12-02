@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:43+00:00",
+ "updated": "2026-12-02T12:58+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -239,7 +238,7 @@
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -273,6 +272,28 @@
   }
  ],
  "items": [
+  {
+   "title": "לאחר הפיליבסטר בן 12 השעות | השר שלמה קרעי במסר לגוש השמאל: \"לא ניתן להם לזוז מילימטר\"",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ITS12LVdBZlFQMndEa1QzM1ZPNGdCZzMyN041b0FnT0RCaGlfNEdwR3Q4R2Y0MG1KbFV0VmlwekUzMnplRS1NUXRfcw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רדיו גלי ישראל"
+  },
+  {
+   "title": "שוויון מגדרי זה לא סיסמת בחירות, זו פרקטיקה",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpS2d5LTBNTDQzeUl6WHREb0t5ZVpDQTRWSmNIMk52SzBPMTN4bmhBNWxQOTZzXzZwd05oLTBBT09ZNjRmaVlMTjIweV9sTVMzdmJLcDh6c3RZZw?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "YNET"
+  },
   {
    "title": "Karhi Knesset Speech Record: 12-Hour Filibuster Over Media Law |…",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeFdXR0J2RjR0Qms1N1IzX1pTSTJEMXVVRWRwUTRHRkRkbnJjWlZtNU1VVUI0MVdqUU1WRUFvYWF5czZUTHFPUkVQcEFIQ1NIenptZEFpNEJ3SlhOeHM3LXB2RVJtYWpaX3czS1lB?oc=5",
