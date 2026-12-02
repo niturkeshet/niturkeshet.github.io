@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:23+00:00",
+ "updated": "2026-12-02T05:38+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -258,7 +257,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 10
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "הנאום הארוך ביותר בתולדות הכנסת: השר הסרוג רשם שיא היסטורי",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVE3Yk1Hd1JucTE3R2o2czJ1dzEzZjhWVkNWWThrNkV3S2xqbk9GLXBmTEo5NVVtWHBHNHlnU2hHMlJ6TTJUUGdkYXpnN2twRnFFb2U2X2lvM1dKS2JYVGF0NmZPT0Nudm1uLUZiQW9VUXUtc0N5VFREcTMtaHJ1ZEZzYVFtamhtR1Rac3pxaHZ4Z3JUM0h5UTJlZS1kVVlFMUFZ0gGrAUFVX3lxTE50eVRhZllGTEFvUFZYNkRmMEtqZGJVOEc3V0hwR3c2ZXUzZVBMX2hZZmRYSGNrWldscEluYTVna19WeWlXVEZZcmI5TVVXM0pMd2RJR3d1RWxvQlctbXBGZExZeGNheHhaZk12Q0RkczAyMi1PZmdMNUhRWEdBZHE4Znc0aEtzR3g0LW5QM0ZXbW5kOF9ORy01VXR3VTBPbHc5SXF3dGplc0Jfaw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כיפה"
+  },
   {
    "title": "\"איזנקוט מתקרב להקמת ממשלה\"",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkFOSHZ1Z2FxX1NMM0JHTE9hcks2ajRzTmJCcW5TVGNydEJkaGp5dXZYbnRvR0pqMXljRXh3cFFmRS1kb3ViSFlPOVNLMVloWEFRVWlfMGd6OUNUZkVrbU5KczZTTDlzX2VGVjhuRW91QnhwVXZwZ1ZwX0QyOHN3dg?oc=5",
