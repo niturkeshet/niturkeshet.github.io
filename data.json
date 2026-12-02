@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:28+00:00",
+ "updated": "2026-12-02T12:43+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -210,13 +209,13 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -246,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -274,6 +273,39 @@
   }
  ],
  "items": [
+  {
+   "title": "Karhi Knesset Speech Record: 12-Hour Filibuster Over Media Law |…",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeFdXR0J2RjR0Qms1N1IzX1pTSTJEMXVVRWRwUTRHRkRkbnJjWlZtNU1VVUI0MVdqUU1WRUFvYWF5czZUTHFPUkVQcEFIQ1NIenptZEFpNEJ3SlhOeHM3LXB2RVJtYWpaX3czS1lB?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JFeed"
+  },
+  {
+   "title": "ראש אגף התקציבים במשרד הביטחון: ייצוא ביטחוני של 100 מיליארד דולר",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uSE5hem8xam53ZmhNc3ZqVEE3OXdNNjV1SW5MTEJuUnZXUU5UY21ielRRdFJYN05NUXJPSTNBYkZDdy1yR0dmVE1CSXNlVjFTck9rZHE2NUk?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "חדשות מבזק לייב"
+  },
+  {
+   "title": "ינון מגל חויב ב-2,500 שקל הוצאות אחרי שלא התייצב לדיון בתביעת גיא פלג",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KVEphSi02SFdZdTQzYUVHMWJkbVhrVVF6QlJhc3lsSkc5T2gxTmRBa19ocjBNWmpBRjhBbkFGbWxfRnBvVDZneUotdXdsU1pZVFF5RGVxT3VDSmozdTRDR2lVZTVTN1F1OUlxVHJaUWs5NWdDaUpYajRZd0E0TzQ?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "גיא פלג",
+    "ינון מגל"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל"
+  },
   {
    "title": "יש עתיד מחלקת את השלל, עוד לפני שהוקמה ממשלה",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xTjdESEQ1RmZ0bWJ4ZS1adFFOT2hrZC1GZ0dOSnRYajAtbWVhdVh6YkZwaUNMbWxUREpiVlA1VDBfb2M?oc=5",
