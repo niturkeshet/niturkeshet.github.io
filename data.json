@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:17+00:00",
+ "updated": "2026-12-02T18:32+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -226,7 +226,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -256,7 +256,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "ביזפורטל",
@@ -272,6 +272,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Communications minister breaks Knesset record with nearly 12-hour speech",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ25PSTJoZmRtX0hjSmJ0MWN2Y3hKZG0xc1l6SXVkSm5zOV9ILWltZFV1ZloyYnluVEpOX2liVHl1anRPR29mRFdRaU1xUkMzb0dOZW5KMHVxaDdQQXV6OHlyZFU1dlRFTDl0QlRZZWRNVnJvQTQ4RVptTzNqWEpjSklFYnJ2dF9PbUZISk43b01UOEh2Qkg4dmFNVXN3blFPN0Q3MHVuQUfSAagBQVVfeXFMUGduT0kyaGZkbV9IY0pidDFjdmN4SmRtMXNZekl1ZEpuczlfSC1pbWRVdWZaMmJ5blRKTl9pYlR5dWp0T0dvZkRXUWlNcVJDM29HTmVuSjB1cWg3UEF1ejh5cmRVNXZURUw5dEJUWWVkTVZyb0E0OEVabU8zalhKY0pJRWJydnRfT21GSEpON29NVDhIdkJIOHZhTVVzd25RTzdENzB1bkFH?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "World Israel News"
+  },
+  {
+   "title": "בדרך להכפלת כושר ההתפלה בישראל: מכרז להרחבת חמישה מתקנים",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dXYxMlV5YjQ1cUxTSnRaUjBWc1FONVh3aXNRZFBuel9iT1ZfalZ5eUEyRkxqdGhrRnpFaGp5Yi1kYkpwV2dGM256RnhLdkR4SHJ1ZjBuWERxdl9PVzNZenVn?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "News1 מחלקה ראשונה"
+  },
+  {
+   "title": "12 שעות של פיליבסטר לא עזרו: רפורמת השידורים בדרך לביטול",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBleE5hSjI0UnBWZ05jU0xLWFNGSWdVU2gzcGt3WWdndjljV1BVMkNwMVdMSUcxcVZjLXhEZG9tMmpFRTJ6bzQzRXVNTlVqb2dBR09yc2JhYkRZMDIyZnFQVVJHRXI?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
+  {
+   "title": "ממשלת השינוי: אלו השרים הצפויים מטעם \"יש עתיד\"",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ1M5YkJmVFloLXZwVlVRT0VYNWs4akZIWTZKLUt2ZVFWQjl1czI0Rk1vUzJKeHduaFU1RG5HTVJ1ekpsay13M2swNkRaUHFPZ3BaS1p0bFU0VjFVNHNWSXdrckdHV2FtVmcxeXhZUExHZkhWeHhfT08teF9sTjZFNnNiWGRzdEViVU53dDBidVlsb0xjdk1YbVJCWDdDVkJiUkM0d211SUM3MGdmRjltWWxXT2FEZ1dTMDdLNHVCUlVKTTU4T2dCaml4NWp4WXlFUnVmSEdhRHRhdjh1dzQ1cTdXcFZTQ0VqWm1ualBQOVg4eHB5QnB2WHNTdVA1YnFCdDRNMnZDcG9SaDJRQk1SbUh1TERWRlpMeWZMQUhTNXBJSjB3Mm1pTE1oSXpYclZYcVZIUnJPRzhJUm9YZTRMSW1PdUpBUTFuem02MW1VbEYxZDg?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "סרוגים"
+  },
   {
    "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHU4dnFzYnN6dXJaajRGZ2VnT0FVay1ZQmNacVNTOUgwTU9QZnZxUWpua0VkSmJRMnNkQnY4T3RVSURycWFUQU1RZUJfUWdWLVVUWlpYUzNMRG56V1lTYTQwbXotRkR3OWRNUUgtOUVEZWFmRU9jVno4SERTY1Q4RkVwaGltSkRDTG1MNHVqWUd1aWtBaEZLRmFOb3p5dnVGZFNGZm5jbTBZTlU?oc=5",
