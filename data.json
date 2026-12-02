@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:10+00:00",
+ "updated": "2026-12-02T08:25+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -209,7 +208,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -257,7 +256,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
@@ -273,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "יש עתיד הודיעה על המינויים המיועדים של תיבון ובן ברק; מרב כהן תישאר בכנסת",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE44a2dUeENkWlowWlV2M29ER0s1c0RyVTgySjg4N2dUVjZ5NDdqZk5seDhpU0RvbVdBUElXd0RQbjNlRmZIS3JyQw?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ערוץ 7"
+  },
   {
    "title": "12 Hours of Filibustering: Israeli Communications Minister Sets Record for Longest Speech in Knesset",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xN3k1UEI1NGxSZ0F2UkF5b0ppTDV4TlBIdnV0TkljVzYzN0tITHM3bGxUQ0xYNmptR2MwRzBGbi1rRlJJNmRXYllfZFhodndVYVZFelJ3?oc=5",
