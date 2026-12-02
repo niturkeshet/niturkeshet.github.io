@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:37+00:00",
+ "updated": "2026-12-02T03:52+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -263,14 +263,13 @@
    "source": "ביזפורטל",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   }
  ],
  "items": [
