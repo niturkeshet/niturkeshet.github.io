@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:01+00:00",
+ "updated": "2026-12-02T17:16+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -170,9 +171,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -208,16 +208,14 @@
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -228,9 +226,8 @@
   {
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -241,14 +238,15 @@
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 11
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -259,9 +257,8 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "ביזפורטל",
@@ -277,6 +274,30 @@
   }
  ],
  "items": [
+  {
+   "title": "גם הפיליבסטר הארוך בתולדות הכנסת לא עזר לקרעי: ביטול חוק השידורים בדרך לאישור סופי",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNndUZ3VaRWprNmRoTU9qYndMVlhTalFwNXk4bEQ4dEt1MThseW5XOHE5UXA5bFdBVUI3RXBOdGNXUGx3bnpKMXhUQ1FaNHg5SjBWdHpqc1htaWhscno5cUJLVERPTVp3?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "כלכליסט"
+  },
+  {
+   "title": "החוק לביטול תיקון חוק השידורים אושר לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1b2pSUUpvVllkN2Uyd2owcTFvQU9fU2Y2cV9OX2Z3dS0wT2JCWTVhMEdCTTJmMDVYXzktc21PWXpBQzZscVZTZ2hsS3RJUQ?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "איך שורדים 12 שעות על הדוכן? שלמה קרעי חושף את כל ההכנות",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZTF9oMWdja2FFakpHdnZsZmMwR0ZpOTMyMnNHNkxtUlhpWExPczZnLUxldkZtc0E4ZmpiOHBTTzEyMzFqSnBrR19sLVB6UQ?oc=5",
