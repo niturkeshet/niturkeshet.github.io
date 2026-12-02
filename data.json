@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:59+00:00",
+ "updated": "2026-12-02T15:14+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -209,7 +208,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -233,7 +232,7 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -257,7 +256,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "ביזפורטל",
@@ -273,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "אחרי זינוק של 117% מתחילת השנה: בלידר רואים אפסייד של 18% בקיסטון",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93QnVjTVNQVnl6S1Vmb0k2VVlWVGlsTGJMSkI5MTZ4dlNtN3lGYXBscnJrLTVBS01kRHJVVHp4eE53RTdBUWFIaXVCSXhuY2hvNjZCUFk5YVVqMGZTbS1HZ1BGRVZaUlkzUjdLSk13dmM?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ביזפורטל"
+  },
   {
    "title": "קרעי שבר את שיא הנאום הארוך ביותר בכנסת, ועיכב את הדיונים בחוק התקשורת",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DLWlPSjdtY3V5VjNkT2tSdkF2UlFvRU1yeDhBV01zMHRTWGdDNmtnanhZRlZ4dE9VaE9fNTdLQThpS0FFZW1N?oc=5",
