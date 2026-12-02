@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:08+00:00",
+ "updated": "2026-12-02T05:23+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -273,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "\"איזנקוט מתקרב להקמת ממשלה\"",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkFOSHZ1Z2FxX1NMM0JHTE9hcks2ajRzTmJCcW5TVGNydEJkaGp5dXZYbnRvR0pqMXljRXh3cFFmRS1kb3ViSFlPOVNLMVloWEFRVWlfMGd6OUNUZkVrbU5KczZTTDlzX2VGVjhuRW91QnhwVXZwZ1ZwX0QyOHN3dg?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "103FM"
+  },
   {
    "title": "קרעי שבר את שיא הנאום הארוך בתולדות הכנסת: 12 שעות",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTmlteHJqS3kyd2Q1ODZTemxBaTVoSGlsUVZVaXVDdklNYk9URDZZbXBsT2xmbTg3eERMcWhOc3hMT1FkQXE2d0VkWl9rbmY4N05Lb29KZlFJaHc?oc=5",
