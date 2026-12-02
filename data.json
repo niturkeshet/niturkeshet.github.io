@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:12+00:00",
+ "updated": "2026-12-02T12:28+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -273,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "יש עתיד מחלקת את השלל, עוד לפני שהוקמה ממשלה",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xTjdESEQ1RmZ0bWJ4ZS1adFFOT2hrZC1GZ0dOSnRYajAtbWVhdVh6YkZwaUNMbWxUREpiVlA1VDBfb2M?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "המחדש"
+  },
   {
    "title": "בגוש נתניהו ובגוש איזנקוט קיבלו דיווח שבנט וסמוטריץ' נפגשו, הם מכחישים",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblQwVi1zV1VOOElZR3lQaWNTQ09LYmZzSnJwSVFCQWU1Z25NdXVrUlFDMnY5WFJEQXgwYzFDU2NoanFuZlh5WlFkcHp6dWdqR1VfdDJIaVpNYmRjY0h6cXJSQU5EM3VRRHlwcVRSY0d6YzVEaWJKSUstZnpIU2Mtb2dtUHl0OWpsRmhyZnF6NXZETU1lekljeVBxY0RyVE05?oc=5",
