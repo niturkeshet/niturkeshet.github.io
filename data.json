@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:20+00:00",
+ "updated": "2026-12-02T21:35+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -186,7 +185,7 @@
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -210,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -274,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "מירב בן ארי: \"לא אשב עם נתניהו, רק איזנקוט יהיה רה\"מ\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVlFsUHpmNzFXbTZReHdVb3l6YUxObVNjTHpYUEJFMnNzb2FaQWU3WkVRYVZ4SGVLNUhjWUprVmZ4YTZvSHRERlFCZXRFb3l1MTVmOUduV2JKTEI3dHRaelVXNEFHWlE?oc=5",
+   "source": "ישראל היום · אילי זילברברג",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "מירב בן ארי"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "ערוץ הביוטי הראשון בישראל מגיע ל- HOT : כל הפרטים",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZTEFNUVFFU3NCcmxLVHU5ejBpNm5WaHRTdnNKQ05LWFBDMHRNX0FpeHhSUUFWcjVrbGJrNThRMHpuT0pycXpKMXBra2wtLTVSZkM4R2M1UG8?oc=5",
