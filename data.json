@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:10+00:00",
+ "updated": "2026-12-02T09:26+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -209,7 +210,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -239,7 +240,7 @@
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -273,6 +274,26 @@
   }
  ],
  "items": [
+  {
+   "title": "העליון ביטל החלטת הממשלה להחרים את \"הארץ\"",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9icER6VEhuMm9LQ2UzSkM4bXVpT25pMWxIMGF3azVGckozc2p3dTlEd1o1dXIxSUdEZ2sxX3ZTR3dNaWo3RUF1Tw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "העין השביעית"
+  },
+  {
+   "title": "האולפנים איבדו את זה: העצבים של ברקו, הפאתוס של אברי",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80elppeHlKMDhTcFVDVkdfVFc1bDRhc1NpbVI3LTNVcHF6Q3dYRWJCRXYtblRrUi1LRENLeTZyb0xjaVZIQjJyVFdkMDZiQldZVElWWFJZRzh1aklGaW1xeGd5S3V0cVE?oc=5",
+   "source": "חיפוש גוגל · יפעת בן חי שגב",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "וואלה"
+  },
   {
    "title": "12 Hours of Filibustering: Israeli Communications Minister Delivers the Longest Speech in Knesset History",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hWUNSY2xOa2hfaFU3UUVkYWM1LTFMUUpCRlAyN2pxbW5jd09nNUkwTk0xN1JKZGtGc0ZmOUc0cFVWT0ZoNzNWUmZlRHFsY1JU?oc=5",
