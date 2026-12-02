@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:13+00:00",
+ "updated": "2026-12-02T13:29+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -257,7 +258,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
@@ -274,7 +275,7 @@
  ],
  "items": [
   {
-   "title": "נגמרו הג'ובים: אחרי המבוכה בישראל ביתנו - מגיעה הטלטלה למפלגה של יאיר לפיד",
+   "title": "נגמרו הג'ובים: אחרי המבוכה בישראל ביתנו",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxdHl2d0ZSQ2RXRDRiVVItZlF2WVFyMlFUWWlGaU9mYmFXNnlxUWxBSUNBMjQtbXd1ZEZYY3JfS2VfblVkNGNvZ1JvbVhwWnozU1hJMTdsZFJUbWRHYTBNdk1laFo?oc=5",
    "source": "חיפוש גוגל · מירב בן ארי",
    "type": "google",
