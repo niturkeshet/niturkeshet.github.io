@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:53+00:00",
+ "updated": "2026-12-02T06:08+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,14 +163,16 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 10
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -207,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -255,7 +257,7 @@
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "ביזפורטל",
@@ -271,6 +273,26 @@
   }
  ],
  "items": [
+  {
+   "title": "אחרי יותר מעשר שעות: קרעי שבר את שיא הנאום הארוך בכנסת",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nVVlLSjRqa0w2T1Y3U0FtNVlJNTJ6bFdSVEJMaTE1Y3VyNVVCLVhSVmM2Wk1yRzk3YXp5NHItUjNQUE9RRWR3eXV5QQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JDN"
+  },
+  {
+   "title": "Minister breaks Knesset record for longest-ever speech, talking for over 12 hours during filibuster",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmV0dk5QU3VXcWhCdzVubzd2NEx4emt1a0hKa01hd2p0eVV2UkgzQVVuaWhWeGx2RW0teFpUUTM5N3R6Q2lQZVRvaVRIaU5iYXFBaEU3dTEwUVlGX09za3hOZDlvalBtNV9ONFhWdHp3S210emFwUndKVlZPdnl6TWVwX0JDWWdwdmx2YXRkNlM1d0RaVjVyeG0wb2U1TWNaWVoyRkFRNFNYdHoyVVJPV0VQenB3VU1QNmg3OE5OMTVqd0xEX0MtYmtVbGdZTlRWTWRJYnZhMGtSaDB0?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "The Times of Israel"
+  },
   {
    "title": "כ-12 שעות על הדוכן: קרעי שבר בכנסת שיא של 34 שנים",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51TTRJMUN1SWpIanZyaS0wdkR5dkFUQ2YxWXpXNGRGZGpZODFzWmtBSzBVS2JVTnpVYzZBQXlqRFU4eXNHcGo1bzJ3eGwwTVdvSzlwcU1xdS0tZw?oc=5",
