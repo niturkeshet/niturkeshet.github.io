@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:43+00:00",
+ "updated": "2026-12-02T13:59+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,20 +157,23 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 10
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -218,8 +221,9 @@
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -243,7 +247,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 10
+   "kept": 9
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -271,6 +275,18 @@
   }
  ],
  "items": [
+  {
+   "title": "קרעי דרש לנמק את ההסתייגויות בוועדה, מירב בן ארי התנגדה",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rRXJhM0JnTVY1TmlQOXJMamNWRU1nUzRsT3FJZy0zS3BLNWZqUzJzYXZjcEhpcDNGQzRnU1J1M015ODNxcFBFY1JqNTRzNm8?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "מירב בן ארי"
+   ],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "נגמרו הג'ובים: אחרי המבוכה בישראל ביתנו",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxdHl2d0ZSQ2RXRDRiVVItZlF2WVFyMlFUWWlGaU9mYmFXNnlxUWxBSUNBMjQtbXd1ZEZYY3JfS2VfblVkNGNvZ1JvbVhwWnozU1hJMTdsZFJUbWRHYTBNdk1laFo?oc=5",
