@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:52+00:00",
+ "updated": "2026-12-02T05:08+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -272,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "קרעי שבר את שיא הנאום הארוך בתולדות הכנסת: 12 שעות",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTmlteHJqS3kyd2Q1ODZTemxBaTVoSGlsUVZVaXVDdklNYk9URDZZbXBsT2xmbTg3eERMcWhOc3hMT1FkQXE2d0VkWl9rbmY4N05Lb29KZlFJaHc?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "וואלה"
+  },
   {
    "title": "יותר מ-12 שעות על הדוכן: השיא ההיסטורי של שלמה קרעי",
    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQa1NSdFlZbHNmOC05OEJYRm8tRENVZVZ0OFEzMXhub0xYOVdDeFRzRFRNZ2NXRHZPX1U1Nnk3QnVaTVJoV0ozdjdiME55ZXN5YVJBOHZ3SkFKNkZCUzNZWDBxekprU2hEYk9kOGRrSUZXZVRPSmwtaHJEUUR6RGJnWkc0alBTTWFlMjdkS3BEa3JMazBIMmVuZktiYmFLa0RoaWdHQUhHS1J6S1llRFE4MTVNSzYzS29hVkF3blJ4R0VZOUdhcHRKeTN2TVJ2LVZrMmpGVGtEVy1sYWNiU3lIZ1VHS2NYYU9QS2RsNWVIalh0WlBXdXlqQTZpYUFLQzA3a3lrN2JoRWJlY2lUWHlXeVEzam5NQXdqXzk0NWtpSjNWOEFjN1ZTZkFLTUVWRVcxSFo2aWU1czZJdWFNX243MlRkbjVZa2RS?oc=5",
