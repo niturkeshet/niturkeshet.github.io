@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:27+00:00",
+ "updated": "2026-12-02T11:42+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -227,7 +227,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -244,9 +244,8 @@
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 9
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -274,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "בגוש נתניהו ובגוש איזנקוט קיבלו דיווח שבנט וסמוטריץ' נפגשו, הם מכחישים",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblQwVi1zV1VOOElZR3lQaWNTQ09LYmZzSnJwSVFCQWU1Z25NdXVrUlFDMnY5WFJEQXgwYzFDU2NoanFuZlh5WlFkcHp6dWdqR1VfdDJIaVpNYmRjY0h6cXJSQU5EM3VRRHlwcVRSY0d6YzVEaWJKSUstZnpIU2Mtb2dtUHl0OWpsRmhyZnF6NXZETU1lekljeVBxY0RyVE05?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "הארץ"
+  },
   {
    "title": "בעקבות הפיליבסטר של קרעי בוטלה ישיבת הוועדה לביטול חוק השידורים",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NVlCTHc5SV9RVHFTT1hMQkJVVGpKZEFIaEZfbnU2OU5jOFd0V1RyRXdRaUpjYnZEQmxJZFZhME1vMk1JVGRhWDN4dw?oc=5",
