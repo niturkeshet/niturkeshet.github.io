@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:08+00:00",
+ "updated": "2026-12-02T06:23+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -273,6 +273,40 @@
   }
  ],
  "items": [
+  {
+   "title": "12 שעות על הדוכן: שלמה קרעי שבר את שיא הנאומים בכנסת",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLc1FWYVM4OFNLcDhEWXVUYTNuazd1Mlppd1lUa2pzYzk5Q2FzUldweUF0dHpxS2pWQmFQMk5jdmJaN1BON2E5dmI4OEtlZGVmejZPMFVhOWZUREllTWxMLUxfeHFPOGlWMHc?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "מקור ראשון"
+  },
+  {
+   "title": "שלמה קרעי שבר את שיא הנאום הארוך בתולדות הכנסת לאחר 12 שעות של פיליבסטר",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbzNIY2pYXy1tR3VVbmFGRDQ0WXZyTjBwWEVnR2ZaaVVzQTBtbmdmMzAxRVctc05UczZPdVJ4ODNTQmlZdGJwLTdzWEltZw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "אמס"
+  },
+  {
+   "title": "Likud minister breaks Knesset record with 12-hour filibuster in bid to stop judicial overhaul rollback",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yMWR0Ml83NU1NZUJqRHNaOUNKMDJ4UC1hQnFCTGptUVp6TEs4X0RUUnV1QllzU2lrb0pjdl84V3pWaXNzVHdTYnMxNVZnVHhERFBfUDlB?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Ynetnews"
+  },
   {
    "title": "אחרי יותר מעשר שעות: קרעי שבר את שיא הנאום הארוך בכנסת",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nVVlLSjRqa0w2T1Y3U0FtNVlJNTJ6bFdSVEJMaTE1Y3VyNVVCLVhSVmM2Wk1yRzk3YXp5NHItUjNQUE9RRWR3eXV5QQ?oc=5",
