@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:14+00:00",
+ "updated": "2026-12-02T14:29+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -227,7 +228,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -273,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "קרעי שבר את שיא הנאום הארוך ביותר בכנסת, ועיכב את הדיונים בחוק התקשורת",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DLWlPSjdtY3V5VjNkT2tSdkF2UlFvRU1yeDhBV01zMHRTWGdDNmtnanhZRlZ4dE9VaE9fNTdLQThpS0FFZW1N?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק התקשורת"
+   ],
+   "pv": true,
+   "publisher": "אתר החדשות דבר"
+  },
   {
    "title": "קרעי דרש לנמק את ההסתייגויות בוועדה, מירב בן ארי התנגדה",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rRXJhM0JnTVY1TmlQOXJMamNWRU1nUzRsT3FJZy0zS3BLNWZqUzJzYXZjcEhpcDNGQzRnU1J1M015ODNxcFBFY1JqNTRzNm8?oc=5",
