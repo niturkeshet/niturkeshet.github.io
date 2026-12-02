@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:07+00:00",
+ "updated": "2026-12-02T04:23+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -220,8 +221,9 @@
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -250,20 +252,22 @@
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ice · תקשורת",
    "kind": "site",
    "ok": true,
-   "kept": 12
+   "kept": 10
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": true,
-   "kept": 11
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -274,12 +278,48 @@
  ],
  "items": [
   {
+   "title": "שיא היסטורי בכנסת: קרעי נאם מעל 12 שעות ברציפות",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMTVIOXlGcG13V3hxakFDUlhvSTk0VzQ0SGdaZXYzV0xzMThlenQ0cF90T0V0N2dvbEk0cGY0Q0FyWUFNclRKVm5KQUl5WGhkRkJWd2gzcHJaa29mdHZpZFV1dVJLMkpJMm42SA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "היום"
+  },
+  {
    "title": "\"תה זה מים צבועים\": הלילה ההזוי בו נשבר שיא בכנסת | צפו בסנסציה",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MNWM4Q1dtbjFXSTN3SnhEbFF3UGZuWExGc2l5VGNvdkN5alBvOWY1NWtBRzFvczV5Z3hvdmtyYkQyVzJVdzl5WWFvME5nZVN2ZUJ4M3ZtLTJQUzNaTFE?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
    "date": "2026-12-02",
    "keywords": [],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
+  {
+   "title": "אבי שושן בשידור חי בערוץ 14: \"זו הטעיה, תתכוננו למלחמה\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UbWV6dDVKYlltXzJZU2h0QnRaLVdhNDJSalVhaTd4Y2puUm14WVRfVDVaVHExS1J2Sy1ZOExMSHpvMjY4RmpWQXZVa3MwbURpVVlZaVpwbzV3MHVQ?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
+  {
+   "title": "אסף רפפורט ורשת 13 מסתבכים: אייל ברקוביץ' ומוריה אסרף יורדים ברייטינג",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLZGlKWWhvNTItUXRTejBVcEkyMVdPaGxKTXhhWDRRY2F5RVVIcjhTZW5CU3l6QU0xdUhSTEdqLUJnYUY1OXpycE9nOEI1TGt6VXdRREdINmM?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "רייטינג",
+    "רפפורט",
+    "רשת 13"
+   ],
    "pv": true,
    "publisher": "ice (אייס)"
   },
