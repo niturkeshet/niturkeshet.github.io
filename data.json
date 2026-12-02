@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:04+00:00",
+ "updated": "2026-12-02T21:20+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -209,7 +210,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -273,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "ערוץ הביוטי הראשון בישראל מגיע ל- HOT : כל הפרטים",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZTEFNUVFFU3NCcmxLVHU5ejBpNm5WaHRTdnNKQ05LWFBDMHRNX0FpeHhSUUFWcjVrbGJrNThRMHpuT0pycXpKMXBra2wtLTVSZkM4R2M1UG8?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "HOT"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "Shlomo Karhi sets record with 12-hour Knesset speech",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13T3ZLYWFydWkyMXJlb3pUd0xWVDhVdVM4NVhIZjdtTWEzalBWU0FGOEdTbzlkZktuM2R5NjJVQjFNZERLQnBZWlg5eE93VkpNWDM3UA?oc=5",
