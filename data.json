@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:54+00:00",
+ "updated": "2026-12-02T08:10+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 9
+   "kept": 10
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -220,9 +220,8 @@
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -274,6 +273,26 @@
   }
  ],
  "items": [
+  {
+   "title": "12 Hours of Filibustering: Israeli Communications Minister Sets Record for Longest Speech in Knesset",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xN3k1UEI1NGxSZ0F2UkF5b0ppTDV4TlBIdnV0TkljVzYzN0tITHM3bGxUQ0xYNmptR2MwRzBGbi1rRlJJNmRXYllfZFhodndVYVZFelJ3?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "وكالة صدى نيوز"
+  },
+  {
+   "title": "יש עתיד: נעם תיבון ימונה לשר להגנת הסביבה, רם בן ברק לסגן שר החוץ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlFjdnA4ZHlJc1dBT1BEWkw0dHJtaFRiUWRnT3lPeUQxNktqazJCM3Zod1dsQmtFQktfUDVKQzJVcXVaaWZVekpZNWFrX2JlRGhXeDJhR2ppYllYZ19HTHlzclkzcUJjUm5ZdVlzUC1YdDZubzVPM2g4UV9pdzh2ZUlzM0dhd0dfdzZ0V3FwOEJ2YndvQ2tSZjhPQ3M?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "הארץ"
+  },
   {
    "title": "Communications minister breaks Knesset speech record with 12-hour filibuster",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEJaeUhIZkJkOHM2RlZvc0lSMF9ydlJoZF9pNVZ5X2dMTWk0bmRVanBuTDhhVjFvamVQXzc0T2JvMGJXX0l4Q2o2WlNhMi1pbGpWTlJ3U3ZlZ01VcUUwN0trWnFqMndlQ2dXWkJXRHdHUFNqYTJwOWg0Ym11eVcxNjhKdW9MSnhnX19QOUZ2YTdrREc3bEdCY2QxbGlyZ1N6dHhvaW9FaEM2cknSAbABQVVfeXFMTnJ3VXNsbDhsaktoSVhsRWlUdlRPdWJIeENGY2pUUEtTczBVeno1SkgzZ2hEM1QtRmN2bHhiOUYzSlJwang3NkV5V0NFc2xxQ1dDT2dQekYzUnp0Z3RHeHVXeWtpNElabmgzV0I1RFdXZXNuelppVHl0ZHo3bGx6Sy1wcU9qNm5zZzZsTHZlY3hqWGZPakpROEJxUjl2NWNSbkc4bEhodEFIUk11eXl0VDk?oc=5",
