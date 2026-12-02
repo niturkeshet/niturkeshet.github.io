@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:33+00:00",
+ "updated": "2026-12-02T19:48+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -209,13 +210,13 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -273,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Shlomo Karhi sets record with 12-hour Knesset speech",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13T3ZLYWFydWkyMXJlb3pUd0xWVDhVdVM4NVhIZjdtTWEzalBWU0FGOEdTbzlkZktuM2R5NjJVQjFNZERLQnBZWlg5eE93VkpNWDM3UA?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Aqreqator.az"
+  },
   {
    "title": "Communications minister breaks Knesset record with nearly 12-hour speech",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ25PSTJoZmRtX0hjSmJ0MWN2Y3hKZG0xc1l6SXVkSm5zOV9ILWltZFV1ZloyYnluVEpOX2liVHl1anRPR29mRFdRaU1xUkMzb0dOZW5KMHVxaDdQQXV6OHlyZFU1dlRFTDl0QlRZZWRNVnJvQTQ4RVptTzNqWEpjSklFYnJ2dF9PbUZISk43b01UOEh2Qkg4dmFNVXN3blFPN0Q3MHVuQUfSAagBQVVfeXFMUGduT0kyaGZkbV9IY0pidDFjdmN4SmRtMXNZekl1ZEpuczlfSC1pbWRVdWZaMmJ5blRKTl9pYlR5dWp0T0dvZkRXUWlNcVJDM29HTmVuSjB1cWg3UEF1ejh5cmRVNXZURUw5dEJUWWVkTVZyb0E0OEVabU8zalhKY0pJRWJydnRfT21GSEpON29NVDhIdkJIOHZhTVVzd25RTzdENzB1bkFH?oc=5",
