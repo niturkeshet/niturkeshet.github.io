@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:49+00:00",
+ "updated": "2026-12-02T00:05+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -732,50 +733,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "הדו\"ח שחושף: כמה ישראלים שינו את הצבעתם בעקבות תוכני AI?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRTjVaenJOeGd6UmtTM0VBQWxJTDgtcVVuZU1maUJlTDA5ZmJycFRHb05hNTFfcjhGblliT3RaQURyUjJYQ2g3b1dkS0V5S051aVQ1YUM0ajVXcjV2V0xTWGFuRi1wQXVQWUdoWTI4QkhBMmc?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
-   "title": "חוק השידורים יבוטל למפרע; בן ארי לקרעי: \"אני לא גננת\"",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLLW1FeGRCRVR6TU1PR1U5aHFiak9uQW1LdkZNM3lza0JLS2xPeXVvd1NFanRadGV2dXBLRjlVNVpRSEdFM3dXOUhwTkNWVzFCQWdYQjVPYVo5NnpXZkROMWN3?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "חוק השידורים"
-   ],
-   "pv": true,
-   "publisher": "News1 מחלקה ראשונה"
-  },
-  {
-   "title": "סכנת קיום אמיתית: ערוצי הטלוויזיה במהלך נגד שלמה קרעי",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xVmhhakEzanU2T1dtWXJvRzFSLXJHMU9zMUpWRUkwc0trNDBUWGM2U0ZmMWctbUhRdHVmZS1WZ040MUR5Y2R0cVBLLTF0YUo2LWh3LVhOUVI5MnBCMzZCTkZZMnY?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "מעריב"
-  },
-  {
-   "title": "תיקון היסטורי: ערוצי הטלוויזיה ישלמו דמי רישיון לפי הכנסות",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80ZVNyMGV0UjhIQV9CVU02eVYta2lIUGt4VTFHZTM5bUlQZXAxQnNjZ0VWNzRrOWtQbGhEVmZmV2syQjNTaDFRMWhDREU4ZWQ5Y1M1eTM4OGhIa195WkFIQ3I2UG5wckF4VFNkYQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "רשת 13"
-  },
-  {
    "title": "רייטינג: \"הכוכב הבא\" הובילה את הפריים טיים - קרב משולש על המקום השני",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wZzVQcU5vOXAwV0wtVTBRYTFGYWMwZUk2OGctcnhIdjd1djJScEJ6MllENWRNekJkZ1ZodWZLVjFkTzg2OTFIUmhRdWpNaGZOOXgwbmpoRHYzNG13TFNfZVdB?oc=5",
    "source": "ice · תקשורת",
@@ -786,30 +743,6 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
-  },
-  {
-   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblVNN05WZy1Hakd5dXo2Z2RfS295WEpLLW5PRXRfUER1VkNqZTA2OWtTUTNsa25UWURQX3EySTlRNl9MN2xYbnhRTUFXcGpjbTBuV28xbUpNYnQxVDV6OTRMcFppcEozbmpJazltV3ZERGUwWkI2Wmp1N1F1NWVBbEhOVEYtRFdHZ2NXTXRNaGtPMVhmeTMwZHg2YUVMS0s0VHI2Z1M2WjhxYnM?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "TheMarker"
-  },
-  {
-   "title": "פינוק של הרגע האחרון: ההטבה של קרעי לערוץ 14 ששווה מיליונים",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNWdRNnZlRlF4V0FyQ29KTUtYcENwMlVRZmo3N1BNSGRMeS00VldFY1B0M2xnTGo3QTlOSWVMYk9KTGRRNE5kbkJzYUMyNGtPSkF6cXFvdzF5TmRickVNOFFKVHQ0ZlNBeUFEeUtaejdXd9IBekFVX3lxTFBEalo3SnRXeV9JUDN3MFhkUXZXNGM0WWVSUkVORFpIeFEtZDJEU3g2bXRhcWcwRGw5Q1NRREtuY2xxaHN1VkNTcjRwYkhNcUlhSzRFdmdLT2hxcXljM2Q3SkFYMkU2Zl9pM2oyZDhDSGpTTHdvQzJNNHBn?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "כיפה"
   },
   {
    "title": "\"לא מתייעצים, סוגרים איתו\": מה סיפרו לינון מגל על נשיא העליון?",
@@ -824,121 +757,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "רגע לפני שעוזב: המתנה של קרעי לערוץ 14",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kVm50cTlhTm9wR1RkN0FtOTQ1ZEZkd3ZmaThLaVBwYW8zdUFXamhXbU1YODVFVUdQeGVScWpQQ2swM0JBNmNmYjNlNA?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "בחדרי חרדים"
-  },
-  {
-   "title": "הוועדה לביטול חוק השידורים המשיכה בהכנה לקריאות שנייה ושלישית",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qdVM0WHBKU2lUSEEtTFNlVEwtSWVXRjdSdXowazUyZDdCb1duRzNRaGxoeEtiTFM0eUdPbll1X0ZRcjNORU0wMFljWQ?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "חוק השידורים"
-   ],
-   "pv": true,
-   "publisher": "JDN"
-  },
-  {
-   "title": "חדשות 04 - מנדלבליט בעדותו במשפט נתניהו: ננקטו נגדי פעולות בלתי חוקיות במשטרה ובפרקליטות",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyM2tkV2ttRFZ6R0lpSmpTRGZ4Z1hVVHgzOFVyN3M2X2tfcDllR2RyTGhxY293R0cyQXN3ODJDY0dkNDdZckJ6bEFn?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "חדשות 04 - אלמוג כהן בעקבות הסערה בוועדה של מנסור עבאס: \"חבורה מופקרת שמכרה את ילדינו לאויב\"",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84WmZYTW9RTXJLX2x6SC1XSXRXSW12NHY4dFRVRDRwcGd2enB6ZDFkUTJhcTRSMzBIUG5vaW9LaFo4YjA3QUREbW5B?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "נציגי משרד התקשורת נעדרו מדיון ביטול חוק השידורים בכנסת",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02MHNoZGNwcFBNX09CTTdBUHZ0OG8yRmJid05rc09obGNoWUxaMEhPYkNjLVlmaHQ1cDA5SGVtd2wxQ3BLam1QYmY2WkZtMzlvRFZXSW1sUTI?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "חוק השידורים"
-   ],
-   "pv": true,
-   "publisher": "חדשות מבזק לייב"
-  },
-  {
-   "title": "מתנת פרידה: קרעי מעניק לערוץ 14 הטבה נוספת בשווי מיליונים",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2xkYjZZSEtIcE0tMGpSN3hoZ0tCZUptd25zRmhtcWZyT0ZFYkRBcjRFTmZMdk44QWhUMGNYX3VpOVlCaWs1QVcyTE9HbDhfZVNjMm9xN3ctQ3JwQUhxV0x0dmcwYVNLZlJCQ0dCZ280WGhHZ3ZUNFd2NWp1U2FsX2RPS01XMTA?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "mako"
-  },
-  {
-   "title": "\"חברות ושיתוף פעולה\": מפלגת ווקס שואפת לשנות את היחס לישראל",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxbTRPWmZBa0NuSFVQcm01S09DTnRmcFIyZE82NWNuVDV4UzdWUUlXTVFZYlhBMHR4dktTV2M2TC1FcU0tQWtiVzhpNlRfNGJseTRoY0gtQXdhdG1RLTJrMjY0RjdNU1BOdV9kUVh3b2hOb0M4VklreQ?oc=5",
-   "source": "חיפוש גוגל · אבי ניר",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
-   "title": "שלמה קרעי מציל את הערוצים הקטנים: כך ישתנה התשלום לרשות השנייה",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MWFFCVVluSGgzQVpxdXBBcE9MQVZMMDhOUzNBa2stYjZRNVVTb0l2TUdHLW9IcHZ3VnN0UVBRSW1kMWp6WjBQQ0tWUUFmcDc0ai1GTkhqMlNSMnJE?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "מתנת פרידה לערוץ 14: קרעי משנה את דמי הרישיון",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndEZoYllLdTdVQjdJdXpSSFY0bnBXZVBLX1BIemRZLWRla1ZwV0tJNlhpVk9WanpkVC1JbXcxZ1JtQnFGcGllcExFNmR6c08tVFdxS3BoNVNPdlFjNER4TDR4cG1JbmZUZ0ROdg?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 12",
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
-   "title": "בדרך החוצה: קרעי שוב מפנק את ערוץ 14 בהטבה של מיליונים",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sV2dGdjJvTUU2Unh4QVlra0ZleGdUQ3JoZ1c0aE4yZHUxLTd4T3M3ZS1yb0MwYkxydExnTm9hem1oTnZtcFYwQ0hBM2xQZjZXdS1NQ2lnWTRQdHZuVFpreC1ncWN0VXEt?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "כלכליסט"
-  },
-  {
    "title": "ינון מגל: \"כרגע אין אירוע עם החרדים. הרב הירש מאוד מתנגד\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFJjdmVrUWgwX0pXc1ZQbHhCTUpBY1lBbHFfWHhCUmtzcFF3XzB4amxSMlFmeDlSOVB6eV9uWUI4WDVvakdnZ2VsMnBKdW9fbmtBczY5UmNWd0Rf?oc=5",
    "source": "ice · תקשורת",
@@ -949,36 +767,6 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
-  },
-  {
-   "title": "ערוצי הטלוויזיה ישלמו 1.5% מההכנסות במקום 11.4 מיליון שקל בשנה",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMlFUU2JUTTNVVDNDNUI1NlFxWFY2YmxnS0MzeEdKNWw4U2hSNlg5OWNGUUE0UldWOUEza2JGbG91UnF5Sjh5RHl4RUxiM2dMd2dzV3R5bkF4aDczS05yQ2I1XzFFUUFQbGNvODJkV3JOTHhWNktlNGd3OU5pXzQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "Likud minister casts Eisenkot as 'selling out' Israel to Arab parties in cartoon",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNa0ZKRVE4bERGaDVHbzMxelQ2LUNNWHF5RVZDN0RDdjJOSU9Ralprdi1GLVp1WlhWWWFac0RLNGZWU0ZQZjIyMlQ4SmRxT0ZSVXpqQUFGTzQ4Mk83bE1rbFRZcS1mRGo5SUtSWWNBRFJzanFRcWZCRV9EemQ3UVA5LTFldkpsaFJLOEp3ZXdXTDV5UGVtd0cxbTF4cmIyUlhHejNCakh5TmNvc0ZEZ2RhSUZCMVBYeDNYTEZkSEhEWi1vLXZ1N1JKcmx6M1ZzQlNGWVVfd0NiLW9qNUYwMjBIb250WDNOaE1ZOUhhZE04WTdrbTE1RGhGOXdJZkFya3lwNXVKaVJUOGNRUHlnNTZWTGhVUUpESHNUdzlGNDAxSU1nNEM2?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "Haaretz"
-  },
-  {
-   "title": "מרכז יכין נפרד מחברי הכנסת היוצאים: כך נערכים ליוזמות הבאות",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YbUJ1VmxuNEc0ajBjeDFjYU9paTFQZHl6dkJEaGI0UDZFNXphUzIwOHowX1kzOEY2UXIxWFRySWh0NTJxRU5OQkFIUUlKNTQ?oc=5",
-   "source": "חיפוש גוגל · גלית דיסטל",
-   "type": "google",
-   "date": "2026-11-30",
-   "keywords": [],
-   "pv": true,
-   "publisher": "C14"
   },
   {
    "title": "רייטינג: הזמר במסכה בפסגה, אילה חסון עוקפת את חדשות 13",
@@ -3569,31 +3357,6 @@
    ],
    "pv": true,
    "publisher": "היום"
-  },
-  {
-   "title": "רייטינג חמישי: מהדורת 12 מעל 320 אלף צופים, \"אזור בחירה\" עקפה את 14 ברצועת שבע",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15OWowbmFyQXZIX051MXRLdWVHbkd4Y0gzRVI2MURwbzRVZlluVmJLam84LVNLbHp4X3BCRTNWRjhhVU5SSHhNWjNBYmRobW5MVjFOZFZlWVJsUzNOTDNwQ0pQWGxMaWI0WU9zYnRrQUJkY1AwX2hRS2twanBzWFk?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-10-02",
-   "keywords": [
-    "רייטינג"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "רביב דרוקר מביס את ערוץ 14, חנוך דאום וקשת 12 גברו על מגי טביבי",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOFBFQi1sdUI2dkVWSU93eEZjUVlwV0M2TF9jcjNsTF92WVlTMksyX0F0SGdLV015MlhqZVFmZGVJUXdaOUl6bzRVbHhTMmsweWtQLVJxbmVtdk5zLUFYYmN3?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-10-02",
-   "keywords": [
-    "קשת 12",
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
   }
  ]
 }
