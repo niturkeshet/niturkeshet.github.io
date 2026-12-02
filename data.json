@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:20+00:00",
+ "updated": "2026-12-02T22:36+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -225,8 +226,9 @@
   {
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -237,8 +239,9 @@
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -272,6 +275,18 @@
   }
  ],
  "items": [
+  {
+   "title": "דרמה בכנסת: רפורמת התקשורת של קרעי בדרך לביטול: \"חרפה\"",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OV2JudzlQdndUd1lENVdmUzJ5R1JwcF9KenpIekZoUUllNDNaeVJnVEROT3JoSkZsN29EdHZVWHllVkdvSWhZclFnRzQ5RHlPeDhXV2ZxVTlDV2VabGdXR012UQ?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "רפורמת התקשורת"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "\"נתניהו צריך לעוף מחיינו\": ב\"ביחד\" יוצאים נגד בנט",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qYVNzSFgxc2JrREI3T2N2dGppcDdBVUUxWkY0c3BnV3VEZC1kTmtvZ0tGUGkzYnhtSS0wWUVOa3Q5ckZxdnRsUUM5YTYyQ1pSRmN1M1J0NE03dFRteVFpemVTc1VWX0RXNTNkUw?oc=5",
