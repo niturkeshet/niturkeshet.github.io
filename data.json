@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:38+00:00",
+ "updated": "2026-12-02T05:53+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,16 +163,14 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 10
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -209,7 +207,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 6
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -273,6 +271,36 @@
   }
  ],
  "items": [
+  {
+   "title": "כ-12 שעות על הדוכן: קרעי שבר בכנסת שיא של 34 שנים",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51TTRJMUN1SWpIanZyaS0wdkR5dkFUQ2YxWXpXNGRGZGpZODFzWmtBSzBVS2JVTnpVYzZBQXlqRFU4eXNHcGo1bzJ3eGwwTVdvSzlwcU1xdS0tZw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "YNET"
+  },
+  {
+   "title": "השיא ההיסטורי שנשבר בכנסת אחרי יותר מ-3 עשורים | צפו",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hdzdjekJqbGh3XzZWNkZpUXZFeFktMG0zY3F5d28wb2JQMXRocDg2V29TbXYxMC1PVG9sTE9yNWROQmNCTDRIQzkxcUdJZw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "C14"
+  },
+  {
+   "title": "MK pranked during debate",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05Y3dxajRmN2swV0FqWklBU2JQUDRMZWVfY3R0UHNjS3VaSG5GYklwRWtkTDJOc1R2MXlhM2Nad2xtRFhSWHVGY3lad0NIMFB6X0plZTR2VFBnQQ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Israel National News"
+  },
   {
    "title": "הנאום הארוך ביותר בתולדות הכנסת: השר הסרוג רשם שיא היסטורי",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVE3Yk1Hd1JucTE3R2o2czJ1dzEzZjhWVkNWWThrNkV3S2xqbk9GLXBmTEo5NVVtWHBHNHlnU2hHMlJ6TTJUUGdkYXpnN2twRnFFb2U2X2lvM1dKS2JYVGF0NmZPT0Nudm1uLUZiQW9VUXUtc0N5VFREcTMtaHJ1ZEZzYVFtamhtR1Rac3pxaHZ4Z3JUM0h5UTJlZS1kVVlFMUFZ0gGrAUFVX3lxTE50eVRhZllGTEFvUFZYNkRmMEtqZGJVOEc3V0hwR3c2ZXUzZVBMX2hZZmRYSGNrWldscEluYTVna19WeWlXVEZZcmI5TVVXM0pMd2RJR3d1RWxvQlctbXBGZExZeGNheHhaZk12Q0RkczAyMi1PZmdMNUhRWEdBZHE4Znc0aEtzR3g0LW5QM0ZXbW5kOF9ORy01VXR3VTBPbHc5SXF3dGplc0Jfaw?oc=5",
