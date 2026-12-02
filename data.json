@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:24+00:00",
+ "updated": "2026-12-02T07:39+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -273,6 +272,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Knesset hearings on judicial overhaul repeal canceled after a 12-hour filibuster",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdWdXZmF0WUk0cEZEZ1FrNEZYeTh1d09tSTc3YzNLOEZjS2JKSlhoRFhPYVVNQk9Vd2ZxVGJNUXNQeHdOU2J6TjBxR2szcnIyeEVWdV9rZF8zRW9RWDRnRkFmQ1E5TkRrdGNyc09XbFVSbDk3bE5hdjFzd2owQlpfa3ZQOGxsSXBnMEFjYXhINjB6VjFoUElrdDhzclJRZnhuMHBjcVc2Ymk5WUJHc0E4X0drQTBCeGRvemljcFBiTDk1cGQtY3hxbHFEY3ZrdFQzT2RvWnlHUjRVNzdncnRqU00tbGEzVG9UTlNjR2p0T1kzeXlxZzVRaHp3MlB1Q3JnbmhMbFRqbG45Z0w3M0tiM1kzcF9XWl9LMm1RcldJZHZ1dnBrb1JZ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Haaretz"
+  },
+  {
+   "title": "נעם תיבון ימונה לשר; מירב כהן ויתרה על תפקיד סגנית שר | עדכונים שוטפים",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XRXN3SV95Y0Y0YUFIOHBUaEoyZFpQOGdxZTg1VFRSaWt0blBQMEFkQUlQU2NqYkc1TjVQX2gtNFQzUGRhSW1TNUVNa0VTcGJFQVdVV0x1bnp5TmlUa2d2N0JwdDRzTXhfc0xGZw?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "שלמה קרעי שבר את שיא הפיליבסטר בכנסת",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1WenJiR3dlN1FLMlpLckVkV1VKZS1JR1FLNXpCdGtFZUdOcDdWZmtaNjBsV21xMWhHOG5iMGpfQVZ4YWs?oc=5",
