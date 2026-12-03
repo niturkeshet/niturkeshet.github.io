@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:57+00:00",
+ "updated": "2026-12-03T09:12+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -209,7 +208,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 7
+   "kept": 6
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -245,7 +244,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 11
+   "kept": 12
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +272,18 @@
   }
  ],
  "items": [
+  {
+   "title": "השר שלמה קרעי לששת חברי ביחד: הממשלה שתאפשרו תסכן את ישראל",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zUS1GUjhZMDFWSDVTT0ZDZFk3QWNOOGlRaWJYNmNLbTFsNlB2b25WczdsUEJsRUZJeks5SEJvSzV2bVJnakdIVGhFTzVQUlU?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "C14"
+  },
   {
    "title": "ארץ נהדרת צונחת ל-12% - תוכנית הדגל של קשת בשפל חריג",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSWZvalVlN2JOZEtuMzRQWUwwY1RpdmxhOHV1WG4xemhOeFB2QU5xTFpHYjVUcU5KNjZibW9sR0R5Vk9tLWtkS0VwbmZPWGZnYjM2MXVOYVF5dndXaDl5S3RKcFpUNGVBLUlhZm1QYTVyZ0NiUmR3eFBiX1pUaGc?oc=5",
