@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:48+00:00",
+ "updated": "2026-12-03T17:03+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,8 +163,9 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 11
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -272,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "מרד נגד נפתלי בנט: שישה חברי כנסת ימשיכו במשא מתן מול איזנקוט",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yTkh5eHZ3Y3VJZzdDa19QMlJiMFVzeEg1T2RGbnU4eXBIWEZZZ19KeGlCcDFvR2tteDZ0X0xUMlljQUhod0lNdFN2WW0tYVJkU1NYOGJZZmVNMk5xaGFQYWVaQQ?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "אייל ברקוביץ' חושף לראשונה: זו הסיבה שעזב את רשת 13 ל-i24News",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11cXJJVS15eHYwcnRHMWxZdkRUdmxRY21QNWlSUWt3VHJLWnNlWGdLd0djY2ZQcTNIX3BGUkwxUXl4Z0FlWmVNaUlSOVRTX2lGVVZESWhyZnpVVEZ0?oc=5",
