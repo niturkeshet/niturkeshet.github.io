@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:28+00:00",
+ "updated": "2026-12-03T10:43+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -209,7 +208,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -273,6 +272,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Lieberman Urges Likud to Oust Netanyahu for Unity Government After Bennett's Party Collapse",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSUhLZ2dHSV81bUVyOTBpVF9OT0Q0cnBBUU5SVXJxT3VsYmpLRXhsOGY3b2lnNlh5MkZsdW42SkpQUVh0eV9MVUJBVzdoR29rWlN5OG9VWW5mUGhNR1NpNkxSWGc3azA3WlJZZnRsQ3hmZ2V5VFdReURpendtaUxJTm5pT1Nqcl9JU0J1UXUxVDNDMlp5NG9kMEdycktYbXRmSXVaaS1QZ1dqckMyLUZVLXhYMXlaZGV6U3RXdDl4SnJtVDVaNUw3UjFMWlJTQ0htSlBRSFFIYzJuV2JPNGNVaFg0UUdvbk9LQm9RSTFHOF9Fcjl0bUlZM3BHMVdaTEtXb0k3czBFdmZfdlllWm1QaHEyWlNOLTJyMDdwV1hoRkxHWVQw?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Haaretz"
+  },
+  {
+   "title": "Knesset Panel Approves Repeal of Karhi's Broadcasting Law for…",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnB2THk0SkV0eFNfZDVyb1hQMG5BTGdHWnJRdWI2bDh1enJpSzRlQldpbzBTTWV2QzFNOVdTbkZHUUJ4aE9sUDZEYm5LRVpsWTREbXEtcU10eTk1blRfQnJQRlhsdmtuaThlMWJ6YjI0TmR2b29NRDVMQk9NY3JqSTdFQQ?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JFeed"
+  },
   {
    "title": "הכל התהפך: \"בנט רימה עם 6 מנדטים, עכשיו 6 מנדטים רימו אותו\"",
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZGFCdThpWjVHMHFTN3FESjR2aWxDYmxSS3pZakNQN05kNDdsRUJpWVBfN3VjVlNfLVNHNWNmOHM0R1hGeDQwcFVGR00yNFMzY1J4UnQ0dU1qSjNfczcxUmVWWmVIT2diZTQ2aGxNSVdLUzZfRXRERkxIQTh1Rkc1ekppZjFPTEZaRU5zVGVmbURRZzlnMDdhOFgwMW41VW9mUUhXMy1wSzQtMXhWQjFNZEQzaVVFc1dOb2Mtc29aSUN1bDhhbFF4cC1mUVVnX05OQkd5dXVEbkNOdVVtbkVsZXJ4dTl0Yi1qLVJ0SnFHOExLb01DSWdCOGUtOTJva0pRaFRSWXppb3lrZ3dFSnRjam5fcWp4N0NETjlsX0lQeDNaWktGYmw0TTRWWXg4QVNodUdrSFFUdUk?oc=5",
