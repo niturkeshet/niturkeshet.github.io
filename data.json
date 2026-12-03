@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:58+00:00",
+ "updated": "2026-12-03T10:13+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,14 +157,16 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 11
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -272,6 +274,16 @@
   }
  ],
  "items": [
+  {
+   "title": "הכל התהפך: \"בנט רימה עם 6 מנדטים, עכשיו 6 מנדטים רימו אותו\"",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZGFCdThpWjVHMHFTN3FESjR2aWxDYmxSS3pZakNQN05kNDdsRUJpWVBfN3VjVlNfLVNHNWNmOHM0R1hGeDQwcFVGR00yNFMzY1J4UnQ0dU1qSjNfczcxUmVWWmVIT2diZTQ2aGxNSVdLUzZfRXRERkxIQTh1Rkc1ekppZjFPTEZaRU5zVGVmbURRZzlnMDdhOFgwMW41VW9mUUhXMy1wSzQtMXhWQjFNZEQzaVVFc1dOb2Mtc29aSUN1bDhhbFF4cC1mUVVnX05OQkd5dXVEbkNOdVVtbkVsZXJ4dTl0Yi1qLVJ0SnFHOExLb01DSWdCOGUtOTJva0pRaFRSWXppb3lrZ3dFSnRjam5fcWp4N0NETjlsX0lQeDNaWktGYmw0TTRWWXg4QVNodUdrSFFUdUk?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "סרוגים"
+  },
   {
    "title": "מוריה אסרף תצטרף לאייל ברקוביץ'? זה הצעד הדרמטי של רשת 13",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3a2pOdUdOS3lDbmJTS0tEZllOOXI5ZGg5WGhkZTFqa21XOWo0YWJfbVBjOFZCRktnUWZmbkVaaHNzQnpUZkpnMFRFdlF4Nm9WYjFNMHgycnNSZXVY?oc=5",
