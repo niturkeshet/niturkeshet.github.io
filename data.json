@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:02+00:00",
+ "updated": "2026-12-03T16:18+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -233,7 +232,7 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 2
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -245,7 +244,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 11
+   "kept": 10
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +272,19 @@
   }
  ],
  "items": [
+  {
+   "title": "אייל ברקוביץ' חושף לראשונה: זו הסיבה שעזב את רשת 13 ל-i24News",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11cXJJVS15eHYwcnRHMWxZdkRUdmxRY21QNWlSUWt3VHJLWnNlWGdLd0djY2ZQcTNIX3BGUkwxUXl4Z0FlWmVNaUlSOVRTX2lGVVZESWhyZnpVVEZ0?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "i24",
+    "רשת 13"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "השר קרעי על הדרמה בסיעת בנט: \"עכשיו שישה מנדטים רימו אותו\"",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUVd3WUZ6Z0dPQ3AtendjM3JoclBzOW9QdjdwYlNUSDVoQUZoWU9sZlBzc0RhZzBmWG1xSFlsTVVOUFFScXFsT2phNTZTUQ?oc=5",
