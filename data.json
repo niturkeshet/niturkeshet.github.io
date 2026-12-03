@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:40+00:00",
+ "updated": "2026-12-03T04:55+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,15 +157,15 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -179,7 +179,7 @@
    "kind": "site",
    "ok": false,
    "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.haaretz.co.il', port=443): Read timed out. (read timeout=25)"
+   "err": "HTTP 403"
   },
   {
    "source": "ישראל היום · אילי זילברברג",
