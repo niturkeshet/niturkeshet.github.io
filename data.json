@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:12+00:00",
+ "updated": "2026-12-03T09:28+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -170,8 +171,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -226,7 +228,7 @@
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
@@ -238,7 +240,7 @@
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -272,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "המעשה המרגש של ח\"כ גלית דיסטל-אטבריאן למען אברך חרדי",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMmptWGQ1UVBGY1Z5X1p3X01LQlpNeDBTa2tWaW04UWxnZUJtaXVSdUxvQU43T0dLVHhDWGtxQWQ3N2tiNUFZcVd2Zw?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "גלית דיסטל"
+   ],
+   "pv": true,
+   "publisher": "בחדרי חרדים"
+  },
   {
    "title": "השר שלמה קרעי לששת חברי ביחד: הממשלה שתאפשרו תסכן את ישראל",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zUS1GUjhZMDFWSDVTT0ZDZFk3QWNOOGlRaWJYNmNLbTFsNlB2b25WczdsUEJsRUZJeks5SEJvSzV2bVJnakdIVGhFTzVQUlU?oc=5",
