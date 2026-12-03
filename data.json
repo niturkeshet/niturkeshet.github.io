@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:11+00:00",
+ "updated": "2026-12-03T07:27+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,8 +157,9 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -209,7 +210,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 6
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -268,11 +269,24 @@
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "title": "ארץ נהדרת צונחת ל-12% - תוכנית הדגל של קשת בשפל חריג",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSWZvalVlN2JOZEtuMzRQWUwwY1RpdmxhOHV1WG4xemhOeFB2QU5xTFpHYjVUcU5KNjZibW9sR0R5Vk9tLWtkS0VwbmZPWGZnYjM2MXVOYVF5dndXaDl5S3RKcFpUNGVBLUlhZm1QYTVyZ0NiUmR3eFBiX1pUaGc?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "ארץ נהדרת"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל"
+  },
   {
    "title": "i24NEWS מצרפת את אייל ברקוביץ' לסגל השידור בערוץ 15",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSGpjaUlQS3ZFS1J2NnJaQ01VTUlaaVVFUHVZLUJuMFFaOXpwNHJTSGpvRnVoaEIzRm1GV0pBbHF5RS1wR0FQdVlQaGV0Si1vM0R2VVFNMFRlczM1MnJZZjJua3dzYmljbGs2ZFlHc1NJVERGd2pqVDdCZTVyNDg?oc=5",
