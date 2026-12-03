@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:44+00:00",
+ "updated": "2026-12-03T11:59+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -191,7 +190,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -273,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "משיעור תורה ועד נטילת ידיים על הדוכן: הרגעים הגדולים של קרעי",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDNRc1gwTTIxdkdqeWhkUUp6WklMdC1WM3FNNkVMajhCWVAzZkdHWVBMSURHUEYwT1B6dEdLNjlKQ1Q5YVFoRmNJYU03QVpaVldXNnhuNlZWV2VKN1JaemFRT2ExQVdmdWI2NmozMWF4U1lPTGt4WThtbVpiV3czdWVaUFJwZ3p4?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כיכר השבת"
+  },
   {
    "title": "השר קרעי: \"בנט בגד באמון בוחריו עם שישה מנדטים, היום שישה מנדטים בוגדים בו\"",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1udDNqekplbFlaU2xFcWV3RGNHb0h4ZFByY2RTbUpHbWRFT0Qwc3pSZl9CQUJCd0pRaFFuUzIyNHl1eUZaZW5lY3VlRQ?oc=5",
