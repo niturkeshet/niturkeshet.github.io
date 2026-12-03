@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:18+00:00",
+ "updated": "2026-12-03T17:34+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,15 +157,15 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -191,7 +191,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -273,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "יעקב ברדוגו: איזנקוט וליברמן דוהרים לממשלה צרה",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13SEQtNTVpRVdyY1dlTGZ6VEFBUXdMbk5oc1RjVEJnWFhvUC12US13RnNESXlHbW8zSGNzdEFOdkFVX1F4clNyUWN5NmZRZVNvZzhRRFhMdll6dlg5OTVfZEpjNjJIYTg?oc=5",
+   "source": "ישראל היום · ביני אשכנזי",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "יעקב ברדוגו"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "מרד נגד נפתלי בנט: שישה חברי כנסת ימשיכו במשא מתן מול איזנקוט",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yTkh5eHZ3Y3VJZzdDa19QMlJiMFVzeEg1T2RGbnU4eXBIWEZZZ19KeGlCcDFvR2tteDZ0X0xUMlljQUhod0lNdFN2WW0tYVJkU1NYOGJZZmVNMk5xaGFQYWVaQQ?oc=5",
