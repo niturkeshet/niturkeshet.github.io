@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:28+00:00",
+ "updated": "2026-12-03T09:43+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -191,8 +190,9 @@
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -274,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "מוריה אסרף תצטרף לאייל ברקוביץ'? זה הצעד הדרמטי של רשת 13",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3a2pOdUdOS3lDbmJTS0tEZllOOXI5ZGg5WGhkZTFqa21XOWo0YWJfbVBjOFZCRktnUWZmbkVaaHNzQnpUZkpnMFRFdlF4Nm9WYjFNMHgycnNSZXVY?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "רשת 13"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "המעשה המרגש של ח\"כ גלית דיסטל-אטבריאן למען אברך חרדי",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMmptWGQ1UVBGY1Z5X1p3X01LQlpNeDBTa2tWaW04UWxnZUJtaXVSdUxvQU43T0dLVHhDWGtxQWQ3N2tiNUFZcVd2Zw?oc=5",
