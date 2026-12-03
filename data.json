@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:56+00:00",
+ "updated": "2026-12-03T08:12+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -232,8 +232,9 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": true,
-   "kept": 1
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -316,6 +317,28 @@
    "keywords": [],
    "pv": true,
    "publisher": "The Jerusalem Post"
+  },
+  {
+   "title": "התהפך עליו: הפיליבסטר של קרעי השיג תוצאה הפוכה",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ic3Y5SGpXNnd2NlRHRWRTbWsxNC16amhqc2tWX2RkQk1IR3paYTg1VDhsZVh5dURjdnFEV1JjM0Fob0U1M3k4eWwzeS1TUE9HTzNZWGdRM2V3Nkp0MUJyWjNkNTBjbTZwTmF5bUlqOE1fd9IBekFVX3lxTE5ic21faXBESWZobVdfYXlLM2E3dDF1R3Zad1ctdERLeEdzVzJSMmRia3dzcExiZExYNDhFR0Z6UVVmSllhYUR0XzV0a3dVRFE1UkRyMWVsTjJBOE14ZzBMSVE2MVV2UHlBOUxyT2h2X3QyX3BLU19lcXhR?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כיפה"
+  },
+  {
+   "title": "הוועדה המיוחדת אישרה את ביטול חוק השידורים לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMVN0Mnp4SXZ0Sl81TzZCX1VoM2VfRE1leWg0TVhraGl1U0JGMTRtMEtNaHE0WFBkdXN6RHFod21MekhoYjZDdm5RamJHQXJXNW5ZYWZ4bjY?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "חדשות מבזק לייב"
   },
   {
    "title": "European parliamentarians to push for economic diplomacy with Israel",
