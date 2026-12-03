@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:01+00:00",
+ "updated": "2026-12-03T15:17+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -190,9 +190,8 @@
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -215,16 +214,14 @@
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -260,8 +257,9 @@
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ביזפורטל",
@@ -272,11 +270,32 @@
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   }
  ],
  "items": [
+  {
+   "title": "השר קרעי על הדרמה בסיעת בנט: \"עכשיו שישה מנדטים רימו אותו\"",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUVd3WUZ6Z0dPQ3AtendjM3JoclBzOW9QdjdwYlNUSDVoQUZoWU9sZlBzc0RhZzBmWG1xSFlsTVVOUFFScXFsT2phNTZTUQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "C14"
+  },
+  {
+   "title": "בעקבות אירועי הירי בתל אביב: חתונת הענק בעולם התחתון נדחתה",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZZW1lelYyYTV4S2NMRHNSZDlCbTVSNTJqSlBIT3pKaDNhVHFxZUE5ZC1QekVtcU5zUUZjUFdBVFJfaGZmZ2RMN0FhUm9kUVJFNkJuLWFvYTJNaHlqOXc?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
   {
    "title": "שנה וחצי אחרי, חברת הכנסת (לשעבר) גלית דיסטל-אטבריאן מרשה לי לגלות את הסוד",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1maXlESjFYVW9vanRqc1h1VHdlVTdyeVVjMjgzYjBFOHhHNWt2bnE5UUNYeGNfUDNndHEzc2Zya0xyODVFaXFVOXpQeWloMmY3NjZ3?oc=5",
