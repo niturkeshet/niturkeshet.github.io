@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:35+00:00",
+ "updated": "2026-12-03T19:50+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -191,7 +190,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -273,6 +272,18 @@
   }
  ],
  "items": [
+  {
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3otWHlBNmhKdnZBdlRjeEtuaEQzM1lQWWRBNkhjQkJubTl2Wl8xMy11aXN4d21sQmhZdVZqaklHNGxRNjkxTWRKYjFfcTI3TTJOVzNxNm0tQVMwdjNZTFhPR2NndUZOcGdYRWJYZGxoRUxpNVdPQzdpdGp0OGtnWE1MX0wtcU1ncnJQTTBUcXNGU2FZb2Q2a1pR?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
+  },
   {
    "title": "מוריה אסרף: \"אני עצובה מאוד, אסור לנו להתפרק\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRjUtaWhNenBub3d6OFhMOEhYRU11TlpHV280Z3h2a2hCM0NUV2p0MWQxaTBJY0JCLVVaWGNIbmxvOHdJQ3NMcllEV0ttdGNJV2ZfWVVaQlJOVVcz?oc=5",
