@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:52+00:00",
+ "updated": "2026-12-03T01:07+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -186,7 +185,7 @@
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -274,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "ביטול חוק התקשורת של קרעי אושר בוועדה לקריאה שנייה ושלישית",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GWjRaaXFEWG85UVJ6dFN5dXpweHB6S1pqQU05Y29zVnhhZzZpOTJYVzhrVVllaHJWc0VQYUVNSnhNWjlYQmF6OHVrVFNTbFhZREVYdEkwUHBTOEpYdnFidnNzRFNmT0U?oc=5",
+   "source": "ישראל היום · אילי זילברברג",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק התקשורת"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "דרמה בכנסת: רפורמת התקשורת של קרעי בדרך לביטול: \"חרפה\"",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OV2JudzlQdndUd1lENVdmUzJ5R1JwcF9KenpIekZoUUllNDNaeVJnVEROT3JoSkZsN29EdHZVWHllVkdvSWhZclFnRzQ5RHlPeDhXV2ZxVTlDV2VabGdXR012UQ?oc=5",
