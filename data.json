@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:49+00:00",
+ "updated": "2026-12-03T19:04+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -233,7 +233,7 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 3
+   "kept": 4
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "מוריה אסרף: \"אני עצובה מאוד, אסור לנו להתפרק\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRjUtaWhNenBub3d6OFhMOEhYRU11TlpHV280Z3h2a2hCM0NUV2p0MWQxaTBJY0JCLVVaWGNIbmxvOHdJQ3NMcllEV0ttdGNJV2ZfWVVaQlJOVVcz?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "אייס"
+  },
   {
    "title": "חדשות 04 - השר קרעי נגד ששת חברי סיעת \"ביחד\": \"לנצח תיזכרו כערב רב בוגדני\"",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBcVVlUVlaZUgxQUlpUFc2b3JzXzlldWlhcC1sQ1MxZU9PdW5NWFFySFEzY05wV2lPYy1KM0x0MXI5Qk5FRXhVMk9n?oc=5",
