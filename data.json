@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:56+00:00",
+ "updated": "2026-12-03T06:11+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,8 +203,9 @@
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -234,14 +235,13 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -275,6 +275,18 @@
   }
  ],
  "items": [
+  {
+   "title": "i24NEWS מצרפת את אייל ברקוביץ' לסגל השידור בערוץ 15",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSGpjaUlQS3ZFS1J2NnJaQ01VTUlaaVVFUHVZLUJuMFFaOXpwNHJTSGpvRnVoaEIzRm1GV0pBbHF5RS1wR0FQdVlQaGV0Si1vM0R2VVFNMFRlczM1MnJZZjJua3dzYmljbGs2ZFlHc1NJVERGd2pqVDdCZTVyNDg?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "i24"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל"
+  },
   {
    "title": "הממשלה המתגבשת תהיה ממשלת ימין טוב. זה לא מעט, זה לא מספיק",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT25UV3ZGTWR2anhYSTU5YkZteUlXLXlTNGI1OGpYdUJCZlM2bEc1bTE1eUNoaHBqVVJiR2dUVTd3MFpNdUo4bXhDcFJDY20yMDhXNjFJUlpNZHFOelczWUdOSWkxcU1DWEpkbFQtT0ZJVGVsSDg4ZlZxS3M3RlJmTTN5RkU2eEtFUHB4LUdXUXR0bWtVSWlWUG9rTUdHMzQwN3ZZcUZTNXBDMEJ6MWhn?oc=5",
