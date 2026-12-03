@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:50+00:00",
+ "updated": "2026-12-03T20:05+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -273,7 +274,7 @@
  ],
  "items": [
   {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3otWHlBNmhKdnZBdlRjeEtuaEQzM1lQWWRBNkhjQkJubTl2Wl8xMy11aXN4d21sQmhZdVZqaklHNGxRNjkxTWRKYjFfcTI3TTJOVzNxNm0tQVMwdjNZTFhPR2NndUZOcGdYRWJYZGxoRUxpNVdPQzdpdGp0OGtnWE1MX0wtcU1ncnJQTTBUcXNGU2FZb2Q2a1pR?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
