@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:59+00:00",
+ "updated": "2026-12-03T11:14+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,9 +157,8 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -274,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "סופית: אסף רפפורט חתם על רכישת זיכיון מקדונלד'ס בישראל",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wSDFHNktIanZKc0M2c2U3eU1kS3B1QXU4R1NYbzNGTEVEZWJZdXlpOVludzhxOU0zeENuX3lWdUY0QzA4b3JHX0VvbXkzTTV5NDE4ZkVwSzBxd2Q4d1pucEE3dl9HY3c?oc=5",
+   "source": "ישראל היום · ביני אשכנזי",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "רפפורט"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "Lieberman Urges Likud to Oust Netanyahu for Unity Government After Bennett's Party Collapse",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSUhLZ2dHSV81bUVyOTBpVF9OT0Q0cnBBUU5SVXJxT3VsYmpLRXhsOGY3b2lnNlh5MkZsdW42SkpQUVh0eV9MVUJBVzdoR29rWlN5OG9VWW5mUGhNR1NpNkxSWGc3azA3WlJZZnRsQ3hmZ2V5VFdReURpendtaUxJTm5pT1Nqcl9JU0J1UXUxVDNDMlp5NG9kMEdycktYbXRmSXVaaS1QZ1dqckMyLUZVLXhYMXlaZGV6U3RXdDl4SnJtVDVaNUw3UjFMWlJTQ0htSlBRSFFIYzJuV2JPNGNVaFg0UUdvbk9LQm9RSTFHOF9Fcjl0bUlZM3BHMVdaTEtXb0k3czBFdmZfdlllWm1QaHEyWlNOLTJyMDdwV1hoRkxHWVQw?oc=5",
