@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:46+00:00",
+ "updated": "2026-12-03T14:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -151,16 +151,14 @@
   {
    "source": "גלובס · נבו טרבלסי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 4
   },
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
@@ -186,9 +184,8 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -199,9 +196,8 @@
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -236,8 +232,9 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -277,6 +274,18 @@
   }
  ],
  "items": [
+  {
+   "title": "שנה וחצי אחרי, חברת הכנסת (לשעבר) גלית דיסטל-אטבריאן מרשה לי לגלות את הסוד",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1maXlESjFYVW9vanRqc1h1VHdlVTdyeVVjMjgzYjBFOHhHNWt2bnE5UUNYeGNfUDNndHEzc2Zya0xyODVFaXFVOXpQeWloMmY3NjZ3?oc=5",
+   "source": "חיפוש גוגל · גלית דיסטל",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "גלית דיסטל"
+   ],
+   "pv": true,
+   "publisher": "הידברות"
+  },
   {
    "title": "משרד האוצר פוגע בשוק השכירות ארוכת הטווח",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJUnVySFF1Z3FzbTF5SDJkLXEzNnBqYlZhN2ZGT1Fqd0VPZXM4ZXNrZmhWX1Y3Q1ZadncxVldrc09pV2RKVlBxUGlIWDdNY2VhOXlrMnhoTQ?oc=5",
