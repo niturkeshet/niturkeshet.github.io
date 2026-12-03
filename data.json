@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:31+00:00",
+ "updated": "2026-12-03T13:46+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -151,8 +151,9 @@
   {
    "source": "גלובס · נבו טרבלסי",
    "kind": "site",
-   "ok": true,
-   "kept": 4
+   "ok": false,
+   "kept": 0,
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "גלובס · גלית חתן",
@@ -185,42 +186,40 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": true,
-   "kept": 2
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -250,7 +249,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -278,6 +277,28 @@
   }
  ],
  "items": [
+  {
+   "title": "משרד האוצר פוגע בשוק השכירות ארוכת הטווח",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJUnVySFF1Z3FzbTF5SDJkLXEzNnBqYlZhN2ZGT1Fqd0VPZXM4ZXNrZmhWX1Y3Q1ZadncxVldrc09pV2RKVlBxUGlIWDdNY2VhOXlrMnhoTQ?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מרכז הנדל\"ן"
+  },
+  {
+   "title": "אופירה אסייג על המהלך המפתיע של רשת 13: \"בקרוב\"",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HelR6YnVSNmxIbE1lTFVLV1FnazVmMnljemx1UDcyYlRuSG1IWHN3WUpnR3d3b2FSS29JNGk3d05QVkpvWllJZ3IwaC1OT3pZUzFqSTA3dXB0ZllVZUs4?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "רשת 13"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "יממה לאחר שעזב את רשת 13: אייל ברקוביץ' יגיע ל-i24NEWS",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wa2NRTlJ5VWIyN1FXdWdxUXN0XzQ4ZWs1emk0b1NrdEF5bFF1dU40WUp6dU9fVHNHTFNlUGE2dXdSY0l6NlpiS1Q1R285Y19uV0pPajBSb3c?oc=5",
@@ -442,6 +463,26 @@
    "keywords": [],
    "pv": true,
    "publisher": "The Jerusalem Post"
+  },
+  {
+   "title": "סערה בכנסת: 400 הסתייגויות נדחו בהצבעה אחת בלבד",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UaU90WXR4dE1KZDlVd3FaNm5PdUZQSGFQd3dNT2Y5Zi1iQzd2YzJuTE9HTFlORGlydHRtTjl1Vnp2NHVWZGMzdE42ZTdnQQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "אמס"
+  },
+  {
+   "title": "Likud MK Invites Chief Rabbi David Yosef to Unity Tent",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkdWMzJlYXhiRmRmRlZNS1ZpM3VZMUR6eFd5MWV0UWRPRU1xa3BfUUdDNFlXbnZrMmdicFM1N2FqUkxtMjNjN1lLN19RQnV0X0lWcUVNQ1daXzFGSGx6VW1VWHVVc3pIa2VSYnplTS1hdEN4dDRwNUdBR0JHWVNYUHhB?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-02",
+   "keywords": [],
+   "pv": true,
+   "publisher": "JFeed"
   },
   {
    "title": "אושר לקריאה שנייה ושלישית: ביטול חוק התקשורת של קרעי",
