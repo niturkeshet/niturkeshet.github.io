@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:24+00:00",
+ "updated": "2026-12-03T04:40+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -179,7 +179,7 @@
    "kind": "site",
    "ok": false,
    "kept": 0,
-   "err": "HTTP 403"
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.haaretz.co.il', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "ישראל היום · אילי זילברברג",
