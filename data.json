@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:45+00:00",
+ "updated": "2026-12-03T13:00+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -208,9 +208,8 @@
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 8
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -234,7 +233,7 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
@@ -274,6 +273,19 @@
   }
  ],
  "items": [
+  {
+   "title": "יממה לאחר שעזב את רשת 13: אייל ברקוביץ' יגיע ל-i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wa2NRTlJ5VWIyN1FXdWdxUXN0XzQ4ZWs1emk0b1NrdEF5bFF1dU40WUp6dU9fVHNHTFNlUGE2dXdSY0l6NlpiS1Q1R285Y19uV0pPajBSb3c?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "i24",
+    "רשת 13"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
+  },
   {
    "title": "Yair Lapid backs B’Yachad rebels as Benjamin Netanyahu allies mock Bennett’s isolation",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVmUxRUpMSG51LWdZNjR3eXBETExMSXNFREdMaDZ1UENRYjZHNjBGNGVKdmZMM0EyaU1pUGxfTERodkxDaXFFOW1rVV9KZnVxWWhQZWxIQTRUMUJOR2tYWXpteTZaYXY1anphTUtoeXhibG1abnowa1hpaw?oc=5",
