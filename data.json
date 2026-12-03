@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:15+00:00",
+ "updated": "2026-12-03T12:30+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,9 +170,8 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -262,9 +261,8 @@
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
@@ -274,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Yair Lapid backs B’Yachad rebels as Benjamin Netanyahu allies mock Bennett’s isolation",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVmUxRUpMSG51LWdZNjR3eXBETExMSXNFREdMaDZ1UENRYjZHNjBGNGVKdmZMM0EyaU1pUGxfTERodkxDaXFFOW1rVV9KZnVxWWhQZWxIQTRUMUJOR2tYWXpteTZaYXY1anphTUtoeXhibG1abnowa1hpaw?oc=5",
+   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "The Jerusalem Post"
+  },
   {
    "title": "משיעור תורה ועד נטילת ידיים על הדוכן: הרגעים הגדולים של קרעי",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDNRc1gwTTIxdkdqeWhkUUp6WklMdC1WM3FNNkVMajhCWVAzZkdHWVBMSURHUEYwT1B6dEdLNjlKQ1Q5YVFoRmNJYU03QVpaVldXNnhuNlZWV2VKN1JaemFRT2ExQVdmdWI2NmozMWF4U1lPTGt4WThtbVpiV3czdWVaUFJwZ3p4?oc=5",
