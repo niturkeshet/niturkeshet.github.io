@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:34+00:00",
+ "updated": "2026-12-03T17:49+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -157,15 +157,15 @@
   {
    "source": "גלובס · גלית חתן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "ReadTimeout: HTTPSConnectionPool(host='www.globes.co.il', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": true,
-   "kept": 11
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -203,13 +203,13 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 12
+   "kept": 11
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -245,7 +245,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 5
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "5 עצות למניעת בחירות חוזרות. מס' 4: לברוח לחו\"ל",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNUTRDc3NYamVrWXEwTWRjT0wzSU1fVUZrQ1RtNm9EQy1fb1dEeDJVSS15cy1JcnZfZ3FFNkVzcTY1UmdKYmFZdzhDX2s5SjhKLW1zYXotUmtvMU9UejhKOGhCS2Jnd1h6WUFIU3lWdW5kd2xPLTc5WUIybUFsdXhEWGZRZG0xaVRXbzJpYVFMRUhNWGQ3akh2enBLQlREeG1iN25lVGJOSzRwRG5tNHdMY3dnc2pubTlfUHd4RFhmSm5BMGFGUEdlcGNvSjdmOWgxdEpCd2dLYUZFQkRGampvNlk3UktpRGstcXJabUtHbXRoUWtmN1RWVlkwQ0VyYjlSUFNHMjdiY1h2bGUxVUdRSlFRM2M3b3AzS29paXlHOVFxSXQ3aW1pWkhSQlp1SXNtNUtSN2VFSl94SnpVUDlR?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "סרוגים"
+  },
   {
    "title": "יעקב ברדוגו: איזנקוט וליברמן דוהרים לממשלה צרה",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13SEQtNTVpRVdyY1dlTGZ6VEFBUXdMbk5oc1RjVEJnWFhvUC12US13RnNESXlHbW8zSGNzdEFOdkFVX1F4clNyUWN5NmZRZVNvZzhRRFhMdll6dlg5OTVfZEpjNjJIYTg?oc=5",
