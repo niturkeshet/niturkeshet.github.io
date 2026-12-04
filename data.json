@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:35+00:00",
+ "updated": "2026-12-04T17:51+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -220,8 +220,9 @@
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
@@ -250,8 +251,9 @@
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": true,
-   "kept": 12
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "ice · תקשורת",
@@ -371,7 +373,7 @@
    "publisher": "TheMarker"
   },
   {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbmRnT1pSLTVMWE5yeWhmeVhzZVA5cFlGTTlmczNGQUJxbV83c2VlQ1JaUXplcXZ2aFhMRlhfZ3lJb0p3bWx5dGRYcTFGTUtvcVZjNVBiTjh6RVB3ZXRuUm5jX3VFa29NTTZ4SUhGX1RJUzQ?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
@@ -391,18 +393,6 @@
    "keywords": [],
    "pv": true,
    "publisher": "חדשות 04"
-  },
-  {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzdVByN09qY1ozdXdpdkJoWGhfZlZ5LXRYaGZKelcyT0hyTDR1ZUFxMWp1NE13YzdUbTAxVEJlMVRzRHhFQmE4Vk5KUUNyQTlDc0FBMXhCX3p6ME9ZX3VKSmg0UnkyUmg0SlIxMEVJb0pkdXFmMF9XRm1jNA?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "רשת 13"
   },
   {
    "title": "מה שבנט לא הבין: \"רק לא ביבי\" זו התנועה הפוליטית הגדולה והחזקה בישראל",
