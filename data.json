@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:20+00:00",
+ "updated": "2026-12-04T17:35+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -185,7 +185,7 @@
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
@@ -369,6 +369,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "TheMarker"
+  },
+  {
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbmRnT1pSLTVMWE5yeWhmeVhzZVA5cFlGTTlmczNGQUJxbV83c2VlQ1JaUXplcXZ2aFhMRlhfZ3lJb0p3bWx5dGRYcTFGTUtvcVZjNVBiTjh6RVB3ZXRuUm5jX3VFa29NTTZ4SUhGX1RJUzQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
   },
   {
    "title": "חדשות 04 - השר קרעי נגד איזנקוט ושותפיו: \"עם ישראל לא ישכח ולא יסלח\"",
