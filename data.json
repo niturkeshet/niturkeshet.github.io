@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:41+00:00",
+ "updated": "2026-12-04T03:56+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,13 +203,14 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 9
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": true,
-   "kept": 6
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
