@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:47+00:00",
+ "updated": "2026-12-04T11:01+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -184,110 +184,107 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": false,
    "kept": 0,
-   "err": "HTTP 503"
+   "err": "HTTP 429"
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 3
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
    "ok": false,
    "kept": 0,
-   "err": "HTTP 503"
+   "err": "HTTP 429"
   },
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   }
  ],
  "items": [
+  {
+   "title": "בתאגיד משדרים את הסיפור שרבים מהישראלים לא רוצים לשמוע | דורון ברוש",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zd2E5dW5tcEpIVDAzeXJJVDBzcnlLNjQyemdSUXd6MFRURXVyUW9jRVFBWXQzQXhBZ0FQWllpRC02a0FvMGVyT1Z1dE5TaGl6SWdSbDBVd3RNTnBwbTMydw?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-04",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מעריב"
+  },
   {
    "title": "מהמרד בבנט ועד הפיליבסטר: הקולות שעשו את השבוע",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GQUd6QWZjN2ZvUDQySFJGSmlfYUw1UWgyb3dCVzB5OG5VZjJMSnBud2NETmpVdC05VXJv?oc=5",
@@ -352,6 +349,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "TheMarker"
+  },
+  {
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzdVByN09qY1ozdXdpdkJoWGhfZlZ5LXRYaGZKelcyT0hyTDR1ZUFxMWp1NE13YzdUbTAxVEJlMVRzRHhFQmE4Vk5KUUNyQTlDc0FBMXhCX3p6ME9ZX3VKSmg0UnkyUmg0SlIxMEVJb0pkdXFmMF9XRm1jNA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
   },
   {
    "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
