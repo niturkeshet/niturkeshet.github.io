@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:21+00:00",
+ "updated": "2026-12-04T18:36+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -369,6 +368,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "TheMarker"
+  },
+  {
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbmRnT1pSLTVMWE5yeWhmeVhzZVA5cFlGTTlmczNGQUJxbV83c2VlQ1JaUXplcXZ2aFhMRlhfZ3lJb0p3bWx5dGRYcTFGTUtvcVZjNVBiTjh6RVB3ZXRuUm5jX3VFa29NTTZ4SUhGX1RJUzQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
   },
   {
    "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
