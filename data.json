@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:15+00:00",
+ "updated": "2026-12-04T10:30+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,7 +203,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -274,6 +274,16 @@
  ],
  "items": [
   {
+   "title": "מהמרד בבנט ועד הפיליבסטר: הקולות שעשו את השבוע",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GQUd6QWZjN2ZvUDQySFJGSmlfYUw1UWgyb3dCVzB5OG5VZjJMSnBud2NETmpVdC05VXJv?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-04",
+   "keywords": [],
+   "pv": true,
+   "publisher": "Howl.Link"
+  },
+  {
    "title": "ינון מגל תחת מתקפה מהחרדים: \"אחרי הבחירות נעשה לזה סוף\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvT1F4dExtZ21NUU5GeElIVmlNcW5ISjdwSjdZRnBYak5pOGEtbGJlRnhGd2E4b0d1UGhTSmNleU9lX21nTUZTVFBqWU5odklhbVBNOUNBN0ZxZ3pw?oc=5",
    "source": "ice · תקשורת",
@@ -329,7 +339,7 @@
    "publisher": "TheMarker"
   },
   {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3otWHlBNmhKdnZBdlRjeEtuaEQzM1lQWWRBNkhjQkJubTl2Wl8xMy11aXN4d21sQmhZdVZqaklHNGxRNjkxTWRKYjFfcTI3TTJOVzNxNm0tQVMwdjNZTFhPR2NndUZOcGdYRWJYZGxoRUxpNVdPQzdpdGp0OGtnWE1MX0wtcU1ncnJQTTBUcXNGU2FZb2Q2a1pR?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
@@ -349,18 +359,6 @@
    "keywords": [],
    "pv": true,
    "publisher": "כיכר השבת"
-  },
-  {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzdVByN09qY1ozdXdpdkJoWGhfZlZ5LXRYaGZKelcyT0hyTDR1ZUFxMWp1NE13YzdUbTAxVEJlMVRzRHhFQmE4Vk5KUUNyQTlDc0FBMXhCX3p6ME9ZX3VKSmg0UnkyUmg0SlIxMEVJb0pkdXFmMF9XRm1jNA?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "רשת 13"
   },
   {
    "title": "Communications Minister ejected as panel sends repeal of his broadcasting reform to final votes",
