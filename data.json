@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:14+00:00",
+ "updated": "2026-12-04T09:30+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -209,7 +209,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 4
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -274,6 +274,19 @@
  ],
  "items": [
   {
+   "title": "מכה קשה למטא: פייסבוק ואינסטגרם מעמידות אותה בפני קנס עתק",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVXJGODdmNmF1amhkalpaWDgxaE4wUlF0eW1EeHdaaklWZENTN1BXbU5JclNJOTVucVhQYkpsTlNsOWlRbE5ITXpMc0gzMldNa01ibG10eHNlbWlsQkdFcVg1OC0?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "מטא",
+    "פייסבוק"
+   ],
+   "pv": true,
+   "publisher": "אייס"
+  },
+  {
    "title": "לחץ בגוש השינוי: \"מי שלא מסוגל לעמוד בזה, שלא יהיה חלק מהממשלה\"",
    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNQkJDU1VVVndINkRRT1lBMFliWFAzVFk3R0VKRlIyLVEta3E4NlAwR2pSdjRXMmlRT2VMekdFNzduVHZJdW8tT0JMQ3BiNUg0ZHpaZ1dEbEZVWWJNajR1ajBOX1BqdjNtd05SM3FVTXQwUThJUTBfR1Y5cEdTSXJONU9iZW9zVVk4RnhHeVZhWnFCM1VrUWxKSFZDWjF2T1JReDRnc2huMVZmOVhxeWFTU1J6dU9mTjMyM0cybm5SUHFsT1RPUTdUbVdSenAyRTJSNW5HcExOWjZrWXZQdTFXb2hTekdodG1uemRJb21jQ0NFN2JqV3Z0WjlCRndVcmJoVmdTWDhncDB4cUFmNlFFbExkUHhKMGlEWi12dzhUSDR5emdWY0hKbHhnMHg5ZGhBblA4RlVXdUR6YjZHSjllUGV4UkQ3RHE3a2VoLQ?oc=5",
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -304,20 +317,8 @@
    "publisher": "TheMarker"
   },
   {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3otWHlBNmhKdnZBdlRjeEtuaEQzM1lQWWRBNkhjQkJubTl2Wl8xMy11aXN4d21sQmhZdVZqaklHNGxRNjkxTWRKYjFfcTI3TTJOVzNxNm0tQVMwdjNZTFhPR2NndUZOcGdYRWJYZGxoRUxpNVdPQzdpdGp0OGtnWE1MX0wtcU1ncnJQTTBUcXNGU2FZb2Q2a1pR?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "רשת 13"
-  },
-  {
    "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzdVByN09qY1ozdXdpdkJoWGhfZlZ5LXRYaGZKelcyT0hyTDR1ZUFxMWp1NE13YzdUbTAxVEJlMVRzRHhFQmE4Vk5KUUNyQTlDc0FBMXhCX3p6ME9ZX3VKSmg0UnkyUmg0SlIxMEVJb0pkdXFmMF9XRm1jNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3otWHlBNmhKdnZBdlRjeEtuaEQzM1lQWWRBNkhjQkJubTl2Wl8xMy11aXN4d21sQmhZdVZqaklHNGxRNjkxTWRKYjFfcTI3TTJOVzNxNm0tQVMwdjNZTFhPR2NndUZOcGdYRWJYZGxoRUxpNVdPQzdpdGp0OGtnWE1MX0wtcU1ncnJQTTBUcXNGU2FZb2Q2a1pR?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
    "type": "google",
    "date": "2026-12-03",
