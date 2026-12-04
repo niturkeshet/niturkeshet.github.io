@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:11+00:00",
+ "updated": "2026-12-04T04:26+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -203,19 +203,19 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 8
+   "kept": 7
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 5
+   "kept": 4
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 2
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "\"זוגות צעירים מוכנים לשלם כאן את המחיר הגבוה, כי זה מקום מהמם\"",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckFDbktpdHR5N1pOd0VLalpZR3g1V1RjTUp6WkxvXzQ4b1FYYmJ0ZTR6dk4tTnh5bXJFYzlEckYyU00xelNXOFpmLUcwdFlMY0I3MENuTTU2TlZIZTdFYW5MUWRKOVJqN2hkS2ZZZXk0VGFnZDJpLV9RM2F0a2RpbzhtbzlDcGU4QzNyQWt0cW5OVjVlZ0I3YUpPME5pZGJWZmh3V1RtTkFmX1JBa19CM1ZOdmsyZGhsb2Q4MXhFRjVMbVQ3?oc=5",
+   "source": "חיפוש גוגל · אבי ניר",
+   "type": "google",
+   "date": "2026-12-04",
+   "keywords": [],
+   "pv": true,
+   "publisher": "TheMarker"
+  },
   {
    "title": "Communications Minister ejected as panel sends repeal of his broadcasting reform to final votes",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWG9RRW1teWlwZklKTElZRXptNGxKWlNuenBMYngxYmFiTTd6VjVfNzhmcWxuUEZlemQ0Q003VERQd25ReGp0M1Rtc1Byblo4TEljSU1oMXJheFFwd093VE9GUFhwMnA4T0VzV1ZYY2RHZ3JWWUUtTW9iaGRrQkczYTNjTXdwY1V5NGwxYTBQSW9GamRPTTJyYXFLQW5wZ0NxUElNTjBn?oc=5",
