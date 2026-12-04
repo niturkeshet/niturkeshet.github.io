@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:09+00:00",
+ "updated": "2026-12-04T01:25+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -610,6 +609,17 @@
    "keywords": [],
    "pv": true,
    "publisher": "The Jerusalem Post"
+  },
+  {
+   "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
+   "url": "https://www.themarker.com/news/themedia/2026-12-02/ty-article/.premium/000001a2-37d4-df92-a1ff-77ffa7a80000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true
   },
   {
    "title": "דרמה בכנסת: רפורמת התקשורת של קרעי בדרך לביטול: \"חרפה\"",
