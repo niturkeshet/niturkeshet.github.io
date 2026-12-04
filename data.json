@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:50+00:00",
+ "updated": "2026-12-04T16:04+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,9 +163,8 @@
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 11
   },
   {
    "source": "דה-מרקר · נתי טוקר",
@@ -184,37 +183,32 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 3
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
@@ -237,16 +231,14 @@
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -280,6 +272,18 @@
   }
  ],
  "items": [
+  {
+   "title": "בקרוב אצלנו? גוגל מוזילה את הגישה של ג'מיני בכרום",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vd1NmZXhIWVJhVXBWX19BWjZVTlBxV3JJVkxpTFFkUks2VU55MUhlM180dEhwY0ZFOXQ3ZTlVaUQxTEtaSzY0X283czJFOW8wTUc1Nnl1eTlSSVhPcjlYczN6OC1PRVE?oc=5",
+   "source": "ישראל היום · אילי זילברברג",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "גוגל"
+   ],
+   "pv": true,
+   "publisher": "היום"
+  },
   {
    "title": "שעות אחרי הביקורת: מגיש \"כאן 11\" יוצא עם הודעה מרגיעה",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lelo2aE5yRDl3SWZiLUJRRVRDbUh2MGUyMXZ5Z1FWeFFsSFAtaF9IWEhxeVFQeGExQm90azZhLTloN3JKR2IwdHpnTHJ0RVNwY3ltcHR6dzZESW9CODZicjg2RXNLTEtiT2NmLWZB?oc=5",
@@ -364,6 +368,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "TheMarker"
+  },
+  {
+   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן – ומנחם טוקר",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzdVByN09qY1ozdXdpdkJoWGhfZlZ5LXRYaGZKelcyT0hyTDR1ZUFxMWp1NE13YzdUbTAxVEJlMVRzRHhFQmE4Vk5KUUNyQTlDc0FBMXhCX3p6ME9ZX3VKSmg0UnkyUmg0SlIxMEVJb0pkdXFmMF9XRm1jNA?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [
+    "שלמה קרעי"
+   ],
+   "pv": true,
+   "publisher": "רשת 13"
   },
   {
    "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
