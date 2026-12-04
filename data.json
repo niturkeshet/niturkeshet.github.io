@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:39+00:00",
+ "updated": "2026-12-04T00:54+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,16 +170,14 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "הארץ · עידו דוד כהן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 5
   },
   {
    "source": "ישראל היום · אילי זילברברג",
@@ -191,7 +189,7 @@
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
@@ -209,7 +207,7 @@
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
    "ok": true,
-   "kept": 6
+   "kept": 5
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
