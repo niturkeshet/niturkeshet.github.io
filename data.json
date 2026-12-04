@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:08+00:00",
+ "updated": "2026-12-04T00:23+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -273,6 +273,16 @@
   }
  ],
  "items": [
+  {
+   "title": "הנאום הבלתי נגמר של קרעי במליאה רוכז לקונטרס תורני עם כל הפנינים",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2tCZC1IYmU3VlhtQXI3V2N1bUoteWJCU2VrblI1VDVTVTlLVEd4eHNzRWRjXzVidDNNVkhic21yRjhFcnFUdFBRSlMzUDhILUVzZ3lHOHRRSTFHcVNVWVhLQ0I0cG9YSTkzcnpPMGxmNGw0RDVITDRDcE42R0t2N25NOGhPcmFVVWc?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-03",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כיכר השבת"
+  },
   {
    "title": "רייטינג - כל הכתבות והמידע הקשורים לרייטינג - עמוד 162",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92LUx6alhxRlFYZWlfNlVFbURlMTNKbFJuUGd3UzVSZ25SN0tLaFRWMmpiUmk2ZTUtMXhSQnB4ZVQ0aTVHMW9uaFNyZ1QxSFFZRjB5WlJ2aGYxVXV4Y0RRTm9R?oc=5",
@@ -590,6 +600,18 @@
    "keywords": [],
    "pv": true,
    "publisher": "The Jerusalem Post"
+  },
+  {
+   "title": "דרמה בכנסת: רפורמת התקשורת של קרעי בדרך לביטול: \"חרפה\"",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OV2JudzlQdndUd1lENVdmUzJ5R1JwcF9KenpIekZoUUllNDNaeVJnVEROT3JoSkZsN29EdHZVWHllVkdvSWhZclFnRzQ5RHlPeDhXV2ZxVTlDV2VabGdXR012UQ?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "רפורמת התקשורת"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)"
   },
   {
    "title": "ביטול חוק התקשורת של קרעי אושר בוועדה לקריאה שנייה ושלישית",
