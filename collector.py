@@ -328,6 +328,13 @@ def main():
              + [{"source":s["source"],"kind":("google" if s.get("recent") else "site"),
                  "active":True} for s in SEARCHES])
 
+    # Carry each failing source's first-failure time across runs, so the hub can warn on long outages.
+    now_iso = datetime.datetime.now().astimezone().isoformat(timespec="minutes")
+    prev_since = {d.get("source"): d.get("fail_since") for d in old.get("diag", [])}
+    for st in RUN_STATS:
+        if st.get("ok") is False:
+            st["fail_since"] = prev_since.get(st["source"]) or now_iso
+
     out = {"updated": datetime.datetime.now().astimezone().isoformat(timespec="minutes"),
            "keywords": KEYWORDS, "sources": sources, "diag": RUN_STATS, "items": merged}
     DATA.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

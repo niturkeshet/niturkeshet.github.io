@@ -30,6 +30,8 @@
   input[type=search],select{background:var(--panel2);color:var(--txt);border:1px solid var(--line);
     border-radius:8px;padding:9px 12px;font-size:14px;font-family:inherit}
   input[type=search]{flex:1;min-width:200px}
+  .alert{background:#fff3cd;border:1px solid #e0b84c;color:#6b4e00;border-radius:8px;padding:8px 12px;margin:8px 0;font-size:14px}
+  .alert ul{margin:4px 0 0;padding-inline-start:18px}
   .kw-bar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
   .kw{background:var(--chip);border:1px solid var(--line);color:var(--muted);border-radius:999px;
     padding:4px 11px;font-size:12.5px;cursor:pointer;user-select:none}
@@ -111,6 +113,7 @@
       <option value="0">טווח: הכל</option>
     </select>
   </div>
+  <div class="alert" id="srcalert" hidden></div>
   <div class="kw-bar" id="kwbar"></div>
   <details class="coverage" id="cov" open>
     <summary>כיסוי מלא — כל המקורות והחיפושים המנוטרים (כולל 0)</summary>
@@ -204,6 +207,7 @@ function init(){
     $("#kwbar").appendChild(c); });
 
   renderCoverage(manifest, bySource);
+  renderSourceAlert();
 
   $("#q").oninput = e=>{ state.q=e.target.value.trim(); render(); };
   $("#src").onchange = e=>{ state.src=e.target.value; render(); };
@@ -212,6 +216,19 @@ function init(){
   render();
   const persist = [...new Set([...seenAtLoad, ...allUrls])].slice(-3000);   // remember for next visit
   try { localStorage.setItem("hub_seen_v1", JSON.stringify(persist)); } catch(e) {}
+}
+
+// A source failing for 3+ hours (several refreshes in a row) is a real outage, not a blip.
+function renderSourceAlert(){
+  const LONG_MS = 3*3600*1000;
+  const down = (DATA.diag||[]).filter(d=>d.ok===false && d.fail_since
+                 && Date.now()-new Date(d.fail_since).getTime() >= LONG_MS);
+  const el = $("#srcalert");
+  if(!down.length){ el.hidden = true; return; }
+  el.innerHTML = "⚠ מקורות שלא מתעדכנים כרגע (כתבות חדשות מהם לא נכנסות):<ul>"
+    + down.map(d=>`<li>${d.source} · מאז ${new Date(d.fail_since).toLocaleDateString("he-IL",{day:"numeric",month:"numeric",timeZone:"Asia/Jerusalem"})} ${fmtTime(d.fail_since)}</li>`).join("")
+    + "</ul>";
+  el.hidden = false;
 }
 
 function renderCoverage(manifest, bySource){
