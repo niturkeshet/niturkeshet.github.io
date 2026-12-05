@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:36+00:00",
+ "updated": "2026-12-05T17:51+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -224,7 +224,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 2
+   "kept": 1
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -328,6 +328,19 @@
    "ts": "2026-12-04T09:18+00:00"
   },
   {
+   "title": "אסי עזר ורותם סלע מובילים על ערוץ 14, אילה חסון עם פער על חדשות 13",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZ1ZReW9iMGJ4VTh3aXg4ejl1UUNJamJZOXBWRU1Ja3JkWkR2X083WHFDVDgwX1lvdGZ5LXZZSG80cGxRaGtqYlZhYUw3czBIXzU1REN0cXNCelNMLW9sNVRB?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "אייס",
+   "ts": "2026-12-04T07:21+00:00"
+  },
+  {
    "title": "מכה קשה למטא: פייסבוק ואינסטגרם מעמידות אותה בפני קנס עתק",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVXJGODdmNmF1amhkalpaWDgxaE4wUlF0eW1EeHdaaklWZENTN1BXbU5JclNJOTVucVhQYkpsTlNsOWlRbE5ITXpMc0gzMldNa01ibG10eHNlbWlsQkdFcVg1OC0?oc=5",
    "source": "ice · תקשורת",
@@ -340,18 +353,6 @@
    "pv": true,
    "publisher": "אייס",
    "ts": "2026-12-04T05:55+00:00"
-  },
-  {
-   "title": "אסי עזר ורותם סלע מובילים על ערוץ 14, אילה חסון עם פער על חדשות 13",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZ1ZReW9iMGJ4VTh3aXg4ejl1UUNJamJZOXBWRU1Ja3JkWkR2X083WHFDVDgwX1lvdGZ5LXZZSG80cGxRaGtqYlZhYUw3czBIXzU1REN0cXNCelNMLW9sNVRB?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-12-04",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "אייס"
   },
   {
    "title": "בקרוב אצלנו? גוגל מוזילה את הגישה של ג'מיני בכרום",
@@ -752,6 +753,19 @@
    "ts": "2026-11-30T08:36+00:00"
   },
   {
+   "title": "רייטינג: \"הכוכב הבא\" הובילה את הפריים טיים - קרב משולש על המקום השני",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wZzVQcU5vOXAwV0wtVTBRYTFGYWMwZUk2OGctcnhIdjd1djJScEJ6MllENWRNekJkZ1ZodWZLVjFkTzg2OTFIUmhRdWpNaGZOOXgwbmpoRHYzNG13TFNfZVdB?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-30",
+   "keywords": [
+    "רייטינג"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)",
+   "ts": "2026-11-30T07:16+00:00"
+  },
+  {
    "title": "מתנה לערוץ 14 - קרעי איבד את הבושה ונותן 10 מיליון שקל לערוץ",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMlFUU2JUTTNVVDNDNUI1NlFxWFY2YmxnS0MzeEdKNWw4U2hSNlg5OWNGUUE0UldWOUEza2JGbG91UnF5Sjh5RHl4RUxiM2dMd2dzV3R5bkF4aDczS05yQ2I1XzFFUUFQbGNvODJkV3JOTHhWNktlNGd3OU5pXzQ?oc=5",
    "source": "ביזפורטל",
@@ -774,18 +788,6 @@
     "ערוץ 14"
    ],
    "pv": true
-  },
-  {
-   "title": "רייטינג: \"הכוכב הבא\" הובילה את הפריים טיים - קרב משולש על המקום השני",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wZzVQcU5vOXAwV0wtVTBRYTFGYWMwZUk2OGctcnhIdjd1djJScEJ6MllENWRNekJkZ1ZodWZLVjFkTzg2OTFIUmhRdWpNaGZOOXgwbmpoRHYzNG13TFNfZVdB?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-11-30",
-   "keywords": [
-    "רייטינג"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
   },
   {
    "title": "\"לא מתייעצים, סוגרים איתו\": מה סיפרו לינון מגל על נשיא העליון?",
