@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:19+00:00",
+ "updated": "2026-12-05T13:34+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -176,7 +176,7 @@
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -585,6 +585,22 @@
    "ts": "2026-12-01T20:33+00:00"
   },
   {
+   "title": "רייטינג: אופירה אסייג וקשת 12 מביסים את ינון מגל וערוץ 14",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbFRKZmpOMG9uZnNnd0plTzVLSkxfWEZ5ZVJUbFRaME96ek41NHdrTTZWcmxvOTQ0RktTMy1tWm1ja3Jtd2E1ZEt2Rld6U25ZXzA2WEk2dlpnMHZZWDlPRHJB?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "קשת 12",
+    "רייטינג",
+    "ינון מגל",
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)",
+   "ts": "2026-12-01T07:10+00:00"
+  },
+  {
    "title": "מגישת ערוץ 14 הופתעה בשידור חי: \"אני אהרוג אותך\" | צפו",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSTd2WFduU0RId2VtUFhPRW5HWktuSXE4VGd2UGhaS3Joc09xUmFid1JySW9lSHJvcWoyRkxza1gtSUIxRjRXazMzbV81OTBJdFVSYXFJZGc?oc=5",
    "source": "ice · תקשורת",
@@ -642,21 +658,6 @@
    "date": "2026-12-01",
    "keywords": [
     "קשת 12",
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "רייטינג: אופירה אסייג וקשת 12 מביסים את ינון מגל וערוץ 14",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbFRKZmpOMG9uZnNnd0plTzVLSkxfWEZ5ZVJUbFRaME96ek41NHdrTTZWcmxvOTQ0RktTMy1tWm1ja3Jtd2E1ZEt2Rld6U25ZXzA2WEk2dlpnMHZZWDlPRHJB?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-12-01",
-   "keywords": [
-    "קשת 12",
-    "רייטינג",
-    "ינון מגל",
     "ערוץ 14"
    ],
    "pv": true,
