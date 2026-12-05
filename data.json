@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:20+00:00",
+ "updated": "2026-12-05T12:33+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -163,128 +163,110 @@
   {
    "source": "ישראל היום · אילי זילברברג",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 2
   },
   {
    "source": "ישראל היום · ביני אשכנזי",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "ישראל היום · אלינור שירקני קופמן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · גלית דיסטל",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "n12 / מאקו · חדשות 12",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ice · תקשורת",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "ביזפורטל",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 1
   },
   {
    "source": "הארץ · עידו דוד כהן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   },
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 503"
+   "ok": true,
+   "kept": 12
   }
  ],
  "items": [
@@ -806,6 +788,19 @@
    "ts": "2026-11-29T17:05+00:00"
   },
   {
+   "title": "ינון מגל עולה למתקפה על איזנקוט: \"חוצפן, שילך עם הערבים\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTXdoUC1oWkRTdGphamd4amRsaU9GcURjY19PWWt5M3hwWHZqUnRQLTFIQll6cjVXSVg2Ym1mT3lpakZPTXg1UWktdF9fajNGaVRyTXBSa0REME5D?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "ינון מגל"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)",
+   "ts": "2026-11-29T14:13+00:00"
+  },
+  {
    "title": "רייטינג: הזמר במסכה בפסגה, אילה חסון עוקפת את חדשות 13",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54S1lIWURWSXc2M0VMX1lWd2VBWUVfQ0EwMFVhMXFlLVAybmR4Sy1aZDdhaUp4OG04R3R2bnFkWms2OFVLNDd6RGFDNkl3MEp1MWJsaTAtX3cwYU9yelZaYTd3?oc=5",
    "source": "ice · תקשורת",
@@ -827,18 +822,6 @@
     "רייטינג"
    ],
    "pv": true
-  },
-  {
-   "title": "ינון מגל עולה למתקפה על איזנקוט: \"חוצפן, שילך עם הערבים\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTXdoUC1oWkRTdGphamd4amRsaU9GcURjY19PWWt5M3hwWHZqUnRQLTFIQll6cjVXSVg2Ym1mT3lpakZPTXg1UWktdF9fajNGaVRyTXBSa0REME5D?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-11-29",
-   "keywords": [
-    "ינון מגל"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
   },
   {
    "title": "יונית לוי נעדרה: המסיבה היוקרתית של קשת 12",
