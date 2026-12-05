@@ -22,7 +22,7 @@ Run:  python collector.py
 Deps: pip install requests beautifulsoup4        (XML parsing uses the stdlib)
 """
 
-import json, re, sys, datetime, urllib.parse, pathlib
+import json, re, sys, time, datetime, urllib.parse, pathlib
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 import requests
@@ -108,6 +108,10 @@ def get(url):
     global LAST_ERR
     try:
         r = requests.get(url, headers=HEADERS, timeout=25)
+        if r.status_code == 429:                 # Google News rate limit: wait as told, try once more
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) if wait.isdigit() else 15)
+            r = requests.get(url, headers=HEADERS, timeout=25)
         if r.status_code != 200:
             LAST_ERR = f"HTTP {r.status_code}"
             print(f"  ! {url} -> HTTP {r.status_code}", file=sys.stderr)
@@ -272,6 +276,7 @@ def main():
     for s in SEARCHES:
         print(f"search: {s['source']}", file=sys.stderr)
         found += scrape_search(s)
+        time.sleep(2)                            # 18 searches back to back trip Google's 429
 
     # Items saved before hours were kept get theirs from a fresh sighting.
     fresh_ts = {}
