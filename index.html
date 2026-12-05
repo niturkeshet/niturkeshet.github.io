@@ -236,6 +236,7 @@ function renderCoverage(manifest, bySource){
   const groups = [
     ["אתרים", manifest.filter(m=>m.kind==="site")],
     ["חיפושי גוגל", manifest.filter(m=>m.kind==="google")],
+    ["X", manifest.filter(m=>m.kind==="x")],
   ];
   $("#covbody").innerHTML = groups.map(([title,arr])=>{
     if(!arr.length) return "";
@@ -284,10 +285,13 @@ function render(){
   $("#count").textContent = items.length + " אייטמים מוצגים"
     + (newCount ? " · " + newCount + " חדשים מאז ביקורך האחרון" : "");
   const today = (DATA.updated||"").slice(0,10);
-  const sites  = items.filter(i=>i.type!=="google");   // אתרים + טוויטר (ימין)
-  const google = items.filter(i=>i.type==="google");   // חיפושי גוגל (שמאל)
+  const sites  = items.filter(i=>i.type!=="google" && i.type!=="twitter");
+  const google = items.filter(i=>i.type==="google");
+  const tweets = items.filter(i=>i.type==="twitter");
+  const hasX = (DATA.sources||[]).some(m=>m.kind==="x");   // X column only once the Mac reader runs
   $("#list").innerHTML =
-    `<div class="tickets">${ticketHtml("sites","אתרים",sites,today)}${ticketHtml("google","חיפושי גוגל",google,today)}</div>`;
+    `<div class="tickets">${ticketHtml("sites","אתרים",sites,today)}${ticketHtml("google","חיפושי גוגל",google,today)}`
+    + (hasX ? ticketHtml("x","X",tweets,today) : "") + `</div>`;
   document.querySelectorAll("#list details.ticket").forEach(d=>{
     d.addEventListener("toggle", ()=>{ state.open[d.dataset.k] = d.open; });
   });

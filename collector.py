@@ -24,12 +24,14 @@ Deps: pip install requests beautifulsoup4        (XML parsing uses the stdlib)
 
 import json, re, sys, time, datetime, urllib.parse, pathlib
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
 import requests
 from bs4 import BeautifulSoup
 
 HERE = pathlib.Path(__file__).parent
 DATA = HERE / "data.json"
+X_FEED = HERE / "x.json"    # written by the X reader on Elad's Mac (X shows nothing to logged-out visitors)
 TODAY = datetime.date.today()
 TODAY_S = TODAY.isoformat()
 RECENT_CUTOFF = (TODAY - datetime.timedelta(days=1)).isoformat()   # "24h" window (google)
@@ -93,6 +95,37 @@ SEARCHES = [
     {"source":"הארץ · עידו דוד כהן","q":'site:haaretz.co.il "עידו דוד כהן"',"unconditional":False},
     {"source":"כלכליסט · עומר כביר","q":"site:calcalist.co.il (חוק התקשורת OR חוק השידורים OR ערוץ 14 OR ערוץ 12 OR קרעי OR רייטינג OR קשת OR הרשות השנייה OR מטא OR גוגל)","unconditional":False},
 ]
+
+# X accounts. Tweets come from x.json; the cloud run only merges them.
+X_ACCOUNTS = json.loads((HERE / "x_accounts.json").read_text(encoding="utf-8"))   # shared with the Mac reader
+ISRAEL = ZoneInfo("Asia/Jerusalem")
+X_STALE_HOURS = 12           # the Mac sleeps at night; only a long silence counts as broken
+
+def read_x_feed():
+    """Tweets from x.json as hub items, plus one diag entry per account. None until the Mac reader runs."""
+    if not X_FEED.exists():
+        return None
+    feed = json.loads(X_FEED.read_text(encoding="utf-8"))
+    age_h = (datetime.datetime.now(datetime.timezone.utc)
+             - datetime.datetime.fromisoformat(feed["updated"])).total_seconds() / 3600
+    items = []
+    for a in X_ACCOUNTS:
+        acc = feed.get("accounts", {}).get(a["handle"], {})
+        kept = 0
+        for t in acc.get("tweets", []):
+            when = datetime.datetime.fromisoformat(t["ts"].replace("Z", "+00:00"))
+            items.append({"title": norm_title(t["text"])[:280] or "(ציוץ בלי טקסט)", "url": t["url"],
+                          "source": a["source"], "type": "twitter",
+                          "date": when.astimezone(ISRAEL).date().isoformat(),
+                          "ts": utc_ts(when), "keywords": matched_keywords(t["text"])})
+            kept += 1
+        stat = {"source": a["source"], "kind": "x", "ok": bool(acc.get("ok")), "kept": kept}
+        if age_h > X_STALE_HOURS:
+            stat.update(ok=False, err=f"קורא ה-X במחשב לא רץ {int(age_h)} שעות")
+        elif not acc.get("ok"):
+            stat["err"] = acc.get("err") or "לא נקרא"
+        RUN_STATS.append(stat)
+    return items
 
 def norm_url(u):
     return re.sub(r"^https?://(www\.)?", "https://", u or "").rstrip("/")
@@ -278,6 +311,10 @@ def main():
         found += scrape_search(s)
         time.sleep(2)                            # 18 searches back to back trip Google's 429
 
+    x_items = read_x_feed()
+    if x_items is not None:
+        found += x_items
+
     # Items saved before hours were kept get theirs from a fresh sighting.
     fresh_ts = {}
     for i in found:
@@ -304,8 +341,9 @@ def main():
               if not (i.get("type") == "google" and str(i.get("date","")) < RECENT_CUTOFF)]
     if before != len(merged):
         print(f"purged {before-len(merged)} stale google items (>24h)", file=sys.stderr)
-    merged = [i for i in merged if i.get("type") != "twitter"]        # X removed from sources
     valid_sources = {s["source"] for s in SITES} | {s["source"] for s in SEARCHES}
+    if x_items is not None:
+        valid_sources |= {a["source"] for a in X_ACCOUNTS}
     before3 = len(merged)
     merged = [i for i in merged if i.get("source") in valid_sources]  # purge orphaned-source items
     if before3 != len(merged):
@@ -326,7 +364,9 @@ def main():
     # Full source manifest — so the hub can show EVERY monitored source (incl. 0).
     sources = ([{"source":s["source"],"kind":"site","active":True} for s in SITES]
              + [{"source":s["source"],"kind":("google" if s.get("recent") else "site"),
-                 "active":True} for s in SEARCHES])
+                 "active":True} for s in SEARCHES]
+             + ([{"source":a["source"],"kind":"x","active":True} for a in X_ACCOUNTS]
+                if x_items is not None else []))
 
     # Carry each failing source's first-failure time across runs, so the hub can warn on long outages.
     now_iso = datetime.datetime.now().astimezone().isoformat(timespec="minutes")
