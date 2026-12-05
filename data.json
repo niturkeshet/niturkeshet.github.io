@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:57+00:00",
+ "updated": "2026-12-05T04:12+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -272,6 +273,18 @@
   }
  ],
  "items": [
+  {
+   "title": "אסי עזר ורותם סלע מובילים על ערוץ 14, אילה חסון עם פער על חדשות 13",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZ1ZReW9iMGJ4VTh3aXg4ejl1UUNJamJZOXBWRU1Ja3JkWkR2X083WHFDVDgwX1lvdGZ5LXZZSG80cGxRaGtqYlZhYUw3czBIXzU1REN0cXNCelNMLW9sNVRB?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "אייס"
+  },
   {
    "title": "בקרוב אצלנו? גוגל מוזילה את הגישה של ג'מיני בכרום",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vd1NmZXhIWVJhVXBWX19BWjZVTlBxV3JJVkxpTFFkUks2VU55MUhlM180dEhwY0ZFOXQ3ZTlVaUQxTEtaSzY0X283czJFOW8wTUc1Nnl1eTlSSVhPcjlYczN6OC1PRVE?oc=5",
