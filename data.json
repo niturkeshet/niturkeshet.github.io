@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:31+00:00",
+ "updated": "2026-12-05T09:46+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -214,9 +214,8 @@
   {
    "source": "חיפוש גוגל · אבי ניר",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · דודי ורטהיים",
@@ -269,9 +268,8 @@
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   }
  ],
  "items": [
