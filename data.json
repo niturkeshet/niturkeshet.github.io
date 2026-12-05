@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:55+00:00",
+ "updated": "2026-12-05T00:10+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -170,8 +170,9 @@
   {
    "source": "דה-מרקר · נתי טוקר",
    "kind": "site",
-   "ok": true,
-   "kept": 0
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   {
    "source": "הארץ · עידו דוד כהן",
@@ -370,78 +371,6 @@
    "publisher": "TheMarker"
   },
   {
-   "title": "מצעד הטרלול: שלמה קרעי, בועז גולן",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbmRnT1pSLTVMWE5yeWhmeVhzZVA5cFlGTTlmczNGQUJxbV83c2VlQ1JaUXplcXZ2aFhMRlhfZ3lJb0p3bWx5dGRYcTFGTUtvcVZjNVBiTjh6RVB3ZXRuUm5jX3VFa29NTTZ4SUhGX1RJUzQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "רשת 13"
-  },
-  {
-   "title": "חדשות 04 - השר קרעי נגד איזנקוט ושותפיו: \"עם ישראל לא ישכח ולא יסלח\"",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vRmNJZWpVTXZ4ZlM0WWZoZmdKSVhKNUxhdjNna2lERTFCYzVTTF9PN0F6am9TU1oxSW9MTUlnWGU5LXNYY1FjU0hB?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "מה שבנט לא הבין: \"רק לא ביבי\" זו התנועה הפוליטית הגדולה והחזקה בישראל",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmhDaEZTWktKSEp0bnlMa0JCTDYxUXB5bnlYb3UzWkdkclVFeERSTy03TVNnWUVZRXlCLTdxNFBiYlhlcUVqUEJFOXNwNjVqWjJfY2NJOW1uZ0ZEajdRcm8ySFdPWUNtUkdDUmxXdXVIdVB4VzJCaEt4aWdKTHIyanZ0YW1lUjhKaVVYZ0YyMUxsMlpsLXFyOTZxUnBEZkxZbWVHTWxsbC0tQms?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "הארץ"
-  },
-  {
-   "title": "מי תקף את יוסי עבדו בהפגנה? | 'זופניק בכיכר' עם כל התמונות, הנייעס והחשיפות של השבוע",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdllJVFV2TThkODJzNlNxakZxX1piaEtTbnRuVktLZzBYb2pyMUFMWnh3TWRzUlNDaFdGUnpxSmE5U1UzZzFCanhucHdPRVBPM0hMVnVkQVNRWkMzbUt3?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "כיכר השבת"
-  },
-  {
-   "title": "Communications Minister ejected as panel sends repeal of his broadcasting reform to final votes",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWG9RRW1teWlwZklKTElZRXptNGxKWlNuenBMYngxYmFiTTd6VjVfNzhmcWxuUEZlemQ0Q003VERQd25ReGp0M1Rtc1Byblo4TEljSU1oMXJheFFwd093VE9GUFhwMnA4T0VzV1ZYY2RHZ3JWWUUtTW9iaGRrQkczYTNjTXdwY1V5NGwxYTBQSW9GamRPTTJyYXFLQW5wZ0NxUElNTjBn?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "Yahoo"
-  },
-  {
-   "title": "Minister Turns Record 12-Hour Knesset Filibuster Into All-Night Torah Class",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmNiRTA2MEEzRWxLNHliRnd0U2JjSHd3anplNXB6SUlmb3FCVGpHUE1iSVpPYXNFbzJlMFZMa1dEZU9ieC0zS3lWdFdLOEFkMWp6djJVOGJNcUIxbHhKbkhZcGhSV00yeFVlRFY5bERUVlNaQy1oY1Fzb1hoR1F6RVNJa2RudTdSLVpyMUg3SWsyaHI1RnRPYTQ2Z3VQLUJneXFXVWtKMmxrR3owVWc?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "Israel365 News"
-  },
-  {
-   "title": "הנאום הבלתי נגמר של קרעי במליאה רוכז לקונטרס תורני עם כל הפנינים",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2tCZC1IYmU3VlhtQXI3V2N1bUoteWJCU2VrblI1VDVTVTlLVEd4eHNzRWRjXzVidDNNVkhic21yRjhFcnFUdFBRSlMzUDhILUVzZ3lHOHRRSTFHcVNVWVhLQ0I0cG9YSTkzcnpPMGxmNGw0RDVITDRDcE42R0t2N25NOGhPcmFVVWc?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "כיכר השבת"
-  },
-  {
    "title": "רייטינג - כל הכתבות והמידע הקשורים לרייטינג - עמוד 162",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92LUx6alhxRlFYZWlfNlVFbURlMTNKbFJuUGd3UzVSZ25SN0tLaFRWMmpiUmk2ZTUtMXhSQnB4ZVQ0aTVHMW9uaFNyZ1QxSFFZRjB5WlJ2aGYxVXV4Y0RRTm9R?oc=5",
    "source": "ביזפורטל",
@@ -452,46 +381,6 @@
    ],
    "pv": true,
    "publisher": "ביזפורטל"
-  },
-  {
-   "title": "Bereaved Families Back Bennett in Coalition Talks",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWxuOFBrdTRQT1pIcU1lejJPNXViTnA4UjBCWDR3UUtmQmRCVE5iOHdXTDJLN0M2b3hBWm1UN2hmSzI4eVFydnMxeTJQcFgxTmNvYlRabkNwWWQxa0hIaXFmdzAwSk4xSThOcmNseGlyRnktT2tmR2syTzBFUnZXRzBtQzV2YXpN?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "JFeed"
-  },
-  {
-   "title": "מוריה אסרף: \"אני עצובה מאוד, אסור לנו להתפרק\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRjUtaWhNenBub3d6OFhMOEhYRU11TlpHV280Z3h2a2hCM0NUV2p0MWQxaTBJY0JCLVVaWGNIbmxvOHdJQ3NMcllEV0ttdGNJV2ZfWVVaQlJOVVcz?oc=5",
-   "source": "חיפוש גוגל · פטריק דרהי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "אייס"
-  },
-  {
-   "title": "חדשות 04 - השר קרעי נגד ששת חברי סיעת \"ביחד\": \"לנצח תיזכרו כערב רב בוגדני\"",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBcVVlUVlaZUgxQUlpUFc2b3JzXzlldWlhcC1sQ1MxZU9PdW5NWFFySFEzY05wV2lPYy1KM0x0MXI5Qk5FRXhVMk9n?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "חדשות 04"
-  },
-  {
-   "title": "5 עצות למניעת בחירות חוזרות. מס' 4: לברוח לחו\"ל",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNUTRDc3NYamVrWXEwTWRjT0wzSU1fVUZrQ1RtNm9EQy1fb1dEeDJVSS15cy1JcnZfZ3FFNkVzcTY1UmdKYmFZdzhDX2s5SjhKLW1zYXotUmtvMU9UejhKOGhCS2Jnd1h6WUFIU3lWdW5kd2xPLTc5WUIybUFsdXhEWGZRZG0xaVRXbzJpYVFMRUhNWGQ3akh2enBLQlREeG1iN25lVGJOSzRwRG5tNHdMY3dnc2pubTlfUHd4RFhmSm5BMGFGUEdlcGNvSjdmOWgxdEpCd2dLYUZFQkRGampvNlk3UktpRGstcXJabUtHbXRoUWtmN1RWVlkwQ0VyYjlSUFNHMjdiY1h2bGUxVUdRSlFRM2M3b3AzS29paXlHOVFxSXQ3aW1pWkhSQlp1SXNtNUtSN2VFSl94SnpVUDlR?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "סרוגים"
   },
   {
    "title": "יעקב ברדוגו: איזנקוט וליברמן דוהרים לממשלה צרה",
@@ -506,71 +395,6 @@
    "publisher": "היום"
   },
   {
-   "title": "מרד נגד נפתלי בנט: שישה חברי כנסת ימשיכו במשא מתן מול איזנקוט",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yTkh5eHZ3Y3VJZzdDa19QMlJiMFVzeEg1T2RGbnU4eXBIWEZZZ19KeGlCcDFvR2tteDZ0X0xUMlljQUhod0lNdFN2WW0tYVJkU1NYOGJZZmVNMk5xaGFQYWVaQQ?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "אייל ברקוביץ' חושף לראשונה: זו הסיבה שעזב את רשת 13 ל-i24News",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11cXJJVS15eHYwcnRHMWxZdkRUdmxRY21QNWlSUWt3VHJLWnNlWGdLd0djY2ZQcTNIX3BGUkwxUXl4Z0FlWmVNaUlSOVRTX2lGVVZESWhyZnpVVEZ0?oc=5",
-   "source": "חיפוש גוגל · פטריק דרהי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "i24",
-    "רשת 13"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "השר קרעי על הדרמה בסיעת בנט: \"עכשיו שישה מנדטים רימו אותו\"",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUVd3WUZ6Z0dPQ3AtendjM3JoclBzOW9QdjdwYlNUSDVoQUZoWU9sZlBzc0RhZzBmWG1xSFlsTVVOUFFScXFsT2phNTZTUQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "C14"
-  },
-  {
-   "title": "בעקבות אירועי הירי בתל אביב: חתונת הענק בעולם התחתון נדחתה",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZZW1lelYyYTV4S2NMRHNSZDlCbTVSNTJqSlBIT3pKaDNhVHFxZUE5ZC1QekVtcU5zUUZjUFdBVFJfaGZmZ2RMN0FhUm9kUVJFNkJuLWFvYTJNaHlqOXc?oc=5",
-   "source": "חיפוש גוגל · אבי ניר",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "מעריב"
-  },
-  {
-   "title": "שנה וחצי אחרי, חברת הכנסת (לשעבר) גלית דיסטל-אטבריאן מרשה לי לגלות את הסוד",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1maXlESjFYVW9vanRqc1h1VHdlVTdyeVVjMjgzYjBFOHhHNWt2bnE5UUNYeGNfUDNndHEzc2Zya0xyODVFaXFVOXpQeWloMmY3NjZ3?oc=5",
-   "source": "חיפוש גוגל · גלית דיסטל",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "גלית דיסטל"
-   ],
-   "pv": true,
-   "publisher": "הידברות"
-  },
-  {
-   "title": "משרד האוצר פוגע בשוק השכירות ארוכת הטווח",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJUnVySFF1Z3FzbTF5SDJkLXEzNnBqYlZhN2ZGT1Fqd0VPZXM4ZXNrZmhWX1Y3Q1ZadncxVldrc09pV2RKVlBxUGlIWDdNY2VhOXlrMnhoTQ?oc=5",
-   "source": "חיפוש גוגל · אבי ניר",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "מרכז הנדל\"ן"
-  },
-  {
    "title": "אופירה אסייג על המהלך המפתיע של רשת 13: \"בקרוב\"",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HelR6YnVSNmxIbE1lTFVLV1FnazVmMnljemx1UDcyYlRuSG1IWHN3WUpnR3d3b2FSS29JNGk3d05QVkpvWllJZ3IwaC1OT3pZUzFqSTA3dXB0ZllVZUs4?oc=5",
    "source": "ice · תקשורת",
@@ -581,49 +405,6 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
-  },
-  {
-   "title": "יממה לאחר שעזב את רשת 13: אייל ברקוביץ' יגיע ל-i24NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wa2NRTlJ5VWIyN1FXdWdxUXN0XzQ4ZWs1emk0b1NrdEF5bFF1dU40WUp6dU9fVHNHTFNlUGE2dXdSY0l6NlpiS1Q1R285Y19uV0pPajBSb3c?oc=5",
-   "source": "חיפוש גוגל · פטריק דרהי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "i24",
-    "רשת 13"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "Yair Lapid backs B’Yachad rebels as Benjamin Netanyahu allies mock Bennett’s isolation",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVmUxRUpMSG51LWdZNjR3eXBETExMSXNFREdMaDZ1UENRYjZHNjBGNGVKdmZMM0EyaU1pUGxfTERodkxDaXFFOW1rVV9KZnVxWWhQZWxIQTRUMUJOR2tYWXpteTZaYXY1anphTUtoeXhibG1abnowa1hpaw?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "The Jerusalem Post"
-  },
-  {
-   "title": "משיעור תורה ועד נטילת ידיים על הדוכן: הרגעים הגדולים של קרעי",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDNRc1gwTTIxdkdqeWhkUUp6WklMdC1WM3FNNkVMajhCWVAzZkdHWVBMSURHUEYwT1B6dEdLNjlKQ1Q5YVFoRmNJYU03QVpaVldXNnhuNlZWV2VKN1JaemFRT2ExQVdmdWI2NmozMWF4U1lPTGt4WThtbVpiV3czdWVaUFJwZ3p4?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "כיכר השבת"
-  },
-  {
-   "title": "השר קרעי: \"בנט בגד באמון בוחריו עם שישה מנדטים, היום שישה מנדטים בוגדים בו\"",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1udDNqekplbFlaU2xFcWV3RGNHb0h4ZFByY2RTbUpHbWRFT0Qwc3pSZl9CQUJCd0pRaFFuUzIyNHl1eUZaZW5lY3VlRQ?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "רדיו גלי ישראל"
   },
   {
    "title": "סופית: אסף רפפורט חתם על רכישת זיכיון מקדונלד'ס בישראל",
@@ -638,36 +419,6 @@
    "publisher": "היום"
   },
   {
-   "title": "Lieberman Urges Likud to Oust Netanyahu for Unity Government After Bennett's Party Collapse",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSUhLZ2dHSV81bUVyOTBpVF9OT0Q0cnBBUU5SVXJxT3VsYmpLRXhsOGY3b2lnNlh5MkZsdW42SkpQUVh0eV9MVUJBVzdoR29rWlN5OG9VWW5mUGhNR1NpNkxSWGc3azA3WlJZZnRsQ3hmZ2V5VFdReURpendtaUxJTm5pT1Nqcl9JU0J1UXUxVDNDMlp5NG9kMEdycktYbXRmSXVaaS1QZ1dqckMyLUZVLXhYMXlaZGV6U3RXdDl4SnJtVDVaNUw3UjFMWlJTQ0htSlBRSFFIYzJuV2JPNGNVaFg0UUdvbk9LQm9RSTFHOF9Fcjl0bUlZM3BHMVdaTEtXb0k3czBFdmZfdlllWm1QaHEyWlNOLTJyMDdwV1hoRkxHWVQw?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "Haaretz"
-  },
-  {
-   "title": "Knesset Panel Approves Repeal of Karhi's Broadcasting Law for…",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnB2THk0SkV0eFNfZDVyb1hQMG5BTGdHWnJRdWI2bDh1enJpSzRlQldpbzBTTWV2QzFNOVdTbkZHUUJ4aE9sUDZEYm5LRVpsWTREbXEtcU10eTk1blRfQnJQRlhsdmtuaThlMWJ6YjI0TmR2b29NRDVMQk9NY3JqSTdFQQ?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "JFeed"
-  },
-  {
-   "title": "הכל התהפך: \"בנט רימה עם 6 מנדטים, עכשיו 6 מנדטים רימו אותו\"",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZGFCdThpWjVHMHFTN3FESjR2aWxDYmxSS3pZakNQN05kNDdsRUJpWVBfN3VjVlNfLVNHNWNmOHM0R1hGeDQwcFVGR00yNFMzY1J4UnQ0dU1qSjNfczcxUmVWWmVIT2diZTQ2aGxNSVdLUzZfRXRERkxIQTh1Rkc1ekppZjFPTEZaRU5zVGVmbURRZzlnMDdhOFgwMW41VW9mUUhXMy1wSzQtMXhWQjFNZEQzaVVFc1dOb2Mtc29aSUN1bDhhbFF4cC1mUVVnX05OQkd5dXVEbkNOdVVtbkVsZXJ4dTl0Yi1qLVJ0SnFHOExLb01DSWdCOGUtOTJva0pRaFRSWXppb3lrZ3dFSnRjam5fcWp4N0NETjlsX0lQeDNaWktGYmw0TTRWWXg4QVNodUdrSFFUdUk?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "סרוגים"
-  },
-  {
    "title": "מוריה אסרף תצטרף לאייל ברקוביץ'? זה הצעד הדרמטי של רשת 13",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3a2pOdUdOS3lDbmJTS0tEZllOOXI5ZGg5WGhkZTFqa21XOWo0YWJfbVBjOFZCRktnUWZmbkVaaHNzQnpUZkpnMFRFdlF4Nm9WYjFNMHgycnNSZXVY?oc=5",
    "source": "ice · תקשורת",
@@ -680,30 +431,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "המעשה המרגש של ח\"כ גלית דיסטל-אטבריאן למען אברך חרדי",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMmptWGQ1UVBGY1Z5X1p3X01LQlpNeDBTa2tWaW04UWxnZUJtaXVSdUxvQU43T0dLVHhDWGtxQWQ3N2tiNUFZcVd2Zw?oc=5",
-   "source": "חיפוש גוגל · גלית דיסטל",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "גלית דיסטל"
-   ],
-   "pv": true,
-   "publisher": "בחדרי חרדים"
-  },
-  {
-   "title": "השר שלמה קרעי לששת חברי ביחד: הממשלה שתאפשרו תסכן את ישראל",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zUS1GUjhZMDFWSDVTT0ZDZFk3QWNOOGlRaWJYNmNLbTFsNlB2b25WczdsUEJsRUZJeks5SEJvSzV2bVJnakdIVGhFTzVQUlU?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "שלמה קרעי"
-   ],
-   "pv": true,
-   "publisher": "C14"
-  },
-  {
    "title": "ארץ נהדרת צונחת ל-12% - תוכנית הדגל של קשת בשפל חריג",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSWZvalVlN2JOZEtuMzRQWUwwY1RpdmxhOHV1WG4xemhOeFB2QU5xTFpHYjVUcU5KNjZibW9sR0R5Vk9tLWtkS0VwbmZPWGZnYjM2MXVOYVF5dndXaDl5S3RKcFpUNGVBLUlhZm1QYTVyZ0NiUmR3eFBiX1pUaGc?oc=5",
    "source": "ביזפורטל",
@@ -714,38 +441,6 @@
    ],
    "pv": true,
    "publisher": "ביזפורטל"
-  },
-  {
-   "title": "i24NEWS מצרפת את אייל ברקוביץ' לסגל השידור בערוץ 15",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSGpjaUlQS3ZFS1J2NnJaQ01VTUlaaVVFUHVZLUJuMFFaOXpwNHJTSGpvRnVoaEIzRm1GV0pBbHF5RS1wR0FQdVlQaGV0Si1vM0R2VVFNMFRlczM1MnJZZjJua3dzYmljbGs2ZFlHc1NJVERGd2pqVDdCZTVyNDg?oc=5",
-   "source": "חיפוש גוגל · פטריק דרהי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [
-    "i24"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "הממשלה המתגבשת תהיה ממשלת ימין טוב. זה לא מעט, זה לא מספיק",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT25UV3ZGTWR2anhYSTU5YkZteUlXLXlTNGI1OGpYdUJCZlM2bEc1bTE1eUNoaHBqVVJiR2dUVTd3MFpNdUo4bXhDcFJDY20yMDhXNjFJUlpNZHFOelczWUdOSWkxcU1DWEpkbFQtT0ZJVGVsSDg4ZlZxS3M3RlJmTTN5RkU2eEtFUHB4LUdXUXR0bWtVSWlWUG9rTUdHMzQwN3ZZcUZTNXBDMEJ6MWhn?oc=5",
-   "source": "חיפוש גוגל · שלמה קרעי",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "הארץ"
-  },
-  {
-   "title": "Knesset panel approves repeal of controversial broadcasting law for final votes",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Rb1IwM1dNaEw1alY4aWhPR1R3VTdWS2p3MEFRemFxRUxNcEZjT0c5bHk2bVRvbG1qSEh3cXVXOC14RS1qNUtOQWlVRFFkWWVockxYVktQVVM0Z1hDZlhxcFpqSFRIVUttWlBCS21POXVJb0RWSzJ2R2h4Zw?oc=5",
-   "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
-   "type": "google",
-   "date": "2026-12-03",
-   "keywords": [],
-   "pv": true,
-   "publisher": "The Jerusalem Post"
   },
   {
    "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
@@ -3470,115 +3165,6 @@
    "date": "2026-10-06",
    "keywords": [
     "i24"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "אבינתן אור בריאיון ל\"עובדה\" | פרויקט מיוחד",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXYXJXVlNSanRoTHh1QTZ1bEZxc2ExRmNnYldpWElEMkk2VEJ4bG80em1ueGF2Zm9vTGtndXFEZ1RqMnJUbVV3SHlKRjItcEdrdTgtZlowUUl6NW1LeXBtbzlxRUZtRURIanpkRjBNSDRMeHdmVzJlekZQaHBwUQ?oc=5",
-   "source": "n12 / מאקו · חדשות 12",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "עובדה"
-   ],
-   "pv": true,
-   "publisher": "mako"
-  },
-  {
-   "title": "סמנכ\"ל קשת 12 איתי דנקנר מונה למנכ\"ל חדשות 13",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83QTByLVBQUDZsT0ExSkxGblBEajFnTnRxYjB2ZlhUWm1xeVZ2alBFZWhiNUhaZDFNNDFGeEU1a3o1RUpQanBzWGE4OUJYQXhVWUk4eGVzLVB2ZlloS2QtMlRtQ1hMeHB2d1ViNV9zNW42QmFDNkJ6LXNvbUVSUFU?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "קשת 12"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "בן כספית: \"ערוץ 14 רוצה שנשכח שהיה טבח, פרשו שם לגמרי מהעם\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51OEZvX1dWR2o3amtfTVY2MGJsNWF4QXpnY2xJS1VSbkFKcFlEMWxxOVFQUU1Tb1diSWQ5eGRyVFY4QjZ0T1FaZ3lvZ2E4U2lRMnpweFpwdzg5d2dL?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "קצר ולעניין: בישראל בידור ישקיעו מיליוני שקלים בתחום המיקרו-דרמה",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001558475",
-   "source": "גלובס · נבו טרבלסי",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "ישראל בידור"
-   ],
-   "pv": true
-  },
-  {
-   "title": "רפפורט מגייס בכיר מהמתחרים: זה מנכ\"ל חדשות 13 החדש",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001558410",
-   "source": "גלובס · נבו טרבלסי",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "רפפורט"
-   ],
-   "pv": true
-  },
-  {
-   "title": "עמית סגל נפגש עם אסף רפפורט: יעזוב את חדשות 12?",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX21jTGEwdFlET2hZdkxLdnNUNGNoRHZ4ck5ZTUF2Nm5rV0JBX045LTdoSmhlMjNXQUFBYU0xeG0yTlBmTjREbWFKRWhGZkI5bV9hQ0todlg5anRI?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "חדשות 12",
-    "רפפורט"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "אסף רפפורט נפגש עם עמית סגל — בניסיון לגייס אותו לחדשות 13",
-   "url": "https://www.themarker.com/news/themedia/2026-10-05/ty-article/.premium/000001a1-0c06-da81-abf3-dcc6f3230000",
-   "source": "דה-מרקר · יסמין גואטה",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "רפפורט"
-   ],
-   "pv": true
-  },
-  {
-   "title": "דרמה בחדשות 13: אסף רפפורט מינה בכיר בקשת 12 למנכ\"ל החדש",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUWhGOU5qV2ZHNlJRS0lPb1pkZFd2aGZLc3lGc2xtYVhwOHhqTF9HQWhsamFIdERDcWRBQ3BqU1ZNcjZjRXZFYllyTlpNeUxEQWlsVkRNZDVZRm9j?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "קשת 12",
-    "רפפורט"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "רייטינג: ינון מגל וערוץ 14 לא אתגרו את חיים אתגר",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ySzdVd3h5aEFMTENYS05FZHJqZlo5VU9kcHJqZElObGp0UHJ5TUd1WmtoWTNlRjJPcHNMM3hMWjRQc18zaVNXYk9HQm9QWEgzWVFoVmZHYlhTbHNWYWNqSkRn?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-10-05",
-   "keywords": [
-    "רייטינג",
-    "ינון מגל",
-    "ערוץ 14"
    ],
    "pv": true,
    "publisher": "ice (אייס)"
