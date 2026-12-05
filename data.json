@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:05+00:00",
+ "updated": "2026-12-05T16:20+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -224,7 +224,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 1
+   "kept": 2
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -270,6 +270,17 @@
   }
  ],
  "items": [
+  {
+   "title": "רוני קובן במוקד: סערה ברשתות - כך ניסה להרגיע את הרוחות",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUTZWTWdJeW4zSVFSOXJlVjd6WGhnOGZDNUtnMG9vRlg2eXpHQnFoZkx0aXczdDBQVjV1eTI1bTM2RzQtOUg2Z29VeU5kY01RVTZQSUFCZjF5RURk?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-05",
+   "keywords": [],
+   "pv": true,
+   "publisher": "אייס",
+   "ts": "2026-12-05T16:11+00:00"
+  },
   {
    "title": "\"פתאום לייעוץ המשפטי לא מפריע כלום\": בליץ ביטול החקיקה מהכנסת הקודמת",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VTHQ0WjRPY2xmT3JVUm8tQVR6YkNnS0wzdklYbTAxODZiZmh1MGlEeG1MaUVhc3M5R25lSFYxZUhtVXZOYzVwa1ZGY040TndjMnI1c21wclU2bUMzNE9UUENlUQ?oc=5",
