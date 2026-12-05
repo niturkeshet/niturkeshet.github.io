@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:32+00:00",
+ "updated": "2026-12-05T11:47+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -53,21 +53,6 @@
   },
   {
    "source": "גלובס · גלית חתן",
-   "kind": "site",
-   "active": true
-  },
-  {
-   "source": "דה-מרקר · יסמין גואטה",
-   "kind": "site",
-   "active": true
-  },
-  {
-   "source": "דה-מרקר · נתי טוקר",
-   "kind": "site",
-   "active": true
-  },
-  {
-   "source": "הארץ · עידו דוד כהן",
    "kind": "site",
    "active": true
   },
@@ -142,6 +127,21 @@
    "active": true
   },
   {
+   "source": "דה-מרקר · יסמין גואטה",
+   "kind": "site",
+   "active": true
+  },
+  {
+   "source": "דה-מרקר · נתי טוקר",
+   "kind": "site",
+   "active": true
+  },
+  {
+   "source": "הארץ · עידו דוד כהן",
+   "kind": "site",
+   "active": true
+  },
+  {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
    "active": true
@@ -159,27 +159,6 @@
    "kind": "site",
    "ok": true,
    "kept": 1
-  },
-  {
-   "source": "דה-מרקר · יסמין גואטה",
-   "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
-  },
-  {
-   "source": "דה-מרקר · נתי טוקר",
-   "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
-  },
-  {
-   "source": "הארץ · עידו דוד כהן",
-   "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
   },
   {
    "source": "ישראל היום · אילי זילברברג",
@@ -266,10 +245,29 @@
    "kept": 12
   },
   {
-   "source": "כלכליסט · עומר כביר",
+   "source": "דה-מרקר · יסמין גואטה",
    "kind": "site",
    "ok": true,
    "kept": 12
+  },
+  {
+   "source": "דה-מרקר · נתי טוקר",
+   "kind": "site",
+   "ok": true,
+   "kept": 1
+  },
+  {
+   "source": "הארץ · עידו דוד כהן",
+   "kind": "site",
+   "ok": true,
+   "kept": 12
+  },
+  {
+   "source": "כלכליסט · עומר כביר",
+   "kind": "site",
+   "ok": false,
+   "kept": 0,
+   "err": "HTTP 429"
   }
  ],
  "items": [
@@ -281,7 +279,46 @@
    "date": "2026-12-05",
    "keywords": [],
    "pv": true,
-   "publisher": "כלכליסט"
+   "publisher": "כלכליסט",
+   "ts": "2026-12-05T10:03+00:00"
+  },
+  {
+   "title": "שעות אחרי הביקורת: מגיש \"כאן 11\" יוצא עם הודעה מרגיעה",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lelo2aE5yRDl3SWZiLUJRRVRDbUh2MGUyMXZ5Z1FWeFFsSFAtaF9IWEhxeVFQeGExQm90azZhLTloN3JKR2IwdHpnTHJ0RVNwY3ltcHR6dzZESW9CODZicjg2RXNLTEtiT2NmLWZB?oc=5",
+   "source": "חיפוש גוגל · מירב בן ארי",
+   "type": "google",
+   "date": "2026-12-04",
+   "keywords": [],
+   "pv": true,
+   "publisher": "היום",
+   "ts": "2026-12-04T14:53+00:00"
+  },
+  {
+   "title": "ינון מגל תחת מתקפה מהחרדים: \"אחרי הבחירות נעשה לזה סוף\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvT1F4dExtZ21NUU5GeElIVmlNcW5ISjdwSjdZRnBYak5pOGEtbGJlRnhGd2E4b0d1UGhTSmNleU9lX21nTUZTVFBqWU5odklhbVBNOUNBN0ZxZ3pw?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "ינון מגל"
+   ],
+   "pv": true,
+   "publisher": "אייס",
+   "ts": "2026-12-04T09:18+00:00"
+  },
+  {
+   "title": "מכה קשה למטא: פייסבוק ואינסטגרם מעמידות אותה בפני קנס עתק",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVXJGODdmNmF1amhkalpaWDgxaE4wUlF0eW1EeHdaaklWZENTN1BXbU5JclNJOTVucVhQYkpsTlNsOWlRbE5ITXpMc0gzMldNa01ibG10eHNlbWlsQkdFcVg1OC0?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-04",
+   "keywords": [
+    "מטא",
+    "פייסבוק"
+   ],
+   "pv": true,
+   "publisher": "אייס",
+   "ts": "2026-12-04T05:55+00:00"
   },
   {
    "title": "אסי עזר ורותם סלע מובילים על ערוץ 14, אילה חסון עם פער על חדשות 13",
@@ -308,16 +345,6 @@
    "publisher": "היום"
   },
   {
-   "title": "שעות אחרי הביקורת: מגיש \"כאן 11\" יוצא עם הודעה מרגיעה",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lelo2aE5yRDl3SWZiLUJRRVRDbUh2MGUyMXZ5Z1FWeFFsSFAtaF9IWEhxeVFQeGExQm90azZhLTloN3JKR2IwdHpnTHJ0RVNwY3ltcHR6dzZESW9CODZicjg2RXNLTEtiT2NmLWZB?oc=5",
-   "source": "חיפוש גוגל · מירב בן ארי",
-   "type": "google",
-   "date": "2026-12-04",
-   "keywords": [],
-   "pv": true,
-   "publisher": "היום"
-  },
-  {
    "title": "בתאגיד משדרים את הסיפור שרבים מהישראלים לא רוצים לשמוע | דורון ברוש",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zd2E5dW5tcEpIVDAzeXJJVDBzcnlLNjQyemdSUXd6MFRURXVyUW9jRVFBWXQzQXhBZ0FQWllpRC02a0FvMGVyT1Z1dE5TaGl6SWdSbDBVd3RNTnBwbTMydw?oc=5",
    "source": "חיפוש גוגל · שלמה קרעי",
@@ -336,31 +363,6 @@
    "keywords": [],
    "pv": true,
    "publisher": "Howl.Link"
-  },
-  {
-   "title": "ינון מגל תחת מתקפה מהחרדים: \"אחרי הבחירות נעשה לזה סוף\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvT1F4dExtZ21NUU5GeElIVmlNcW5ISjdwSjdZRnBYak5pOGEtbGJlRnhGd2E4b0d1UGhTSmNleU9lX21nTUZTVFBqWU5odklhbVBNOUNBN0ZxZ3pw?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-12-04",
-   "keywords": [
-    "ינון מגל"
-   ],
-   "pv": true,
-   "publisher": "אייס"
-  },
-  {
-   "title": "מכה קשה למטא: פייסבוק ואינסטגרם מעמידות אותה בפני קנס עתק",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVXJGODdmNmF1amhkalpaWDgxaE4wUlF0eW1EeHdaaklWZENTN1BXbU5JclNJOTVucVhQYkpsTlNsOWlRbE5ITXpMc0gzMldNa01ibG10eHNlbWlsQkdFcVg1OC0?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-12-04",
-   "keywords": [
-    "מטא",
-    "פייסבוק"
-   ],
-   "pv": true,
-   "publisher": "אייס"
   },
   {
    "title": "לחץ בגוש השינוי: \"מי שלא מסוגל לעמוד בזה, שלא יהיה חלק מהממשלה\"",
@@ -393,18 +395,6 @@
    "publisher": "TheMarker"
   },
   {
-   "title": "i24NEWS מצרפת את אייל ברקוביץ' לסגל השידור בערוץ 15",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSGpjaUlQS3ZFS1J2NnJaQ01VTUlaaVVFUHVZLUJuMFFaOXpwNHJTSGpvRnVoaEIzRm1GV0pBbHF5RS1wR0FQdVlQaGV0Si1vM0R2VVFNMFRlczM1MnJZZjJua3dzYmljbGs2ZFlHc1NJVERGd2pqVDdCZTVyNDg?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-12-03",
-   "keywords": [
-    "i24"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
    "title": "רייטינג - כל הכתבות והמידע הקשורים לרייטינג - עמוד 162",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92LUx6alhxRlFYZWlfNlVFbURlMTNKbFJuUGd3UzVSZ25SN0tLaFRWMmpiUmk2ZTUtMXhSQnB4ZVQ0aTVHMW9uaFNyZ1QxSFFZRjB5WlJ2aGYxVXV4Y0RRTm9R?oc=5",
    "source": "ביזפורטל",
@@ -414,7 +404,34 @@
     "רייטינג"
    ],
    "pv": true,
-   "publisher": "ביזפורטל"
+   "publisher": "ביזפורטל",
+   "ts": "2026-12-03T21:32+00:00"
+  },
+  {
+   "title": "ארץ נהדרת צונחת ל-12% - תוכנית הדגל של קשת בשפל חריג",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSWZvalVlN2JOZEtuMzRQWUwwY1RpdmxhOHV1WG4xemhOeFB2QU5xTFpHYjVUcU5KNjZibW9sR0R5Vk9tLWtkS0VwbmZPWGZnYjM2MXVOYVF5dndXaDl5S3RKcFpUNGVBLUlhZm1QYTVyZ0NiUmR3eFBiX1pUaGc?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "ארץ נהדרת"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל",
+   "ts": "2026-12-03T07:18+00:00"
+  },
+  {
+   "title": "i24NEWS מצרפת את אייל ברקוביץ' לסגל השידור בערוץ 15",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YSGpjaUlQS3ZFS1J2NnJaQ01VTUlaaVVFUHVZLUJuMFFaOXpwNHJTSGpvRnVoaEIzRm1GV0pBbHF5RS1wR0FQdVlQaGV0Si1vM0R2VVFNMFRlczM1MnJZZjJua3dzYmljbGs2ZFlHc1NJVERGd2pqVDdCZTVyNDg?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-03",
+   "keywords": [
+    "i24"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל",
+   "ts": "2026-12-03T05:59+00:00"
   },
   {
    "title": "יעקב ברדוגו: איזנקוט וליברמן דוהרים לממשלה צרה",
@@ -465,27 +482,17 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "ארץ נהדרת צונחת ל-12% - תוכנית הדגל של קשת בשפל חריג",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSWZvalVlN2JOZEtuMzRQWUwwY1RpdmxhOHV1WG4xemhOeFB2QU5xTFpHYjVUcU5KNjZibW9sR0R5Vk9tLWtkS0VwbmZPWGZnYjM2MXVOYVF5dndXaDl5S3RKcFpUNGVBLUlhZm1QYTVyZ0NiUmR3eFBiX1pUaGc?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-12-03",
-   "keywords": [
-    "ארץ נהדרת"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
-   "url": "https://www.themarker.com/news/themedia/2026-12-02/ty-article/.premium/000001a2-37d4-df92-a1ff-77ffa7a80000",
-   "source": "דה-מרקר · יסמין גואטה",
+   "title": "מירב בן ארי: \"לא אשב עם נתניהו, רק איזנקוט יהיה רה\"מ\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVlFsUHpmNzFXbTZReHdVb3l6YUxObVNjTHpYUEJFMnNzb2FaQWU3WkVRYVZ4SGVLNUhjWUprVmZ4YTZvSHRERlFCZXRFb3l1MTVmOUduV2JKTEI3dHRaelVXNEFHWlE?oc=5",
+   "source": "ישראל היום · אילי זילברברג",
    "type": "site",
    "date": "2026-12-02",
    "keywords": [
-    "חוק השידורים"
+    "מירב בן ארי"
    ],
-   "pv": true
+   "pv": true,
+   "publisher": "היום",
+   "ts": "2026-12-02T21:02+00:00"
   },
   {
    "title": "דרמה בכנסת: רפורמת התקשורת של קרעי בדרך לביטול: \"חרפה\"",
@@ -497,7 +504,20 @@
     "רפורמת התקשורת"
    ],
    "pv": true,
-   "publisher": "ice (אייס)"
+   "publisher": "ice (אייס)",
+   "ts": "2026-12-02T17:49+00:00"
+  },
+  {
+   "title": "נאום של 12 שעות לא עזר: ביטול חוק השידורים אושר לקריאה שנייה ושלישית",
+   "url": "https://www.themarker.com/news/themedia/2026-12-02/ty-article/.premium/000001a2-37d4-df92-a1ff-77ffa7a80000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-12-02",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "ts": "2026-12-02T17:48+00:00"
   },
   {
    "title": "ביטול חוק התקשורת של קרעי אושר בוועדה לקריאה שנייה ושלישית",
@@ -509,19 +529,22 @@
     "חוק התקשורת"
    ],
    "pv": true,
-   "publisher": "היום"
+   "publisher": "היום",
+   "ts": "2026-12-02T17:38+00:00"
   },
   {
-   "title": "מירב בן ארי: \"לא אשב עם נתניהו, רק איזנקוט יהיה רה\"מ\"",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVlFsUHpmNzFXbTZReHdVb3l6YUxObVNjTHpYUEJFMnNzb2FaQWU3WkVRYVZ4SGVLNUhjWUprVmZ4YTZvSHRERlFCZXRFb3l1MTVmOUduV2JKTEI3dHRaelVXNEFHWlE?oc=5",
-   "source": "ישראל היום · אילי זילברברג",
+   "title": "ינון מגל חויב ב-2,500 שקל הוצאות אחרי שלא התייצב לדיון בתביעת גיא פלג",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KVEphSi02SFdZdTQzYUVHMWJkbVhrVVF6QlJhc3lsSkc5T2gxTmRBa19ocjBNWmpBRjhBbkFGbWxfRnBvVDZneUotdXdsU1pZVFF5RGVxT3VDSmozdTRDR2lVZTVTN1F1OUlxVHJaUWs5NWdDaUpYajRZd0E0TzQ?oc=5",
+   "source": "ביזפורטל",
    "type": "site",
    "date": "2026-12-02",
    "keywords": [
-    "מירב בן ארי"
+    "גיא פלג",
+    "ינון מגל"
    ],
    "pv": true,
-   "publisher": "היום"
+   "publisher": "ביזפורטל",
+   "ts": "2026-12-02T12:27+00:00"
   },
   {
    "title": "ערוץ הביוטי הראשון בישראל מגיע ל- HOT : כל הפרטים",
@@ -536,19 +559,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "ינון מגל חויב ב-2,500 שקל הוצאות אחרי שלא התייצב לדיון בתביעת גיא פלג",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KVEphSi02SFdZdTQzYUVHMWJkbVhrVVF6QlJhc3lsSkc5T2gxTmRBa19ocjBNWmpBRjhBbkFGbWxfRnBvVDZneUotdXdsU1pZVFF5RGVxT3VDSmozdTRDR2lVZTVTN1F1OUlxVHJaUWs5NWdDaUpYajRZd0E0TzQ?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-12-02",
-   "keywords": [
-    "גיא פלג",
-    "ינון מגל"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
    "title": "רייטינג: רותם סלע ואסי עזר גוברים על ינון מגל וערוץ 14",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81dnUzMWU0ZmVsV0d5YjRFV3R5TEJPcFBGYWxuUlBCRXZnQUtTRmpFRnh0ZGJiU2xVZHVVYzFZTkVrLS0yd1FuVGY5UG96MDNQUm9UQjVYazNSRVBwcGlz?oc=5",
    "source": "ice · תקשורת",
@@ -561,6 +571,32 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
+  },
+  {
+   "title": "רפפורט במו\"מ מתקדם על המשחק המרכזי בליגת האלופות לערוץ 13",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "רפפורט"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל",
+   "ts": "2026-12-01T20:33+00:00"
+  },
+  {
+   "title": "מגישת ערוץ 14 הופתעה בשידור חי: \"אני אהרוג אותך\" | צפו",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSTd2WFduU0RId2VtUFhPRW5HWktuSXE4VGd2UGhaS3Joc09xUmFid1JySW9lSHJvcWoyRkxza1gtSUIxRjRXazMzbV81OTBJdFVSYXFJZGc?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)",
+   "ts": "2026-12-01T03:13+00:00"
   },
   {
    "title": "אבי שושן בשידור חי בערוץ 14: \"זו הטעיה, תתכוננו למלחמה\"",
@@ -587,30 +623,6 @@
    ],
    "pv": true,
    "publisher": "ice (אייס)"
-  },
-  {
-   "title": "מגישת ערוץ 14 הופתעה בשידור חי: \"אני אהרוג אותך\" | צפו",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSTd2WFduU0RId2VtUFhPRW5HWktuSXE4VGd2UGhaS3Joc09xUmFid1JySW9lSHJvcWoyRkxza1gtSUIxRjRXazMzbV81OTBJdFVSYXFJZGc?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-12-01",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
-   "title": "רפפורט במו\"מ מתקדם על המשחק המרכזי בליגת האלופות לערוץ 13",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMHFhUnA2ODJUQ3VFcFN1QkUxMlBTV0N3eko5RzdVVXdEZFlxYm9ZY0pNcDd3WWJSNHlaSnM2TzZBSGVOa0MtNElsSUhQNHZJRXg2aFZsZnhxRnBlUkc1b19VSGk2VUc1d0ZjRDAwN3YybXhIR1BBODdQV0RER0E?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-12-01",
-   "keywords": [
-    "רפפורט"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
   },
   {
    "title": "בלווטניק בדרך להביא את ליגת האלופות לרשת 13",
@@ -652,15 +664,17 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
-   "url": "https://www.themarker.com/news/themedia/2026-11-30/ty-article/.premium/000001a2-2c2e-d4e3-a3a6-ff2fd8930000",
+   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות - תקשורת ומדיה - TheMarker",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblVNN05WZy1Hakd5dXo2Z2RfS295WEpLLW5PRXRfUER1VkNqZTA2OWtTUTNsa25UWURQX3EySTlRNl9MN2xYbnhRTUFXcGpjbTBuV28xbUpNYnQxVDV6OTRMcFppcEozbmpJazltV3ZERGUwWkI2Wmp1N1F1NWVBbEhOVEYtRFdHZ2NXTXRNaGtPMVhmeTMwZHg2YUVMS0s0VHI2Z1M2WjhxYnM?oc=5",
    "source": "דה-מרקר · יסמין גואטה",
    "type": "site",
    "date": "2026-11-30",
    "keywords": [
     "ערוץ 14"
    ],
-   "pv": true
+   "pv": true,
+   "publisher": "TheMarker",
+   "ts": "2026-11-30T12:36+00:00"
   },
   {
    "title": "מתנת פרידה: קרעי מעניק לערוץ 14 הטבה נוספת בשווי מיליונים",
@@ -672,7 +686,8 @@
     "ערוץ 14"
    ],
    "pv": true,
-   "publisher": "mako"
+   "publisher": "mako",
+   "ts": "2026-11-30T11:15+00:00"
   },
   {
    "title": "שלמה קרעי מציל את הערוצים הקטנים: כך ישתנה התשלום לרשות השנייה",
@@ -684,7 +699,8 @@
     "שלמה קרעי"
    ],
    "pv": true,
-   "publisher": "ice (אייס)"
+   "publisher": "ice (אייס)",
+   "ts": "2026-11-30T09:07+00:00"
   },
   {
    "title": "מתנה לערוץ 14 - קרעי איבד את הבושה ונותן 10 מיליון שקל לערוץ",
@@ -696,7 +712,19 @@
     "ערוץ 14"
    ],
    "pv": true,
-   "publisher": "ביזפורטל"
+   "publisher": "ביזפורטל",
+   "ts": "2026-11-30T07:10+00:00"
+  },
+  {
+   "title": "גם בממשלת מעבר: ההטבות וההקלות לערוץ 14 נמשכות",
+   "url": "https://www.themarker.com/news/themedia/2026-11-30/ty-article/.premium/000001a2-2c2e-d4e3-a3a6-ff2fd8930000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true
   },
   {
    "title": "בדרך החוצה: קרעי מסדר לערוץ 14 הטבה של מיליונים",
@@ -747,18 +775,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "רייטינג: הזמר במסכה בפסגה, אילה חסון עוקפת את חדשות 13",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54S1lIWURWSXc2M0VMX1lWd2VBWUVfQ0EwMFVhMXFlLVAybmR4Sy1aZDdhaUp4OG04R3R2bnFkWms2OFVLNDd6RGFDNkl3MEp1MWJsaTAtX3cwYU9yelZaYTd3?oc=5",
-   "source": "ice · תקשורת",
-   "type": "site",
-   "date": "2026-11-29",
-   "keywords": [
-    "רייטינג"
-   ],
-   "pv": true,
-   "publisher": "ice (אייס)"
-  },
-  {
    "title": "שרון גל חזר לערוץ 14: \"כמה טוב לשוב הביתה\"",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OZkNXM2Jkb19XeWI3cmZ4emRady00eUZ4WUF4NVgweDB1SHNCVG5LSVhzZ2dnM0tPbGk3d243TXhqejczbFlHYlBMdTVKODhhRkxka2hqLUM?oc=5",
    "source": "ice · תקשורת",
@@ -766,6 +782,19 @@
    "date": "2026-11-29",
    "keywords": [
     "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ice (אייס)",
+   "ts": "2026-11-29T17:05+00:00"
+  },
+  {
+   "title": "רייטינג: הזמר במסכה בפסגה, אילה חסון עוקפת את חדשות 13",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54S1lIWURWSXc2M0VMX1lWd2VBWUVfQ0EwMFVhMXFlLVAybmR4Sy1aZDdhaUp4OG04R3R2bnFkWms2OFVLNDd6RGFDNkl3MEp1MWJsaTAtX3cwYU9yelZaYTd3?oc=5",
+   "source": "ice · תקשורת",
+   "type": "site",
+   "date": "2026-11-29",
+   "keywords": [
+    "רייטינג"
    ],
    "pv": true,
    "publisher": "ice (אייס)"
@@ -912,6 +941,19 @@
    ],
    "pv": true,
    "publisher": "ביזפורטל"
+  },
+  {
+   "title": "קרעי הוצא מהדיון: ההצעה לביטול חוק השידורים אושרה לקריאה ראשונה - תקשורת ומדיה - TheMarker",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSU5ZaUNxT3IwaFJWYzlnUGl2eHpXdFdlcmp1ZWcwQlJfdUVVNUJsUmh0c05CMUxzcF9LWVFLWVJpVnU1OGpadkRVVVpYbEJSUGNMYkh5cXRXUWcxY040SHBIMy1idlZIMDQyZzhLcm5pWWYtbGxJaDZzVXA5SFg1dDZTUkF2bW8wdnFpOTlEQ28xRGs5Vmk4QTlXeUhvR3lmNEtWalZDOHRZdlE?oc=5",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-11-25",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "publisher": "TheMarker",
+   "ts": "2026-11-25T08:00+00:00"
   },
   {
    "title": "האחים סוסן ואסף רפפורט מאחורי יוניקורן חדש שרוצה לאתגר את אנבידיה",
@@ -1206,6 +1248,31 @@
    "publisher": "ביזפורטל"
   },
   {
+   "title": "\"פגמים רבים\": הוועדה החדשה לביטול חוק השידורים תתכנס מחר",
+   "url": "https://www.themarker.com/news/themedia/2026-11-22/ty-article/000001a2-02d8-dad7-a9ff-42dbfd430000",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-11-22",
+   "keywords": [
+    "חוק השידורים"
+   ],
+   "pv": true,
+   "ts": "2026-11-22T08:00+00:00"
+  },
+  {
+   "title": "איילה חסון עוברת מכאן 11 לערוץ 14 ותתחיל לשדר כבר השבוע",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FUGVORTJOUGZzZ0swRUNvSTR0amt2WldITFNTdVozaGd5TGk1U2hMXzgtSk5Cd2NkYmUwallEbkotWW9TUHhNb1RBa2xHU0Nyelg3MzlrRGVBZkRiMGo4RHlBbnhmd08zVzNVOXFJOUxVdU9YQmgwZlR3X1Z0cVU?oc=5",
+   "source": "ביזפורטל",
+   "type": "site",
+   "date": "2026-11-22",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "ביזפורטל",
+   "ts": "2026-11-22T08:00+00:00"
+  },
+  {
    "title": "כתב חדשות 12 פרש לאחר 11 שנה - והוא לא מתחרט: \"אמרו לי משוגע\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByejRGWXdGc0hvZVZhcnM1OUdQVVBJUkRXTl9vN1cxSEFmNDVWdzRlRHlLZXB5aWFFZnowRDVmQU9UaTYxUUhTZVNFcHlYNmhEVFA3QnhfWF9QNjVR?oc=5",
    "source": "ice · תקשורת",
@@ -1314,17 +1381,6 @@
    "publisher": "ice (אייס)"
   },
   {
-   "title": "\"פגמים רבים\": הוועדה החדשה לביטול חוק השידורים תתכנס מחר",
-   "url": "https://www.themarker.com/news/themedia/2026-11-22/ty-article/000001a2-02d8-dad7-a9ff-42dbfd430000",
-   "source": "דה-מרקר · יסמין גואטה",
-   "type": "site",
-   "date": "2026-11-22",
-   "keywords": [
-    "חוק השידורים"
-   ],
-   "pv": true
-  },
-  {
    "title": "נתוני הרייטינג: \"פגישה\" עוקפת את \"הפטריוטים\" במספר הצופים",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FOGNJckIySHROaHFHZlgxMnVMT0IxRmt3MkdBYm1ZQTVRVWVJcjBfdUhDYmpua1NJMkZWQjVNdnZtMG1ZRlZmSU5vVTJfa3YyTlJBSE1uX0dVXzdEVjZQS2I5QW0yZlZBRXdMeFZid1pGZWNEaHQ5bEE5VVY3Zkk?oc=5",
    "source": "ביזפורטל",
@@ -1332,18 +1388,6 @@
    "date": "2026-11-22",
    "keywords": [
     "רייטינג"
-   ],
-   "pv": true,
-   "publisher": "ביזפורטל"
-  },
-  {
-   "title": "איילה חסון עוברת מכאן 11 לערוץ 14 ותתחיל לשדר כבר השבוע",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FUGVORTJOUGZzZ0swRUNvSTR0amt2WldITFNTdVozaGd5TGk1U2hMXzgtSk5Cd2NkYmUwallEbkotWW9TUHhNb1RBa2xHU0Nyelg3MzlrRGVBZkRiMGo4RHlBbnhmd08zVzNVOXFJOUxVdU9YQmgwZlR3X1Z0cVU?oc=5",
-   "source": "ביזפורטל",
-   "type": "site",
-   "date": "2026-11-22",
-   "keywords": [
-    "ערוץ 14"
    ],
    "pv": true,
    "publisher": "ביזפורטל"
@@ -1631,7 +1675,8 @@
     "ארץ נהדרת"
    ],
    "pv": true,
-   "publisher": "ביזפורטל"
+   "publisher": "ביזפורטל",
+   "ts": "2026-11-14T08:00+00:00"
   },
   {
    "title": "23 שנה לארץ נהדרת: הפיילוט שנכשל ועוד 4 סיפורים מפתיעים",
