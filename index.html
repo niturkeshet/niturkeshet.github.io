@@ -101,6 +101,7 @@
       <option value="src">מיון: לפי מקור</option>
     </select>
     <select id="days">
+      <option value="0.5">טווח: 12 שעות</option>
       <option value="1">טווח: 24 שעות</option>
       <option value="3">טווח: 3 ימים</option>
       <option value="7" selected>טווח: שבוע</option>
@@ -132,6 +133,19 @@ const $ = s => document.querySelector(s);
 let DATA = {updated:null, items:[]};
 let state = { q:"", src:"", sort:"date", days:7, kw:new Set(), open:{sites:false, google:false} };
 let seenAtLoad = new Set();   // item URLs the user had already seen before this visit
+
+// Under a day, items with a publish hour (`ts`) are filtered by the clock and
+// date-only items count when their day is today. Longer ranges stay by date.
+function inRange(i, days){
+  if(days < 1){
+    if(i.ts) return Date.parse(i.ts) >= Date.now() - days*864e5;
+    return String(i.date) >= new Date().toLocaleDateString("en-CA");
+  }
+  const c = new Date(); c.setDate(c.getDate() - days);
+  return String(i.date) >= c.toISOString().slice(0,10);
+}
+function sortKey(i){ return String(i.ts || i.date || ""); }
+function fmtTime(ts){ return ts ? new Date(ts).toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Jerusalem"}) : ""; }
 
 function fmtDate(d){ if(!d) return ""; const p=String(d).split("-"); return p.length===3? p[2]+"."+p[1]+"."+p[0].slice(2) : d; }
 
@@ -225,7 +239,7 @@ function cardHtml(i, today){
       <div class="row">
         <span class="src">${i.source}</span>
         ${i.publisher?`<span class="pub">· פורסם ב־${i.publisher}</span>`:''}
-        <span>${fmtDate(i.date)}</span>
+        <span>${fmtDate(i.date)}${i.ts?' · '+fmtTime(i.ts):''}</span>
         ${!seenAtLoad.has(i.url)?'<span class="badge" title="לא נצפה על ידך מאז הכניסה הקודמת שלך ל-HUB (נשמר בדפדפן זה)">חדש</span>':''}
         <span class="tags">${(i.keywords||[]).map(k=>`<span class="tag">${k}</span>`).join("")}</span>
       </div>
@@ -244,12 +258,11 @@ function ticketHtml(key, title, arr, today){
 
 function render(){
   let items = (DATA.items||[]).slice();
-  if(state.days>0){ const c=new Date(); c.setDate(c.getDate()-state.days);
-    const cut=c.toISOString().slice(0,10); items=items.filter(i=>String(i.date)>=cut); }
+  if(state.days>0) items=items.filter(i=>inRange(i, state.days));
   if(state.q){ const q=state.q; items=items.filter(i=>i.title.includes(q)); }
   if(state.src) items=items.filter(i=>i.source===state.src);
   if(state.kw.size) items=items.filter(i=>(i.keywords||[]).some(k=>state.kw.has(k)));
-  items.sort((a,b)=> state.sort==="src" ? (a.source>b.source?1:-1) : (String(b.date)>String(a.date)?1:-1));
+  items.sort((a,b)=> state.sort==="src" ? (a.source>b.source?1:-1) : (sortKey(b)>sortKey(a)?1:-1));
   const newCount = items.filter(i=>!seenAtLoad.has(i.url)).length;
   $("#count").textContent = items.length + " אייטמים מוצגים"
     + (newCount ? " · " + newCount + " חדשים מאז ביקורך האחרון" : "");

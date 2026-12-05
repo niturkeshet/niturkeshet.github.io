@@ -13,6 +13,7 @@ Two source types:
                   filter in the original request).
 Publication date = the article's REAL published date (from the URL or the
 article's <meta article:published_time> / datePublished), not the scrape date.
+When the source also gives the hour, it is kept in `ts` (UTC ISO) for the 12h view.
 Dedupes (by normalized URL AND title) against data.json and rewrites it.
 
 X/Twitter is NOT collected here — see README / the X note (needs the paid API).
@@ -60,15 +61,6 @@ SITES = [
     {"source":"גלובס · גלית חתן","base":"https://www.globes.co.il",
      "url":"https://www.globes.co.il/news/%D7%92%D7%9C%D7%99%D7%AA_%D7%97%D7%AA%D7%9F.tag",
      "pattern":r"/news/article\.aspx\?did=\d+"},
-    {"source":"דה-מרקר · יסמין גואטה","base":"https://www.themarker.com",
-     "url":"https://www.themarker.com/ty-WRITER/0000017f-da32-d42c-afff-dff2b5d20000",
-     "pattern":r"/[a-z].*/ty-article"},
-    {"source":"דה-מרקר · נתי טוקר","base":"https://www.themarker.com",
-     "url":"https://www.themarker.com/ty-WRITER/0000017f-da30-d42c-afff-dff2b4680000",
-     "pattern":r"/[a-z].*/ty-article"},
-    {"source":"הארץ · עידו דוד כהן","base":"https://www.haaretz.co.il",
-     "url":"https://www.haaretz.co.il/ty-WRITER/0000017f-da5b-d494-a17f-de5b31520000",
-     "pattern":r"/[a-z].*/ty-article"},
 ]
 
 # Google News RSS searches.
@@ -95,6 +87,10 @@ SEARCHES = [
     {"source":"ice · תקשורת","q":"site:ice.co.il (ערוץ 14 OR ערוץ 12 OR קשת OR רייטינג OR חוק השידורים OR קרעי OR חוק התקשורת)","unconditional":False},
     {"source":"ביזפורטל","q":"site:bizportal.co.il (חוק התקשורת OR ערוץ 14 OR קרעי OR רגולציה OR רייטינג OR קשת)","unconditional":False},
     # Calcalist blocks direct scraping (HTTP 403) → route through Google News site: like the rest.
+    # TheMarker / Haaretz writer pages return HTTP 403 since 2026-11-24 → same route.
+    {"source":"דה-מרקר · יסמין גואטה","q":'site:themarker.com "יסמין גואטה"',"unconditional":False},
+    {"source":"דה-מרקר · נתי טוקר","q":'site:themarker.com "נתי טוקר"',"unconditional":False},
+    {"source":"הארץ · עידו דוד כהן","q":'site:haaretz.co.il "עידו דוד כהן"',"unconditional":False},
     {"source":"כלכליסט · עומר כביר","q":"site:calcalist.co.il (חוק התקשורת OR חוק השידורים OR ערוץ 14 OR ערוץ 12 OR קרעי OR רייטינג OR קשת OR הרשות השנייה OR מטא OR גוגל)","unconditional":False},
 ]
 
@@ -127,19 +123,33 @@ def url_date(url):
     m = re.search(r"/(20\d\d-\d\d-\d\d)/", url or "")
     return m.group(1) if m else None
 
+def utc_ts(dt):
+    """Aware datetime → 'YYYY-MM-DDTHH:MM+00:00'; naive (zone unknown) → None."""
+    if dt is None or dt.tzinfo is None:
+        return None
+    return dt.astimezone(datetime.timezone.utc).isoformat(timespec="minutes")
+
+STAMP = r"(20\d\d-\d\d-\d\d(?:T\d\d:\d\d(?::\d\d)?(?:\.\d+)?(?:Z|[+-]\d\d:?\d\d)?)?)"
+
 def fetch_pubdate(url):
-    """Real pub date from the article page meta tags (Calcalist/Globes)."""
+    """Real pub date (and hour, when given) from the article page meta tags (Globes).
+    Returns (date, ts) — ts is None when the page gives no time or no zone."""
     html = get(url)
     if not html:
-        return None
-    for pat in (r'property=["\']article:published_time["\'][^>]*content=["\'](20\d\d-\d\d-\d\d)',
-                r'content=["\'](20\d\d-\d\d-\d\d)[^"\']*["\'][^>]*property=["\']article:published_time',
-                r'"datePublished"\s*:\s*["\'](20\d\d-\d\d-\d\d)',
-                r'itemprop=["\']datePublished["\'][^>]*content=["\'](20\d\d-\d\d-\d\d)'):
+        return None, None
+    for pat in (r'property=["\']article:published_time["\'][^>]*content=["\']' + STAMP,
+                r'content=["\']' + STAMP + r'["\'][^>]*property=["\']article:published_time',
+                r'"datePublished"\s*:\s*["\']' + STAMP,
+                r'itemprop=["\']datePublished["\'][^>]*content=["\']' + STAMP):
         m = re.search(pat, html)
         if m:
-            return m.group(1)
-    return None
+            stamp = m.group(1)
+            try:
+                ts = utc_ts(datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00")))
+            except ValueError:
+                ts = None
+            return stamp[:10], ts
+    return None, None
 
 def scrape_site(site):
     html = get(site["url"])
@@ -197,11 +207,12 @@ def scrape_search(s):
             link = (item.findtext("link") or "").strip()
             if len(title) < 10 or not link.startswith("http"):
                 continue
-            date = TODAY_S
+            date, ts = TODAY_S, None
             pd = item.findtext("pubDate")
             if pd:
                 try:
-                    date = parsedate_to_datetime(pd).date().isoformat()
+                    dt = parsedate_to_datetime(pd)
+                    date, ts = dt.date().isoformat(), utc_ts(dt)
                 except Exception:
                     pass
             if s.get("recent") and date < RECENT_CUTOFF:   # enforce 24h window
@@ -209,8 +220,11 @@ def scrape_search(s):
             kws = matched_keywords(title)
             if not s["unconditional"] and not kws:
                 continue
-            out.append({"title":title,"url":link,"source":s["source"],"type":kind,
-                        "date":date,"keywords":kws,"pv":True,"publisher":pub})
+            entry = {"title":title,"url":link,"source":s["source"],"type":kind,
+                     "date":date,"keywords":kws,"pv":True,"publisher":pub}
+            if ts:
+                entry["ts"] = ts
+            out.append(entry)
     out = out[:12]                                   # cap per search
     stat = {"source":s["source"],"kind":kind,"ok":ok,"kept":len(out)}
     if not ok and err:
@@ -227,12 +241,14 @@ def backfill_dates(items):
     for i in items:
         if i.get("pv"):
             continue
-        d = url_date(i["url"])
+        d, ts = url_date(i["url"]), None
         if not d and i.get("type") == "site" and budget > 0:
             budget -= 1
-            d = fetch_pubdate(i["url"])
+            d, ts = fetch_pubdate(i["url"])
         if d:
             i["date"] = d
+            if ts:
+                i["ts"] = ts
             i["pv"] = True
             fixed += 1
         elif i.get("type") != "site":
@@ -256,6 +272,17 @@ def main():
     for s in SEARCHES:
         print(f"search: {s['source']}", file=sys.stderr)
         found += scrape_search(s)
+
+    # Items saved before hours were kept get theirs from a fresh sighting.
+    fresh_ts = {}
+    for i in found:
+        if i.get("ts"):
+            fresh_ts.setdefault(norm_url(i["url"]), i["ts"])
+            fresh_ts.setdefault(norm_title(i["title"]), i["ts"])
+    for i in items:
+        ts = i.get("ts") or fresh_ts.get(norm_url(i["url"])) or fresh_ts.get(norm_title(i["title"]))
+        if ts:
+            i["ts"] = ts
 
     new = []
     for i in found:
@@ -282,7 +309,7 @@ def main():
     merged = [i for i in merged if str(i.get("date","")) >= AGE_CUTOFF]   # drop old items
     if before2 != len(merged):
         print(f"purged {before2-len(merged)} items older than {MAX_AGE_DAYS}d", file=sys.stderr)
-    merged.sort(key=lambda i: str(i.get("date","")), reverse=True)   # newest first
+    merged.sort(key=lambda i: str(i.get("ts") or i.get("date","")), reverse=True)   # newest first
     seen_u, seen_t, dedup = set(), set(), []                          # collapse any url/title dups
     for i in merged:
         u, t = norm_url(i["url"]), norm_title(i["title"])
