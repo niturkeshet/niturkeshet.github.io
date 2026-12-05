@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:01+00:00",
+ "updated": "2026-12-05T10:16+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -177,9 +177,8 @@
   {
    "source": "הארץ · עידו דוד כהן",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 403"
+   "ok": true,
+   "kept": 5
   },
   {
    "source": "ישראל היום · אילי זילברברג",
@@ -233,14 +232,13 @@
    "source": "חיפוש גוגל · פטריק דרהי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · יפעת בן חי שגב",
    "kind": "google",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 0
   },
   {
    "source": "חיפוש גוגל · מירב בן ארי",
@@ -274,6 +272,16 @@
   }
  ],
  "items": [
+  {
+   "title": "אחרי עוד רבעון גרוע: טידס (לשעבר אאוטבריין) שוב מפטרת - הפעם 17% מכוח האדם",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fR1EzYXJfUTYxeTIxUUZNd1dUQXpUbEZnMEc4bWNWTW5UYTBLbUoyNUNVaDVxeWZrOF9sZTRWVHpwSFY0VGZBR0NJSTdadlV1MjcwN3VzeGRGQk4tQ0ZDMGptbEk?oc=5",
+   "source": "חיפוש גוגל · פטריק דרהי",
+   "type": "google",
+   "date": "2026-12-05",
+   "keywords": [],
+   "pv": true,
+   "publisher": "כלכליסט"
+  },
   {
    "title": "אסי עזר ורותם סלע מובילים על ערוץ 14, אילה חסון עם פער על חדשות 13",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZ1ZReW9iMGJ4VTh3aXg4ejl1UUNJamJZOXBWRU1Ja3JkWkR2X083WHFDVDgwX1lvdGZ5LXZZSG80cGxRaGtqYlZhYUw3czBIXzU1REN0cXNCelNMLW9sNVRB?oc=5",
