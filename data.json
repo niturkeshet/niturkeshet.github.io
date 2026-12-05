@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:35+00:00",
+ "updated": "2026-12-05T15:50+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -182,7 +182,7 @@
    "source": "חיפוש גוגל · שלמה קרעי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "חיפוש גוגל · shlomo karhi (בינלאומי)",
@@ -224,7 +224,7 @@
    "source": "חיפוש גוגל · מירב בן ארי",
    "kind": "google",
    "ok": true,
-   "kept": 0
+   "kept": 1
   },
   {
    "source": "n12 / מאקו · חדשות 12",
@@ -270,6 +270,17 @@
   }
  ],
  "items": [
+  {
+   "title": "\"פתאום לייעוץ המשפטי לא מפריע כלום\": בליץ ביטול החקיקה מהכנסת הקודמת",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VTHQ0WjRPY2xmT3JVUm8tQVR6YkNnS0wzdklYbTAxODZiZmh1MGlEeG1MaUVhc3M5R25lSFYxZUhtVXZOYzVwa1ZGY040TndjMnI1c21wclU2bUMzNE9UUENlUQ?oc=5",
+   "source": "חיפוש גוגל · שלמה קרעי",
+   "type": "google",
+   "date": "2026-12-05",
+   "keywords": [],
+   "pv": true,
+   "publisher": "מקור ראשון",
+   "ts": "2026-12-05T13:26+00:00"
+  },
   {
    "title": "אחרי עוד רבעון גרוע: טידס (לשעבר אאוטבריין) שוב מפטרת",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fR1EzYXJfUTYxeTIxUUZNd1dUQXpUbEZnMEc4bWNWTW5UYTBLbUoyNUNVaDVxeWZrOF9sZTRWVHpwSFY0VGZBR0NJSTdadlV1MjcwN3VzeGRGQk4tQ0ZDMGptbEk?oc=5",
@@ -583,6 +594,19 @@
    "pv": true,
    "publisher": "ביזפורטל",
    "ts": "2026-12-01T20:33+00:00"
+  },
+  {
+   "title": "בלווטניק בדרך להביא את ליגת האלופות לרשת 13 - תקשורת ומדיה - TheMarker",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjRNTFJvRm01cjlnX08xVXNMYV9Kbk9FTnU5ZkZjVlJsdnhoVjB5U1R2SlM5V1dyckhVeXN3Q0RWR2poMTRlTUlhUEJmM3g4ZGJ2LVpZeXNmaWZnbkhabGRISE92alpqX2pXYjQwQUthZzBQS2xTcE10V2IyUlU3S05wbXZOVUlPR29rQnhOSWhZU3A0Y3NjSDY4WlhIX25fZnJQQkczdVh4Sms?oc=5",
+   "source": "דה-מרקר · יסמין גואטה",
+   "type": "site",
+   "date": "2026-12-01",
+   "keywords": [
+    "רשת 13"
+   ],
+   "pv": true,
+   "publisher": "TheMarker",
+   "ts": "2026-12-01T12:53+00:00"
   },
   {
    "title": "רייטינג: אופירה אסייג וקשת 12 מביסים את ינון מגל וערוץ 14",
