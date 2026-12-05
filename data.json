@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:47+00:00",
+ "updated": "2026-12-05T12:03+00:00",
  "keywords": [
   "קשת 12",
   "ערוץ 12",
@@ -265,9 +265,8 @@
   {
    "source": "כלכליסט · עומר כביר",
    "kind": "site",
-   "ok": false,
-   "kept": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "kept": 12
   }
  ],
  "items": [
@@ -703,6 +702,19 @@
    "ts": "2026-11-30T09:07+00:00"
   },
   {
+   "title": "בדרך החוצה: קרעי מסדר לערוץ 14 הטבה של מיליונים",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sV2dGdjJvTUU2Unh4QVlra0ZleGdUQ3JoZ1c0aE4yZHUxLTd4T3M3ZS1yb0MwYkxydExnTm9hem1oTnZtcFYwQ0hBM2xQZjZXdS1NQ2lnWTRQdHZuVFpreC1ncWN0VXEt?oc=5",
+   "source": "כלכליסט · עומר כביר",
+   "type": "site",
+   "date": "2026-11-30",
+   "keywords": [
+    "ערוץ 14"
+   ],
+   "pv": true,
+   "publisher": "כלכליסט",
+   "ts": "2026-11-30T08:36+00:00"
+  },
+  {
    "title": "מתנה לערוץ 14 - קרעי איבד את הבושה ונותן 10 מיליון שקל לערוץ",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMlFUU2JUTTNVVDNDNUI1NlFxWFY2YmxnS0MzeEdKNWw4U2hSNlg5OWNGUUE0UldWOUEza2JGbG91UnF5Sjh5RHl4RUxiM2dMd2dzV3R5bkF4aDczS05yQ2I1XzFFUUFQbGNvODJkV3JOTHhWNktlNGd3OU5pXzQ?oc=5",
    "source": "ביזפורטל",
@@ -725,18 +737,6 @@
     "ערוץ 14"
    ],
    "pv": true
-  },
-  {
-   "title": "בדרך החוצה: קרעי מסדר לערוץ 14 הטבה של מיליונים",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sV2dGdjJvTUU2Unh4QVlra0ZleGdUQ3JoZ1c0aE4yZHUxLTd4T3M3ZS1yb0MwYkxydExnTm9hem1oTnZtcFYwQ0hBM2xQZjZXdS1NQ2lnWTRQdHZuVFpreC1ncWN0VXEt?oc=5",
-   "source": "כלכליסט · עומר כביר",
-   "type": "site",
-   "date": "2026-11-30",
-   "keywords": [
-    "ערוץ 14"
-   ],
-   "pv": true,
-   "publisher": "כלכליסט"
   },
   {
    "title": "רייטינג: \"הכוכב הבא\" הובילה את הפריים טיים - קרב משולש על המקום השני",
